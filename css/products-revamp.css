@@ -292,3 +292,8 @@
 @media (max-width: 30em) {
   .product-page .product-phone-gallery { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Microsoft's official Store badge, used unaltered as the link to each app's Store page */
+.store-badge { display: inline-flex; align-items: center; border-radius: 6px; }
+.store-badge img { display: block; height: 52px; width: auto; }
+.store-badge:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
