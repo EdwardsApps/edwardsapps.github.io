@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-11-29T03:38:56Z",
+ "attempted_at": "2026-11-30T12:12:24Z",
  "banners": [],
- "checked_at": "2026-11-29T03:38:56Z",
+ "checked_at": "2026-11-30T12:12:24Z",
  "counts": {
   "major": 0,
-  "minor": 5,
-  "ok": 71,
+  "minor": 4,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-11-29T03:49:10Z",
    "level": "minor",
    "started": "2026-11-29T03:22:08Z",
    "svc": "github",
@@ -557,18 +557,10 @@
    "source": "official"
   },
   "github": {
-   "items": [
-    {
-     "detail": "We are currently investigating issues with Actions. Users may see delayed jobs or job failures. We will provide further updates as we investigate.",
-     "started": "2026-11-29T03:22:08Z",
-     "title": "Incident with Actions",
-     "url": "https://stspg.io/16fzv2z31r0q"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "GitHub",
    "notes": [],
-   "since": "2026-11-29T03:22:08Z",
    "source": "official"
   },
   "gocardless": {
@@ -649,7 +641,7 @@
    "level": "ok",
    "name": "HMRC: Making Tax Digital for Income Tax",
    "notes": [
-    "Planned downtime: Friday 27 November 2026 5pm to 9am Monday 30 November 2026 Friday 11 December 2026 5pm…"
+    "Planned downtime: Friday 11 December 2026 5pm to 1pm Tuesday 15 December 2026."
    ],
    "source": "official"
   },
@@ -657,18 +649,14 @@
    "items": [],
    "level": "ok",
    "name": "HMRC: PAYE for employers",
-   "notes": [
-    "Planned downtime: Saturday 28 November 2026 8:05am to 4:15pm Sunday 29 November 2026."
-   ],
+   "notes": [],
    "source": "official"
   },
   "hmrc-sa": {
    "items": [],
    "level": "ok",
    "name": "HMRC: Self Assessment",
-   "notes": [
-    "Planned downtime: Friday 27 November 2026 3pm to 9am on Monday 30 November 2026."
-   ],
+   "notes": [],
    "source": "official"
   },
   "hmrc-vat": {
@@ -676,7 +664,6 @@
    "level": "ok",
    "name": "HMRC: VAT online",
    "notes": [
-    "Planned downtime: Saturday 28 November 2026 8:05am to 4:15pm Sunday 29 November 2026.",
     "HMRC lists 6 known issues, starting with “Viewing payment history”."
    ],
    "source": "official"
@@ -796,16 +783,22 @@
   "sage": {
    "items": [
     {
+     "detail": "We identified an issue preventing customers globally from making manual card payments. Other payment methods remain available, and all other product functionality is operating as expected. We are currently investigating.",
+     "started": "2026-11-30T11:36:11Z",
+     "title": "Brightpearl - Partial Outage",
+     "url": "https://stspg.io/yhbq831b3vvk"
+    },
+    {
+     "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
+     "started": "2026-11-29T13:46:18Z",
+     "title": "Sage Token Service - Partial Outage",
+     "url": "https://stspg.io/29lz37j7mchh"
+    },
+    {
      "detail": "The issue for the Sage 200 Professional or Sage 200 Professional SPC (UKI) is now resolved and all customers should be able to re-authenticate. Please reach out to customer services if you experience any other issues. We continue to…",
      "started": "2026-11-23T15:43:57Z",
      "title": "Banking Service - Partial Outage",
      "url": "https://stspg.io/jmpww7gt96ht"
-    },
-    {
-     "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
-     "started": "2026-11-25T18:46:59Z",
-     "title": "Sage Intacct - Partial Outage",
-     "url": "https://stspg.io/mvs8kc9tplwg"
     }
    ],
    "level": "minor",
@@ -903,7 +896,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "5 smaller notices on their status page that should not affect most people."
+    "6 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1120,8 +1113,8 @@
    "n90": 5
   },
   "claude": {
-   "m30": 11071,
-   "m90": 11071,
+   "m30": 13024,
+   "m90": 13024,
    "n30": 4,
    "n90": 4
   },
@@ -1150,8 +1143,8 @@
    "n90": 1
   },
   "github": {
-   "m30": 444,
-   "m90": 444,
+   "m30": 455,
+   "m90": 455,
    "n30": 8,
    "n90": 8
   },
@@ -1174,8 +1167,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 15175,
-   "m90": 15175,
+   "m30": 17129,
+   "m90": 17129,
    "n30": 1,
    "n90": 1
   },
@@ -1216,8 +1209,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 13761,
-   "m90": 13761,
+   "m30": 15715,
+   "m90": 15715,
    "n30": 2,
    "n90": 2
   },
@@ -1246,8 +1239,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 13531,
-   "m90": 13531,
+   "m30": 15484,
+   "m90": 15484,
    "n30": 1,
    "n90": 1
   },
