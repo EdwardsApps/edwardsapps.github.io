@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-11-29T03:18:31Z",
+ "attempted_at": "2026-11-29T03:38:56Z",
  "banners": [],
- "checked_at": "2026-11-29T03:18:31Z",
+ "checked_at": "2026-11-29T03:38:56Z",
  "counts": {
   "major": 0,
-  "minor": 4,
-  "ok": 72,
+  "minor": 5,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-11-29T03:22:08Z",
+   "svc": "github",
+   "title": "Incident with Actions"
+  },
   {
    "ended": "2026-11-28T09:25:33Z",
    "level": "major",
@@ -482,7 +489,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "1 smaller notice on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -550,10 +557,18 @@
    "source": "official"
   },
   "github": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We are currently investigating issues with Actions. Users may see delayed jobs or job failures. We will provide further updates as we investigate.",
+     "started": "2026-11-29T03:22:08Z",
+     "title": "Incident with Actions",
+     "url": "https://stspg.io/16fzv2z31r0q"
+    }
+   ],
+   "level": "minor",
    "name": "GitHub",
    "notes": [],
+   "since": "2026-11-29T03:22:08Z",
    "source": "official"
   },
   "gocardless": {
@@ -1105,8 +1120,8 @@
    "n90": 5
   },
   "claude": {
-   "m30": 11050,
-   "m90": 11050,
+   "m30": 11071,
+   "m90": 11071,
    "n30": 4,
    "n90": 4
   },
@@ -1135,10 +1150,10 @@
    "n90": 1
   },
   "github": {
-   "m30": 428,
-   "m90": 428,
-   "n30": 7,
-   "n90": 7
+   "m30": 444,
+   "m90": 444,
+   "n30": 8,
+   "n90": 8
   },
   "godaddy": {
    "m30": 39,
@@ -1159,8 +1174,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 15155,
-   "m90": 15155,
+   "m30": 15175,
+   "m90": 15175,
    "n30": 1,
    "n90": 1
   },
@@ -1201,8 +1216,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 13741,
-   "m90": 13741,
+   "m30": 13761,
+   "m90": 13761,
    "n30": 2,
    "n90": 2
   },
@@ -1231,8 +1246,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 13511,
-   "m90": 13511,
+   "m30": 13531,
+   "m90": 13531,
    "n30": 1,
    "n90": 1
   },

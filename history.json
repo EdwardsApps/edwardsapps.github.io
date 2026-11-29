@@ -370,6 +370,13 @@
    "started": "2026-11-28T07:21:21Z",
    "svc": "cloudflare",
    "title": "Email Delivery Delays"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-11-29T03:22:08Z",
+   "svc": "github",
+   "title": "Incident with Actions"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
