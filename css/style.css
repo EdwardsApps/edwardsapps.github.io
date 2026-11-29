@@ -1161,3 +1161,15 @@ h3 { font-weight: 600; font-size: var(--step-2); }
 .tool-mark img{object-fit:contain;width:32px;height:32px}
 .tools-note{font-size:.9rem;color:#58645b;max-width:680px}
 @media(max-width:600px){.articles-discovery-detail{display:none}.articles-discovery>a{justify-content:space-between;gap:12px;padding:11px 20px}.tool-brands{gap:8px}.tool-brand{font-size:.85rem;gap:8px;padding:8px 12px 8px 8px}.tool-mark{width:32px;height:32px}.tool-mark img{width:26px;height:26px}}
+
+/* Official store badges (Apple, Google, Microsoft), shown unaltered as links to each app's store page */
+.store-badge { display: inline-flex; align-items: center; border-radius: 8px; line-height: 0; }
+.store-badge img { display: block; height: 52px; width: auto; }
+/* Google's badge image carries its own clear space (41px of 250); trim it so the badge lines up with the others */
+.store-badge-google { overflow: hidden; }
+.store-badge-google img { height: 77px; margin: -12.5px; }
+.store-badge:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+/* EdwardsApps mark on buttons that reach EdwardsApps (demos, walkthroughs, email) */
+.ea-button { display: inline-flex; align-items: center; gap: 0.6em; }
+.ea-mark { display: block; width: 1.5em; height: 1.5em; border-radius: 24%; flex: none; }
