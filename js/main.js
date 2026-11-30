@@ -101,7 +101,8 @@
       crewqci: ['Send the quote', 'Agree the work', 'Chase the payment'],
       studiobooks: ['Win the proposal', 'Run the billing', 'Keep clients informed'],
       almoner: ['Track donations', 'Manage Gift Aid', 'Support the trustees'],
-      ourspace: ['Share the calendar', 'Plan the meals', 'Remember the little things']
+      ourspace: ['Share the calendar', 'Plan the meals', 'Remember the little things'],
+      solospace: ['See your day', 'Sort the everyday', 'Forget nothing']
     };
     panel.querySelectorAll('.preview-workflow span').forEach(function (item, index) {
       item.textContent = features[data.app][index];

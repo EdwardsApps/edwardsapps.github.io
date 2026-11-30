@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://edwardsapps.co.uk/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://edwardsapps.co.uk/crewbook.html</loc>
@@ -21,6 +21,10 @@
     <lastmod>2026-11-15</lastmod>
   </url>
   <url>
+    <loc>https://edwardsapps.co.uk/solospace.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
     <loc>https://edwardsapps.co.uk/almoner.html</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -34,11 +38,11 @@
   </url>
   <url>
     <loc>https://edwardsapps.co.uk/privacy.html</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://edwardsapps.co.uk/terms.html</loc>
-    <lastmod>2026-09-19</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://edwardsapps.co.uk/cookies.html</loc>
@@ -82,5 +86,6 @@
   <url><loc>https://edwardsapps.co.uk/building-keystone-sg.html</loc><lastmod>2026-09-13</lastmod></url>
   <url><loc>https://edwardsapps.co.uk/securibeacon.html</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://edwardsapps.co.uk/securibeacon-privacy.html</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://edwardsapps.co.uk/solospace-privacy.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://edwardsapps.co.uk/status.html</loc><lastmod>2026-11-17</lastmod><changefreq>always</changefreq></url>
 </urlset>
