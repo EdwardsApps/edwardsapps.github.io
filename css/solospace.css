@@ -1,0 +1,49 @@
+/* SoloSpace, within the EdwardsApps product-page system. The colours come from
+   the SoloSpace icon: deep teal (the field), cream (the arch) and apricot (the
+   door). No purple or pink: that is OurSpace's look. */
+.product-solospace { --product-tint: #f4ead6; --product-deep: #0c7566; }
+.product-solospace .product-hero { background: #06262a; }
+.product-solospace .product-hero-copy h1 span { color: #ffb87a; }
+.product-solospace .product-hero-copy .lede { color: #c6d6d2; }
+.product-solospace .product-hero-copy .hero-price-line { border-left-color: #ffb87a; }
+.product-solospace .product-hero-copy .hero-price-line span { color: #b5c9c5; }
+.product-solospace .product-hero-copy .hero-note { color: #a9bfbb; }
+.product-solospace .product-hero-copy .hero-note a { color: #ffd9a8; }
+.product-solospace .product-hero .button-primary { background: #ffb87a; color: #06323a; }
+.product-solospace .product-hero .button-primary:hover { background: #ffd9a8; color: #06323a; }
+.product-solospace .product-status { border-color: #fff7e838; color: #dbe7e3; }
+.product-solospace .product-status > span,
+.product-solospace .product-preview-dot { background: #ffb87a; }
+.product-solospace .product-preview { background: #0b3338; border-color: #fff7e82b; }
+.product-solospace .product-preview-heading { color: #d3e2de; }
+.product-solospace .product-preview-heading > span:last-child,
+.product-solospace .product-workflow > span::before { color: #ffb87a; }
+.product-solospace .product-preview-caption { color: #a9bfbb; }
+.product-solospace .product-workflow { border-top-color: #fff7e824; }
+.product-solospace .product-workflow > span { color: #d3e2de; }
+.product-solospace .product-facts,
+.product-solospace .product-facts > div + div { border-color: #fff7e830; }
+.product-solospace .product-facts dd { color: #a9bfbb; }
+
+/* The tour, in teal and cream. */
+.product-solospace .product-tour { background: #fdfaf3; }
+.product-solospace .product-tour-workspace { background: #f1ebde; border-color: #e0d9cc; }
+.product-solospace .product-tour-tab.is-active { background: #08383d; border-color: #0f5a58; }
+.product-solospace .product-tour-tab.is-active small { color: #cfe3de; }
+.product-solospace .product-tour-tab-icon { background: #e4dccb; color: #0c7566; }
+.product-solospace .product-tour-tab.is-active .product-tour-tab-icon { background: #ffffff17; color: #ffd9a8; }
+.product-solospace .product-tour-tab.is-active .product-tour-tab-arrow { color: #ffd9a8; }
+.product-solospace .product-tour-tab:hover:not(.is-active) { background: #faf5ea; }
+.product-solospace .product-tour-devices { border-color: #e0d9cc; background: #f6f1e6; }
+.product-solospace .product-tour-devices button { color: #5b6f6c; }
+.product-solospace .product-tour-devices button[aria-pressed=true] { color: #08383d; box-shadow: 0 1px 5px #08383d21; }
+.product-solospace .product-tour-panel.is-phone-preview .product-tour-image img { border-color: #0b2a2e; box-shadow: 0 10px 25px #06262a30; }
+
+/* Home page: SoloSpace in the app preview. */
+.app-stage[data-active-app=solospace] { --app-tint: #f4ead6; background: #0b3338; }
+/* Seven apps: on a phone the last one takes a full row again (SecuriBeacon's
+   sheet set six to an even grid). */
+@media (max-width: 700px) {
+  .home-page .app-switcher button:last-child { grid-column: 1 / -1; flex-direction: row; text-align: left; min-height: 76px; gap: .85rem; }
+  .home-page .app-switcher button:last-child small { display: block; }
+}
