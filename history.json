@@ -377,6 +377,13 @@
    "started": "2026-11-29T03:22:08Z",
    "svc": "github",
    "title": "Incident with Actions"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-11-30T12:22:44Z",
+   "svc": "creditsafe",
+   "title": "KYC Protect Downtime"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
