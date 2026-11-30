@@ -384,6 +384,13 @@
    "started": "2026-11-30T12:22:44Z",
    "svc": "creditsafe",
    "title": "KYC Protect Downtime"
+  },
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-11-30T20:45:58Z",
+   "svc": "chatgpt",
+   "title": "Elevated errors in ChatGPT"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

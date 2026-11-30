@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-11-30T20:45:37Z",
+ "attempted_at": "2026-11-30T21:36:49Z",
  "banners": [],
- "checked_at": "2026-11-30T20:45:37Z",
+ "checked_at": "2026-11-30T21:36:49Z",
  "counts": {
   "major": 0,
-  "minor": 4,
-  "ok": 72,
+  "minor": 5,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-11-30T20:45:58Z",
+   "svc": "chatgpt",
+   "title": "Elevated errors in ChatGPT"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -469,10 +476,18 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We’ve applied a mitigation, and error rates for ChatGPT conversations have decreased. We’re monitoring the affected services to confirm recovery.",
+     "started": "2026-11-30T20:45:58Z",
+     "title": "Elevated errors in ChatGPT",
+     "url": "https://status.openai.com"
+    }
+   ],
+   "level": "minor",
    "name": "ChatGPT (OpenAI)",
    "notes": [],
+   "since": "2026-11-30T20:45:58Z",
    "source": "official"
   },
   "claude": {
@@ -890,7 +905,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "10 smaller notices on their status page that should not affect most people."
+    "11 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1103,10 +1118,10 @@
    "n90": 1
   },
   "chatgpt": {
-   "m30": 3097,
-   "m90": 3097,
-   "n30": 5,
-   "n90": 5
+   "m30": 3147,
+   "m90": 3147,
+   "n30": 6,
+   "n90": 6
   },
   "claude": {
    "m30": 13537,
@@ -1121,8 +1136,8 @@
    "n90": 4
   },
   "creditsafe": {
-   "m30": 4754,
-   "m90": 4754,
+   "m30": 4806,
+   "m90": 4806,
    "n30": 2,
    "n90": 2
   },
@@ -1163,8 +1178,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 17642,
-   "m90": 17642,
+   "m30": 17693,
+   "m90": 17693,
    "n30": 1,
    "n90": 1
   },
@@ -1205,8 +1220,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 16228,
-   "m90": 16228,
+   "m30": 16279,
+   "m90": 16279,
    "n30": 2,
    "n90": 2
   },
@@ -1235,8 +1250,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 15998,
-   "m90": 15998,
+   "m30": 16049,
+   "m90": 16049,
    "n30": 1,
    "n90": 1
   },
