@@ -386,7 +386,7 @@
    "title": "KYC Protect Downtime"
   },
   {
-   "ended": "",
+   "ended": "2026-11-30T21:47:20Z",
    "level": "major",
    "started": "2026-11-30T20:45:58Z",
    "svc": "chatgpt",
