@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-01T16:14:53Z",
+ "attempted_at": "2026-12-01T16:56:05Z",
  "banners": [],
- "checked_at": "2026-12-01T16:14:53Z",
+ "checked_at": "2026-12-01T16:56:05Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 7,
+  "ok": 68,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-01T16:18:02Z",
+   "svc": "github",
+   "title": "Temporary degradation of Copilot Connectors (Preview)"
+  },
   {
    "ended": "2026-12-01T15:23:18Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-17T17:46:15Z",
    "svc": "chatgpt",
    "title": "Costs API data is delayed"
-  },
-  {
-   "ended": "2026-11-17T22:30:31Z",
-   "level": "major",
-   "started": "2026-11-17T16:45:00Z",
-   "svc": "apple",
-   "title": "iCloud Account & Sign In: issue"
   }
  ],
  "services": {
@@ -598,10 +598,18 @@
    "source": "official"
   },
   "github": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "The degradation has been mitigated. We are monitoring to ensure stability.",
+     "started": "2026-12-01T16:18:02Z",
+     "title": "Temporary degradation of Copilot Connectors (Preview)",
+     "url": "https://stspg.io/g5s9k33j80fq"
+    }
+   ],
+   "level": "minor",
    "name": "GitHub",
    "notes": [],
+   "since": "2026-12-01T16:18:02Z",
    "source": "official"
   },
   "gocardless": {
@@ -1178,8 +1186,8 @@
    "n90": 4
   },
   "creditsafe": {
-   "m30": 5924,
-   "m90": 5924,
+   "m30": 5965,
+   "m90": 5965,
    "n30": 2,
    "n90": 2
   },
@@ -1196,10 +1204,10 @@
    "n90": 1
   },
   "github": {
-   "m30": 455,
-   "m90": 455,
-   "n30": 8,
-   "n90": 8
+   "m30": 493,
+   "m90": 493,
+   "n30": 9,
+   "n90": 9
   },
   "godaddy": {
    "m30": 39,
@@ -1220,14 +1228,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 18811,
-   "m90": 18811,
+   "m30": 18852,
+   "m90": 18852,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 875,
-   "m90": 875,
+   "m30": 916,
+   "m90": 916,
    "n30": 1,
    "n90": 1
   },
@@ -1268,8 +1276,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 17397,
-   "m90": 17397,
+   "m30": 17438,
+   "m90": 17438,
    "n30": 2,
    "n90": 2
   },
@@ -1298,20 +1306,20 @@
    "n90": 1
   },
   "wise": {
-   "m30": 17167,
-   "m90": 17167,
+   "m30": 17208,
+   "m90": 17208,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 19671,
-   "m90": 19671,
+   "m30": 19712,
+   "m90": 19712,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 940,
-   "m90": 940,
+   "m30": 981,
+   "m90": 981,
    "n30": 5,
    "n90": 5
   }

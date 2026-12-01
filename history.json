@@ -440,6 +440,13 @@
    "started": "2026-12-01T14:43:33Z",
    "svc": "chatgpt",
    "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-01T16:18:02Z",
+   "svc": "github",
+   "title": "Temporary degradation of Copilot Connectors (Preview)"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
