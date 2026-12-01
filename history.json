@@ -454,6 +454,13 @@
    "started": "2026-12-01T18:08:38Z",
    "svc": "chatgpt",
    "title": "Degarded performance with Dots and Chat"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-01T18:47:17Z",
+   "svc": "github",
+   "title": "Intermittent Issues with Release Downloads"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-01T18:38:57Z",
+ "attempted_at": "2026-12-01T18:59:23Z",
  "banners": [],
- "checked_at": "2026-12-01T18:38:57Z",
+ "checked_at": "2026-12-01T18:59:23Z",
  "counts": {
   "major": 1,
-  "minor": 7,
-  "ok": 68,
+  "minor": 8,
+  "ok": 67,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-01T18:47:17Z",
+   "svc": "github",
+   "title": "Intermittent Issues with Release Downloads"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-17T19:36:39Z",
    "svc": "dropbox",
    "title": "Sign in with Apple is not working as expected for some users"
-  },
-  {
-   "ended": "2026-11-18T00:45:05Z",
-   "level": "minor",
-   "started": "2026-11-17T19:00:24Z",
-   "svc": "notion",
-   "title": "Login with Apple unavailable"
   }
  ],
  "services": {
@@ -606,10 +606,18 @@
    "source": "official"
   },
   "github": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Customers may experience intermittent 618 response codes when fetching release assets. We’re investigating root cause and potential mitigations.",
+     "started": "2026-12-01T18:47:17Z",
+     "title": "Intermittent Issues with Release Downloads",
+     "url": "https://stspg.io/f3bpwqxlk6tb"
+    }
+   ],
+   "level": "minor",
    "name": "GitHub",
    "notes": [],
+   "since": "2026-12-01T18:47:17Z",
    "source": "official"
   },
   "gocardless": {
@@ -1168,8 +1176,8 @@
    "n90": 1
   },
   "chatgpt": {
-   "m30": 3227,
-   "m90": 3227,
+   "m30": 3247,
+   "m90": 3247,
    "n30": 8,
    "n90": 8
   },
@@ -1186,8 +1194,8 @@
    "n90": 4
   },
   "creditsafe": {
-   "m30": 6068,
-   "m90": 6068,
+   "m30": 6088,
+   "m90": 6088,
    "n30": 2,
    "n90": 2
   },
@@ -1204,10 +1212,10 @@
    "n90": 1
   },
   "github": {
-   "m30": 503,
-   "m90": 503,
-   "n30": 9,
-   "n90": 9
+   "m30": 515,
+   "m90": 515,
+   "n30": 10,
+   "n90": 10
   },
   "godaddy": {
    "m30": 39,
@@ -1228,14 +1236,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 18955,
-   "m90": 18955,
+   "m30": 18976,
+   "m90": 18976,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 1019,
-   "m90": 1019,
+   "m30": 1039,
+   "m90": 1039,
    "n30": 1,
    "n90": 1
   },
@@ -1276,8 +1284,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 17541,
-   "m90": 17541,
+   "m30": 17562,
+   "m90": 17562,
    "n30": 2,
    "n90": 2
   },
@@ -1306,20 +1314,20 @@
    "n90": 1
   },
   "wise": {
-   "m30": 17311,
-   "m90": 17311,
+   "m30": 17331,
+   "m90": 17331,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 19815,
-   "m90": 19815,
+   "m30": 19836,
+   "m90": 19836,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 1084,
-   "m90": 1084,
+   "m30": 1104,
+   "m90": 1104,
    "n30": 5,
    "n90": 5
   }
