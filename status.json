@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-01T14:42:12Z",
+ "attempted_at": "2026-12-01T15:13:05Z",
  "banners": [],
- "checked_at": "2026-12-01T14:42:12Z",
+ "checked_at": "2026-12-01T15:13:05Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 7,
+  "ok": 68,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-01T14:43:33Z",
+   "svc": "chatgpt",
+   "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-17T16:45:00Z",
    "svc": "apple",
    "title": "iCloud Account & Sign In: issue"
-  },
-  {
-   "ended": "2026-11-19T02:18:48Z",
-   "level": "minor",
-   "started": "2026-11-16T15:10:15Z",
-   "svc": "claude",
-   "title": "Claude unable to join meetings"
   }
  ],
  "services": {
@@ -504,10 +504,18 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+     "started": "2026-12-01T14:43:33Z",
+     "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+     "url": "https://status.openai.com"
+    }
+   ],
+   "level": "minor",
    "name": "ChatGPT (OpenAI)",
    "notes": [],
+   "since": "2026-12-01T14:43:33Z",
    "source": "official"
   },
   "claude": {
@@ -637,14 +645,16 @@
    "level": "ok",
    "name": "GOV.UK Notify",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "govpay": {
    "items": [],
    "level": "ok",
    "name": "GOV.UK Pay",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "hmrc": {
    "items": [],
@@ -792,7 +802,8 @@
    "level": "ok",
    "name": "GOV.UK One Login",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "onepassword": {
    "items": [],
@@ -918,7 +929,8 @@
    "level": "ok",
    "name": "Tide",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "tiktok": {
    "items": [],
@@ -1076,8 +1088,14 @@
   "godaddy": {},
   "google-cloud": {},
   "google-workspace": {},
-  "govnotify": {},
-  "govpay": {},
+  "govnotify": {
+   "errors": 1,
+   "last_error": "TimeoutError: The read operation timed out"
+  },
+  "govpay": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
   "hmrc": {},
   "hmrc-cis": {},
   "hmrc-ct": {},
@@ -1101,7 +1119,10 @@
   },
   "netlify": {},
   "notion": {},
-  "onelogin": {},
+  "onelogin": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
   "onepassword": {},
   "paypal": {},
   "playstation": {},
@@ -1123,7 +1144,10 @@
   "telegram": {
    "fails": 0
   },
-  "tide": {},
+  "tide": {
+   "errors": 1,
+   "last_error": "TimeoutError: The read operation timed out"
+  },
   "tiktok": {
    "fails": 0
   },
@@ -1166,10 +1190,10 @@
    "n90": 1
   },
   "chatgpt": {
-   "m30": 3158,
-   "m90": 3158,
-   "n30": 6,
-   "n90": 6
+   "m30": 3187,
+   "m90": 3187,
+   "n30": 7,
+   "n90": 7
   },
   "claude": {
    "m30": 13537,
@@ -1184,8 +1208,8 @@
    "n90": 4
   },
   "creditsafe": {
-   "m30": 5831,
-   "m90": 5831,
+   "m30": 5862,
+   "m90": 5862,
    "n30": 2,
    "n90": 2
   },
@@ -1226,14 +1250,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 18719,
-   "m90": 18719,
+   "m30": 18749,
+   "m90": 18749,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 782,
-   "m90": 782,
+   "m30": 813,
+   "m90": 813,
    "n30": 1,
    "n90": 1
   },
@@ -1274,8 +1298,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 17304,
-   "m90": 17304,
+   "m30": 17335,
+   "m90": 17335,
    "n30": 2,
    "n90": 2
   },
@@ -1304,20 +1328,20 @@
    "n90": 1
   },
   "wise": {
-   "m30": 17074,
-   "m90": 17074,
+   "m30": 17105,
+   "m90": 17105,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 19578,
-   "m90": 19578,
+   "m30": 19609,
+   "m90": 19609,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 847,
-   "m90": 847,
+   "m30": 878,
+   "m90": 878,
    "n30": 5,
    "n90": 5
   }

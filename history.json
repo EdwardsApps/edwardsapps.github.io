@@ -433,6 +433,13 @@
    "started": "2026-12-01T12:45:29Z",
    "svc": "zoom",
    "title": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-01T14:43:33Z",
+   "svc": "chatgpt",
+   "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
