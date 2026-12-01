@@ -391,6 +391,13 @@
    "started": "2026-11-30T20:45:58Z",
    "svc": "chatgpt",
    "title": "Elevated errors in ChatGPT"
+  },
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-01T01:21:36Z",
+   "svc": "xero",
+   "title": "Global: Xero Partner Hub - customers may be seeing errors and slowness in Partner Hub."
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
