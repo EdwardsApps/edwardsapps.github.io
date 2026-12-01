@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-01T02:24:09Z",
+ "attempted_at": "2026-12-01T03:15:30Z",
  "banners": [],
- "checked_at": "2026-12-01T02:24:09Z",
+ "checked_at": "2026-12-01T03:15:30Z",
  "counts": {
-  "major": 1,
+  "major": 0,
   "minor": 5,
-  "ok": 70,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
@@ -17,7 +17,7 @@
    "title": "Outlook.com: Service degradation"
   },
   {
-   "ended": "",
+   "ended": "2026-12-01T02:34:26Z",
    "level": "major",
    "started": "2026-12-01T01:21:36Z",
    "svc": "xero",
@@ -981,18 +981,10 @@
    "source": "official"
   },
   "xero": {
-   "items": [
-    {
-     "detail": "Our team has implemented a fix and we are currently monitoring the results.",
-     "started": "2026-12-01T01:21:36Z",
-     "title": "Global: Xero Partner Hub - customers may be seeing errors and slowness in Partner Hub.",
-     "url": "https://stspg.io/gx3zmfhnfck3"
-    }
-   ],
-   "level": "major",
+   "items": [],
+   "level": "ok",
    "name": "Xero",
    "notes": [],
-   "since": "2026-12-01T01:21:36Z",
    "source": "official"
   },
   "youtube": {
@@ -1158,8 +1150,8 @@
    "n90": 4
   },
   "creditsafe": {
-   "m30": 5093,
-   "m90": 5093,
+   "m30": 5144,
+   "m90": 5144,
    "n30": 2,
    "n90": 2
   },
@@ -1200,14 +1192,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 17981,
-   "m90": 17981,
+   "m30": 18032,
+   "m90": 18032,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 44,
-   "m90": 44,
+   "m30": 96,
+   "m90": 96,
    "n30": 1,
    "n90": 1
   },
@@ -1248,8 +1240,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 16566,
-   "m90": 16566,
+   "m30": 16618,
+   "m90": 16618,
    "n30": 2,
    "n90": 2
   },
@@ -1278,14 +1270,14 @@
    "n90": 1
   },
   "wise": {
-   "m30": 16336,
-   "m90": 16336,
+   "m30": 16388,
+   "m90": 16388,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 18888,
-   "m90": 18888,
+   "m30": 18898,
+   "m90": 18898,
    "n30": 2,
    "n90": 2
   },
