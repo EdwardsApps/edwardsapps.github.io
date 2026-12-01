@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-01T15:13:05Z",
+ "attempted_at": "2026-12-01T16:14:53Z",
  "banners": [],
- "checked_at": "2026-12-01T15:13:05Z",
+ "checked_at": "2026-12-01T16:14:53Z",
  "counts": {
   "major": 1,
-  "minor": 7,
-  "ok": 68,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-01T15:23:18Z",
    "level": "minor",
    "started": "2026-12-01T14:43:33Z",
    "svc": "chatgpt",
@@ -504,18 +504,10 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [
-    {
-     "detail": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-     "started": "2026-12-01T14:43:33Z",
-     "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
-     "url": "https://status.openai.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "ChatGPT (OpenAI)",
    "notes": [],
-   "since": "2026-12-01T14:43:33Z",
    "source": "official"
   },
   "claude": {
@@ -645,16 +637,14 @@
    "level": "ok",
    "name": "GOV.UK Notify",
    "notes": [],
-   "source": "official",
-   "stale": true
+   "source": "official"
   },
   "govpay": {
    "items": [],
    "level": "ok",
    "name": "GOV.UK Pay",
    "notes": [],
-   "source": "official",
-   "stale": true
+   "source": "official"
   },
   "hmrc": {
    "items": [],
@@ -802,8 +792,7 @@
    "level": "ok",
    "name": "GOV.UK One Login",
    "notes": [],
-   "source": "official",
-   "stale": true
+   "source": "official"
   },
   "onepassword": {
    "items": [],
@@ -843,13 +832,7 @@
   "sage": {
    "items": [
     {
-     "detail": "An issue was identified that was preventing customers in the UK from exporting inventory detail report. Customers were presented with error message “Finished without file, please retry”. The issue is now resolved and the service is…",
-     "started": "2026-12-01T09:01:21Z",
-     "title": "Brightpearl - Operational",
-     "url": "https://stspg.io/gpk04m0hmcjy"
-    },
-    {
-     "detail": "Investigations continue to add a fix for customersunable to onboard or reauthenticate with Barclays Bank from Sage Sole Trader.",
+     "detail": "Investigations continue to add a fix for customers that are unable to onboard or reauthenticate with Barclays Bank from Sage Sole Trader.",
      "started": "2026-11-23T15:43:57Z",
      "title": "Banking Service - Partial Outage",
      "url": "https://stspg.io/jmpww7gt96ht"
@@ -929,8 +912,7 @@
    "level": "ok",
    "name": "Tide",
    "notes": [],
-   "source": "official",
-   "stale": true
+   "source": "official"
   },
   "tiktok": {
    "items": [],
@@ -1088,14 +1070,8 @@
   "godaddy": {},
   "google-cloud": {},
   "google-workspace": {},
-  "govnotify": {
-   "errors": 1,
-   "last_error": "TimeoutError: The read operation timed out"
-  },
-  "govpay": {
-   "errors": 1,
-   "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
-  },
+  "govnotify": {},
+  "govpay": {},
   "hmrc": {},
   "hmrc-cis": {},
   "hmrc-ct": {},
@@ -1119,10 +1095,7 @@
   },
   "netlify": {},
   "notion": {},
-  "onelogin": {
-   "errors": 1,
-   "last_error": "HTTPError: HTTP Error 503: Service Unavailable"
-  },
+  "onelogin": {},
   "onepassword": {},
   "paypal": {},
   "playstation": {},
@@ -1144,10 +1117,7 @@
   "telegram": {
    "fails": 0
   },
-  "tide": {
-   "errors": 1,
-   "last_error": "TimeoutError: The read operation timed out"
-  },
+  "tide": {},
   "tiktok": {
    "fails": 0
   },
@@ -1190,8 +1160,8 @@
    "n90": 1
   },
   "chatgpt": {
-   "m30": 3187,
-   "m90": 3187,
+   "m30": 3197,
+   "m90": 3197,
    "n30": 7,
    "n90": 7
   },
@@ -1208,8 +1178,8 @@
    "n90": 4
   },
   "creditsafe": {
-   "m30": 5862,
-   "m90": 5862,
+   "m30": 5924,
+   "m90": 5924,
    "n30": 2,
    "n90": 2
   },
@@ -1250,14 +1220,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 18749,
-   "m90": 18749,
+   "m30": 18811,
+   "m90": 18811,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 813,
-   "m90": 813,
+   "m30": 875,
+   "m90": 875,
    "n30": 1,
    "n90": 1
   },
@@ -1298,8 +1268,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 17335,
-   "m90": 17335,
+   "m30": 17397,
+   "m90": 17397,
    "n30": 2,
    "n90": 2
   },
@@ -1328,20 +1298,20 @@
    "n90": 1
   },
   "wise": {
-   "m30": 17105,
-   "m90": 17105,
+   "m30": 17167,
+   "m90": 17167,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 19609,
-   "m90": 19609,
+   "m30": 19671,
+   "m90": 19671,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 878,
-   "m90": 878,
+   "m30": 940,
+   "m90": 940,
    "n30": 5,
    "n90": 5
   }
