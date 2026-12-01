@@ -461,6 +461,13 @@
    "started": "2026-12-01T18:47:17Z",
    "svc": "github",
    "title": "Intermittent Issues with Release Downloads"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-01T21:27:08Z",
+   "svc": "github",
+   "title": "Increased latency for GitHub notifications"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

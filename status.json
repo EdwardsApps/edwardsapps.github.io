@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-01T21:23:09Z",
+ "attempted_at": "2026-12-01T21:53:51Z",
  "banners": [],
- "checked_at": "2026-12-01T21:23:09Z",
+ "checked_at": "2026-12-01T21:53:51Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 7,
+  "ok": 68,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-01T21:27:08Z",
+   "svc": "github",
+   "title": "Increased latency for GitHub notifications"
+  },
   {
    "ended": "2026-12-01T20:31:42Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-18T09:00:12Z",
    "svc": "github",
    "title": "Degraded Availability for MAI Code 2 Flash in Copilot"
-  },
-  {
-   "ended": "2026-11-17T22:30:31Z",
-   "level": "minor",
-   "started": "2026-11-17T19:36:39Z",
-   "svc": "dropbox",
-   "title": "Sign in with Apple is not working as expected for some users"
   }
  ],
  "services": {
@@ -598,10 +598,18 @@
    "source": "official"
   },
   "github": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We’re investigating increased latency affecting GitHub notifications. We’ll share updates as we learn more.",
+     "started": "2026-12-01T21:27:08Z",
+     "title": "Increased latency for GitHub notifications",
+     "url": "https://stspg.io/y5qt5d0rtsxh"
+    }
+   ],
+   "level": "minor",
    "name": "GitHub",
    "notes": [],
+   "since": "2026-12-01T21:27:08Z",
    "source": "official"
   },
   "gocardless": {
@@ -1178,8 +1186,8 @@
    "n90": 4
   },
   "creditsafe": {
-   "m30": 6232,
-   "m90": 6232,
+   "m30": 6263,
+   "m90": 6263,
    "n30": 2,
    "n90": 2
   },
@@ -1196,10 +1204,10 @@
    "n90": 1
   },
   "github": {
-   "m30": 607,
-   "m90": 607,
-   "n30": 10,
-   "n90": 10
+   "m30": 633,
+   "m90": 633,
+   "n30": 11,
+   "n90": 11
   },
   "godaddy": {
    "m30": 39,
@@ -1220,14 +1228,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 19120,
-   "m90": 19120,
+   "m30": 19150,
+   "m90": 19150,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 1183,
-   "m90": 1183,
+   "m30": 1214,
+   "m90": 1214,
    "n30": 1,
    "n90": 1
   },
@@ -1268,8 +1276,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 17705,
-   "m90": 17705,
+   "m30": 17736,
+   "m90": 17736,
    "n30": 2,
    "n90": 2
   },
@@ -1298,20 +1306,20 @@
    "n90": 1
   },
   "wise": {
-   "m30": 17475,
-   "m90": 17475,
+   "m30": 17506,
+   "m90": 17506,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 19979,
-   "m90": 19979,
+   "m30": 20010,
+   "m90": 20010,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 1248,
-   "m90": 1248,
+   "m30": 1279,
+   "m90": 1279,
    "n30": 5,
    "n90": 5
   }
