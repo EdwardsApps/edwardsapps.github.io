@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-01T07:21:15Z",
+ "attempted_at": "2026-12-01T08:02:12Z",
  "banners": [],
- "checked_at": "2026-12-01T07:21:15Z",
+ "checked_at": "2026-12-01T08:02:12Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-01T07:24:57Z",
+   "svc": "zoom",
+   "title": "Service Degradation Affecting Meeting AI Summary in EU Region"
+  },
   {
    "ended": "2026-12-01T04:16:50Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-16T13:22:04Z",
    "svc": "sage",
    "title": "Banking Service - Partial Outage"
-  },
-  {
-   "ended": "2026-11-25T11:37:53Z",
-   "level": "major",
-   "started": "2026-11-12T09:51:10Z",
-   "svc": "xero",
-   "title": "UK: CIS - Error when verifying CIS contractors"
   }
  ],
  "services": {
@@ -1017,12 +1017,20 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "The issue affecting Meeting AI Summary in EU region has been successfully resolved. Our team will continue to monitor the situation closely and keep you informed of any further developments.",
+     "started": "2026-12-01T07:24:57Z",
+     "title": "Service Degradation Affecting Meeting AI Summary in EU Region",
+     "url": "https://stspg.io/98hq1m8jvmsy"
+    }
+   ],
+   "level": "minor",
    "name": "Zoom",
    "notes": [
     "Planned maintenance under way: Zoom Phone Maintenance: EU02 - FRA4 Data Center: November 30, 2026"
    ],
+   "since": "2026-12-01T07:24:57Z",
    "source": "official"
   }
  },
@@ -1172,8 +1180,8 @@
    "n90": 4
   },
   "creditsafe": {
-   "m30": 5390,
-   "m90": 5390,
+   "m30": 5431,
+   "m90": 5431,
    "n30": 2,
    "n90": 2
   },
@@ -1214,14 +1222,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 18278,
-   "m90": 18278,
+   "m30": 18319,
+   "m90": 18319,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 341,
-   "m90": 341,
+   "m30": 382,
+   "m90": 382,
    "n30": 1,
    "n90": 1
   },
@@ -1262,8 +1270,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 16863,
-   "m90": 16863,
+   "m30": 16904,
+   "m90": 16904,
    "n30": 2,
    "n90": 2
   },
@@ -1292,22 +1300,22 @@
    "n90": 1
   },
   "wise": {
-   "m30": 16633,
-   "m90": 16633,
+   "m30": 16674,
+   "m90": 16674,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 19137,
-   "m90": 19137,
+   "m30": 19178,
+   "m90": 19178,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 684,
-   "m90": 684,
-   "n30": 3,
-   "n90": 3
+   "m30": 721,
+   "m90": 721,
+   "n30": 4,
+   "n90": 4
   }
  },
  "tracking_since": "2026-11-17T20:55:16Z",
