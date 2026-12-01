@@ -426,6 +426,13 @@
    "started": "2026-12-01T07:24:57Z",
    "svc": "zoom",
    "title": "Service Degradation Affecting Meeting AI Summary in EU Region"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-01T12:45:29Z",
+   "svc": "zoom",
+   "title": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

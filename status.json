@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-01T12:38:59Z",
+ "attempted_at": "2026-12-01T14:42:12Z",
  "banners": [],
- "checked_at": "2026-12-01T12:38:59Z",
+ "checked_at": "2026-12-01T14:42:12Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-01T12:45:29Z",
+   "svc": "zoom",
+   "title": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China"
+  },
   {
    "ended": "2026-12-01T08:12:26Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-16T15:10:15Z",
    "svc": "claude",
    "title": "Claude unable to join meetings"
-  },
-  {
-   "ended": "2026-11-20T14:28:34Z",
-   "level": "minor",
-   "started": "2026-11-16T13:22:04Z",
-   "svc": "sage",
-   "title": "Banking Service - Partial Outage"
   }
  ],
  "services": {
@@ -939,7 +939,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "6 smaller notices on their status page that should not affect most people."
+    "4 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1023,12 +1023,18 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [],
-   "level": "ok",
-   "name": "Zoom",
-   "notes": [
-    "Planned maintenance under way: Zoom Phone Maintenance: EU02 - FRA4 Data Center: November 30, 2026"
+   "items": [
+    {
+     "detail": "We have successfully identified the root cause affecting Zoom Phone Outbound Calls for a Subset of Users in China. Our team is actively working with our underlying carrier on a resolution, we will keep you informed with timely updates as…",
+     "started": "2026-12-01T12:45:29Z",
+     "title": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
+     "url": "https://stspg.io/bl75vnhj3bjz"
+    }
    ],
+   "level": "minor",
+   "name": "Zoom",
+   "notes": [],
+   "since": "2026-12-01T12:45:29Z",
    "source": "official"
   }
  },
@@ -1178,8 +1184,8 @@
    "n90": 4
   },
   "creditsafe": {
-   "m30": 5708,
-   "m90": 5708,
+   "m30": 5831,
+   "m90": 5831,
    "n30": 2,
    "n90": 2
   },
@@ -1220,14 +1226,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 18595,
-   "m90": 18595,
+   "m30": 18719,
+   "m90": 18719,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 659,
-   "m90": 659,
+   "m30": 782,
+   "m90": 782,
    "n30": 1,
    "n90": 1
   },
@@ -1268,8 +1274,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 17181,
-   "m90": 17181,
+   "m30": 17304,
+   "m90": 17304,
    "n30": 2,
    "n90": 2
   },
@@ -1298,22 +1304,22 @@
    "n90": 1
   },
   "wise": {
-   "m30": 16951,
-   "m90": 16951,
+   "m30": 17074,
+   "m90": 17074,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 19455,
-   "m90": 19455,
+   "m30": 19578,
+   "m90": 19578,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 731,
-   "m90": 731,
-   "n30": 4,
-   "n90": 4
+   "m30": 847,
+   "m90": 847,
+   "n30": 5,
+   "n90": 5
   }
  },
  "tracking_since": "2026-11-17T20:55:16Z",
