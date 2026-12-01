@@ -412,6 +412,13 @@
    "started": "2026-12-01T03:21:23Z",
    "svc": "xero",
    "title": "Global: Xero Partner Hub - customers may be seeing errors and slowness in Partner Hub."
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-01T03:37:13Z",
+   "svc": "zoom",
+   "title": "Service Degradation Affecting Zoom Marketplace App"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
