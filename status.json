@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-01T18:59:23Z",
+ "attempted_at": "2026-12-01T20:21:29Z",
  "banners": [],
- "checked_at": "2026-12-01T18:59:23Z",
+ "checked_at": "2026-12-01T20:21:29Z",
  "counts": {
   "major": 1,
-  "minor": 8,
-  "ok": 67,
+  "minor": 7,
+  "ok": 68,
   "unknown": 0
  },
  "recent": [
@@ -17,7 +17,7 @@
    "title": "Intermittent Issues with Release Downloads"
   },
   {
-   "ended": "",
+   "ended": "2026-12-01T19:09:41Z",
    "level": "minor",
    "started": "2026-12-01T18:08:38Z",
    "svc": "chatgpt",
@@ -504,18 +504,10 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [
-    {
-     "detail": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-     "started": "2026-12-01T18:08:38Z",
-     "title": "Degraded performance with Dots and Chat",
-     "url": "https://status.openai.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "ChatGPT (OpenAI)",
    "notes": [],
-   "since": "2026-12-01T18:08:38Z",
    "source": "official"
   },
   "claude": {
@@ -530,7 +522,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "1 smaller notice on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -608,7 +600,7 @@
   "github": {
    "items": [
     {
-     "detail": "Customers may experience intermittent 618 response codes when fetching release assets. We’re investigating root cause and potential mitigations.",
+     "detail": "The degradation has been mitigated. We are monitoring to ensure stability.",
      "started": "2026-12-01T18:47:17Z",
      "title": "Intermittent Issues with Release Downloads",
      "url": "https://stspg.io/f3bpwqxlk6tb"
@@ -1176,8 +1168,8 @@
    "n90": 1
   },
   "chatgpt": {
-   "m30": 3247,
-   "m90": 3247,
+   "m30": 3258,
+   "m90": 3258,
    "n30": 8,
    "n90": 8
   },
@@ -1194,8 +1186,8 @@
    "n90": 4
   },
   "creditsafe": {
-   "m30": 6088,
-   "m90": 6088,
+   "m30": 6170,
+   "m90": 6170,
    "n30": 2,
    "n90": 2
   },
@@ -1212,8 +1204,8 @@
    "n90": 1
   },
   "github": {
-   "m30": 515,
-   "m90": 515,
+   "m30": 597,
+   "m90": 597,
    "n30": 10,
    "n90": 10
   },
@@ -1236,14 +1228,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 18976,
-   "m90": 18976,
+   "m30": 19058,
+   "m90": 19058,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 1039,
-   "m90": 1039,
+   "m30": 1122,
+   "m90": 1122,
    "n30": 1,
    "n90": 1
   },
@@ -1284,8 +1276,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 17562,
-   "m90": 17562,
+   "m30": 17644,
+   "m90": 17644,
    "n30": 2,
    "n90": 2
   },
@@ -1314,20 +1306,20 @@
    "n90": 1
   },
   "wise": {
-   "m30": 17331,
-   "m90": 17331,
+   "m30": 17414,
+   "m90": 17414,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 19836,
-   "m90": 19836,
+   "m30": 19918,
+   "m90": 19918,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 1104,
-   "m90": 1104,
+   "m30": 1187,
+   "m90": 1187,
    "n30": 5,
    "n90": 5
   }
