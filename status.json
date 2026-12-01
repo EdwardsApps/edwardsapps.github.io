@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-01T21:53:51Z",
+ "attempted_at": "2026-12-01T23:05:45Z",
  "banners": [],
- "checked_at": "2026-12-01T21:53:51Z",
+ "checked_at": "2026-12-01T23:05:45Z",
  "counts": {
   "major": 1,
-  "minor": 7,
-  "ok": 68,
+  "minor": 8,
+  "ok": 67,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-01T22:02:51Z",
+   "svc": "gocardless",
+   "title": "BECS NZ Payouts Delayed - December 2, 2026"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-18T14:43:08Z",
    "svc": "hmrc-cis",
    "title": "CIS subcontractor verification delays"
-  },
-  {
-   "ended": "2026-11-18T09:35:21Z",
-   "level": "minor",
-   "started": "2026-11-18T09:00:12Z",
-   "svc": "github",
-   "title": "Degraded Availability for MAI Code 2 Flash in Copilot"
   }
  ],
  "services": {
@@ -600,7 +600,7 @@
   "github": {
    "items": [
     {
-     "detail": "We’re investigating increased latency affecting GitHub notifications. We’ll share updates as we learn more.",
+     "detail": "We identified the source of increased GitHub notifications latency and are implementing a mitigation. We will provide another update as more progress is available.",
      "started": "2026-12-01T21:27:08Z",
      "title": "Increased latency for GitHub notifications",
      "url": "https://stspg.io/y5qt5d0rtsxh"
@@ -613,10 +613,18 @@
    "source": "official"
   },
   "gocardless": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We are currently experiencing a connection issue with our banking partner, affecting a number of BECS NZ payouts and collections scheduled for December 2, 2026. As a result, these payments are delayed. Our team is working closely with the…",
+     "started": "2026-12-01T22:02:51Z",
+     "title": "BECS NZ Payouts Delayed - December 2, 2026",
+     "url": "https://www.gocardless-status.com"
+    }
+   ],
+   "level": "minor",
    "name": "GoCardless",
    "notes": [],
+   "since": "2026-12-01T22:02:51Z",
    "source": "official"
   },
   "godaddy": {
@@ -1186,8 +1194,8 @@
    "n90": 4
   },
   "creditsafe": {
-   "m30": 6263,
-   "m90": 6263,
+   "m30": 6335,
+   "m90": 6335,
    "n30": 2,
    "n90": 2
   },
@@ -1204,10 +1212,16 @@
    "n90": 1
   },
   "github": {
-   "m30": 633,
-   "m90": 633,
+   "m30": 705,
+   "m90": 705,
    "n30": 11,
    "n90": 11
+  },
+  "gocardless": {
+   "m30": 62,
+   "m90": 62,
+   "n30": 1,
+   "n90": 1
   },
   "godaddy": {
    "m30": 39,
@@ -1228,14 +1242,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 19150,
-   "m90": 19150,
+   "m30": 19222,
+   "m90": 19222,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 1214,
-   "m90": 1214,
+   "m30": 1286,
+   "m90": 1286,
    "n30": 1,
    "n90": 1
   },
@@ -1276,8 +1290,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 17736,
-   "m90": 17736,
+   "m30": 17808,
+   "m90": 17808,
    "n30": 2,
    "n90": 2
   },
@@ -1306,20 +1320,20 @@
    "n90": 1
   },
   "wise": {
-   "m30": 17506,
-   "m90": 17506,
+   "m30": 17578,
+   "m90": 17578,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 20010,
-   "m90": 20010,
+   "m30": 20082,
+   "m90": 20082,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 1279,
-   "m90": 1279,
+   "m30": 1351,
+   "m90": 1351,
    "n30": 5,
    "n90": 5
   }

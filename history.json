@@ -468,6 +468,13 @@
    "started": "2026-12-01T21:27:08Z",
    "svc": "github",
    "title": "Increased latency for GitHub notifications"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-01T22:02:51Z",
+   "svc": "gocardless",
+   "title": "BECS NZ Payouts Delayed - December 2, 2026"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
