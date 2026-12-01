@@ -405,6 +405,13 @@
    "started": "2026-12-01T01:39:27Z",
    "svc": "microsoft365",
    "title": "Outlook.com: Service degradation"
+  },
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-01T03:21:23Z",
+   "svc": "xero",
+   "title": "Global: Xero Partner Hub - customers may be seeing errors and slowness in Partner Hub."
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
