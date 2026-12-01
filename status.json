@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-01T18:08:17Z",
+ "attempted_at": "2026-12-01T18:38:57Z",
  "banners": [],
- "checked_at": "2026-12-01T18:08:17Z",
+ "checked_at": "2026-12-01T18:38:57Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 7,
+  "ok": 68,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-01T18:08:38Z",
+   "svc": "chatgpt",
+   "title": "Degarded performance with Dots and Chat"
+  },
   {
    "ended": "2026-12-01T17:06:33Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-17T19:00:24Z",
    "svc": "notion",
    "title": "Login with Apple unavailable"
-  },
-  {
-   "ended": "2026-11-18T17:16:29Z",
-   "level": "minor",
-   "started": "2026-11-17T17:46:15Z",
-   "svc": "chatgpt",
-   "title": "Costs API data is delayed"
   }
  ],
  "services": {
@@ -504,10 +504,18 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+     "started": "2026-12-01T18:08:38Z",
+     "title": "Degraded performance with Dots and Chat",
+     "url": "https://status.openai.com"
+    }
+   ],
+   "level": "minor",
    "name": "ChatGPT (OpenAI)",
    "notes": [],
+   "since": "2026-12-01T18:08:38Z",
    "source": "official"
   },
   "claude": {
@@ -595,8 +603,7 @@
    "level": "ok",
    "name": "FreeAgent",
    "notes": [],
-   "source": "official",
-   "stale": true
+   "source": "official"
   },
   "github": {
    "items": [],
@@ -638,16 +645,14 @@
    "level": "ok",
    "name": "GOV.UK Notify",
    "notes": [],
-   "source": "official",
-   "stale": true
+   "source": "official"
   },
   "govpay": {
    "items": [],
    "level": "ok",
    "name": "GOV.UK Pay",
    "notes": [],
-   "source": "official",
-   "stale": true
+   "source": "official"
   },
   "hmrc": {
    "items": [],
@@ -795,8 +800,7 @@
    "level": "ok",
    "name": "GOV.UK One Login",
    "notes": [],
-   "source": "official",
-   "stale": true
+   "source": "official"
   },
   "onepassword": {
    "items": [],
@@ -916,8 +920,7 @@
    "level": "ok",
    "name": "Tide",
    "notes": [],
-   "source": "official",
-   "stale": true
+   "source": "official"
   },
   "tiktok": {
    "items": [],
@@ -1069,23 +1072,14 @@
    "fails": 0
   },
   "figma": {},
-  "freeagent": {
-   "errors": 1,
-   "last_error": "TimeoutError: The read operation timed out"
-  },
+  "freeagent": {},
   "github": {},
   "gocardless": {},
   "godaddy": {},
   "google-cloud": {},
   "google-workspace": {},
-  "govnotify": {
-   "errors": 1,
-   "last_error": "TimeoutError: The read operation timed out"
-  },
-  "govpay": {
-   "errors": 1,
-   "last_error": "TimeoutError: The read operation timed out"
-  },
+  "govnotify": {},
+  "govpay": {},
   "hmrc": {},
   "hmrc-cis": {},
   "hmrc-ct": {},
@@ -1109,10 +1103,7 @@
   },
   "netlify": {},
   "notion": {},
-  "onelogin": {
-   "errors": 1,
-   "last_error": "TimeoutError: The read operation timed out"
-  },
+  "onelogin": {},
   "onepassword": {},
   "paypal": {},
   "playstation": {},
@@ -1134,10 +1125,7 @@
   "telegram": {
    "fails": 0
   },
-  "tide": {
-   "errors": 1,
-   "last_error": "TimeoutError: The read operation timed out"
-  },
+  "tide": {},
   "tiktok": {
    "fails": 0
   },
@@ -1180,10 +1168,10 @@
    "n90": 1
   },
   "chatgpt": {
-   "m30": 3197,
-   "m90": 3197,
-   "n30": 7,
-   "n90": 7
+   "m30": 3227,
+   "m90": 3227,
+   "n30": 8,
+   "n90": 8
   },
   "claude": {
    "m30": 13537,
@@ -1198,8 +1186,8 @@
    "n90": 4
   },
   "creditsafe": {
-   "m30": 6037,
-   "m90": 6037,
+   "m30": 6068,
+   "m90": 6068,
    "n30": 2,
    "n90": 2
   },
@@ -1240,14 +1228,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 18925,
-   "m90": 18925,
+   "m30": 18955,
+   "m90": 18955,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 988,
-   "m90": 988,
+   "m30": 1019,
+   "m90": 1019,
    "n30": 1,
    "n90": 1
   },
@@ -1288,8 +1276,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 17510,
-   "m90": 17510,
+   "m30": 17541,
+   "m90": 17541,
    "n30": 2,
    "n90": 2
   },
@@ -1318,20 +1306,20 @@
    "n90": 1
   },
   "wise": {
-   "m30": 17280,
-   "m90": 17280,
+   "m30": 17311,
+   "m90": 17311,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 19784,
-   "m90": 19784,
+   "m30": 19815,
+   "m90": 19815,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 1053,
-   "m90": 1053,
+   "m30": 1084,
+   "m90": 1084,
    "n30": 5,
    "n90": 5
   }

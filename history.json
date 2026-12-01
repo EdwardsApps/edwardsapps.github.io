@@ -447,6 +447,13 @@
    "started": "2026-12-01T16:18:02Z",
    "svc": "github",
    "title": "Temporary degradation of Copilot Connectors (Preview)"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-01T18:08:38Z",
+   "svc": "chatgpt",
+   "title": "Degarded performance with Dots and Chat"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
