@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-01T16:56:05Z",
+ "attempted_at": "2026-12-01T18:08:17Z",
  "banners": [],
- "checked_at": "2026-12-01T16:56:05Z",
+ "checked_at": "2026-12-01T18:08:17Z",
  "counts": {
   "major": 1,
-  "minor": 7,
-  "ok": 68,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-01T17:06:33Z",
    "level": "minor",
    "started": "2026-12-01T16:18:02Z",
    "svc": "github",
@@ -595,21 +595,14 @@
    "level": "ok",
    "name": "FreeAgent",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "github": {
-   "items": [
-    {
-     "detail": "The degradation has been mitigated. We are monitoring to ensure stability.",
-     "started": "2026-12-01T16:18:02Z",
-     "title": "Temporary degradation of Copilot Connectors (Preview)",
-     "url": "https://stspg.io/g5s9k33j80fq"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "GitHub",
    "notes": [],
-   "since": "2026-12-01T16:18:02Z",
    "source": "official"
   },
   "gocardless": {
@@ -645,14 +638,16 @@
    "level": "ok",
    "name": "GOV.UK Notify",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "govpay": {
    "items": [],
    "level": "ok",
    "name": "GOV.UK Pay",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "hmrc": {
    "items": [],
@@ -800,7 +795,8 @@
    "level": "ok",
    "name": "GOV.UK One Login",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "onepassword": {
    "items": [],
@@ -920,7 +916,8 @@
    "level": "ok",
    "name": "Tide",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "tiktok": {
    "items": [],
@@ -941,7 +938,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "4 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1072,14 +1069,23 @@
    "fails": 0
   },
   "figma": {},
-  "freeagent": {},
+  "freeagent": {
+   "errors": 1,
+   "last_error": "TimeoutError: The read operation timed out"
+  },
   "github": {},
   "gocardless": {},
   "godaddy": {},
   "google-cloud": {},
   "google-workspace": {},
-  "govnotify": {},
-  "govpay": {},
+  "govnotify": {
+   "errors": 1,
+   "last_error": "TimeoutError: The read operation timed out"
+  },
+  "govpay": {
+   "errors": 1,
+   "last_error": "TimeoutError: The read operation timed out"
+  },
   "hmrc": {},
   "hmrc-cis": {},
   "hmrc-ct": {},
@@ -1103,7 +1109,10 @@
   },
   "netlify": {},
   "notion": {},
-  "onelogin": {},
+  "onelogin": {
+   "errors": 1,
+   "last_error": "TimeoutError: The read operation timed out"
+  },
   "onepassword": {},
   "paypal": {},
   "playstation": {},
@@ -1125,7 +1134,10 @@
   "telegram": {
    "fails": 0
   },
-  "tide": {},
+  "tide": {
+   "errors": 1,
+   "last_error": "TimeoutError: The read operation timed out"
+  },
   "tiktok": {
    "fails": 0
   },
@@ -1186,8 +1198,8 @@
    "n90": 4
   },
   "creditsafe": {
-   "m30": 5965,
-   "m90": 5965,
+   "m30": 6037,
+   "m90": 6037,
    "n30": 2,
    "n90": 2
   },
@@ -1204,8 +1216,8 @@
    "n90": 1
   },
   "github": {
-   "m30": 493,
-   "m90": 493,
+   "m30": 503,
+   "m90": 503,
    "n30": 9,
    "n90": 9
   },
@@ -1228,14 +1240,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 18852,
-   "m90": 18852,
+   "m30": 18925,
+   "m90": 18925,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 916,
-   "m90": 916,
+   "m30": 988,
+   "m90": 988,
    "n30": 1,
    "n90": 1
   },
@@ -1276,8 +1288,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 17438,
-   "m90": 17438,
+   "m30": 17510,
+   "m90": 17510,
    "n30": 2,
    "n90": 2
   },
@@ -1306,20 +1318,20 @@
    "n90": 1
   },
   "wise": {
-   "m30": 17208,
-   "m90": 17208,
+   "m30": 17280,
+   "m90": 17280,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 19712,
-   "m90": 19712,
+   "m30": 19784,
+   "m90": 19784,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 981,
-   "m90": 981,
+   "m30": 1053,
+   "m90": 1053,
    "n30": 5,
    "n90": 5
   }
