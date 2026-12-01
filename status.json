@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-01T23:05:45Z",
+ "attempted_at": "2026-12-01T23:46:47Z",
  "banners": [],
- "checked_at": "2026-12-01T23:05:45Z",
+ "checked_at": "2026-12-01T23:46:47Z",
  "counts": {
   "major": 1,
-  "minor": 8,
-  "ok": 67,
+  "minor": 7,
+  "ok": 68,
   "unknown": 0
  },
  "recent": [
@@ -17,7 +17,7 @@
    "title": "BECS NZ Payouts Delayed - December 2, 2026"
   },
   {
-   "ended": "",
+   "ended": "2026-12-01T23:16:00Z",
    "level": "minor",
    "started": "2026-12-01T21:27:08Z",
    "svc": "github",
@@ -598,18 +598,10 @@
    "source": "official"
   },
   "github": {
-   "items": [
-    {
-     "detail": "We identified the source of increased GitHub notifications latency and are implementing a mitigation. We will provide another update as more progress is available.",
-     "started": "2026-12-01T21:27:08Z",
-     "title": "Increased latency for GitHub notifications",
-     "url": "https://stspg.io/y5qt5d0rtsxh"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "GitHub",
    "notes": [],
-   "since": "2026-12-01T21:27:08Z",
    "source": "official"
   },
   "gocardless": {
@@ -949,7 +941,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "4 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1194,8 +1186,8 @@
    "n90": 4
   },
   "creditsafe": {
-   "m30": 6335,
-   "m90": 6335,
+   "m30": 6376,
+   "m90": 6376,
    "n30": 2,
    "n90": 2
   },
@@ -1212,14 +1204,14 @@
    "n90": 1
   },
   "github": {
-   "m30": 705,
-   "m90": 705,
+   "m30": 715,
+   "m90": 715,
    "n30": 11,
    "n90": 11
   },
   "gocardless": {
-   "m30": 62,
-   "m90": 62,
+   "m30": 103,
+   "m90": 103,
    "n30": 1,
    "n90": 1
   },
@@ -1242,14 +1234,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 19222,
-   "m90": 19222,
+   "m30": 19263,
+   "m90": 19263,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 1286,
-   "m90": 1286,
+   "m30": 1327,
+   "m90": 1327,
    "n30": 1,
    "n90": 1
   },
@@ -1290,8 +1282,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 17808,
-   "m90": 17808,
+   "m30": 17849,
+   "m90": 17849,
    "n30": 2,
    "n90": 2
   },
@@ -1320,20 +1312,20 @@
    "n90": 1
   },
   "wise": {
-   "m30": 17578,
-   "m90": 17578,
+   "m30": 17619,
+   "m90": 17619,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 20082,
-   "m90": 20082,
+   "m30": 20123,
+   "m90": 20123,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 1351,
-   "m90": 1351,
+   "m30": 1392,
+   "m90": 1392,
    "n30": 5,
    "n90": 5
   }
