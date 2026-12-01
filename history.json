@@ -421,7 +421,7 @@
    "title": "Service Degradation Affecting Zoom Marketplace App"
   },
   {
-   "ended": "",
+   "ended": "2026-12-01T08:12:26Z",
    "level": "minor",
    "started": "2026-12-01T07:24:57Z",
    "svc": "zoom",
