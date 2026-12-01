@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-01T20:21:29Z",
+ "attempted_at": "2026-12-01T21:23:09Z",
  "banners": [],
- "checked_at": "2026-12-01T20:21:29Z",
+ "checked_at": "2026-12-01T21:23:09Z",
  "counts": {
   "major": 1,
-  "minor": 7,
-  "ok": 68,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-01T20:31:42Z",
    "level": "minor",
    "started": "2026-12-01T18:47:17Z",
    "svc": "github",
@@ -522,7 +522,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "1 smaller notice on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -598,18 +598,10 @@
    "source": "official"
   },
   "github": {
-   "items": [
-    {
-     "detail": "The degradation has been mitigated. We are monitoring to ensure stability.",
-     "started": "2026-12-01T18:47:17Z",
-     "title": "Intermittent Issues with Release Downloads",
-     "url": "https://stspg.io/f3bpwqxlk6tb"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "GitHub",
    "notes": [],
-   "since": "2026-12-01T18:47:17Z",
    "source": "official"
   },
   "gocardless": {
@@ -1186,8 +1178,8 @@
    "n90": 4
   },
   "creditsafe": {
-   "m30": 6170,
-   "m90": 6170,
+   "m30": 6232,
+   "m90": 6232,
    "n30": 2,
    "n90": 2
   },
@@ -1204,8 +1196,8 @@
    "n90": 1
   },
   "github": {
-   "m30": 597,
-   "m90": 597,
+   "m30": 607,
+   "m90": 607,
    "n30": 10,
    "n90": 10
   },
@@ -1228,14 +1220,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 19058,
-   "m90": 19058,
+   "m30": 19120,
+   "m90": 19120,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 1122,
-   "m90": 1122,
+   "m30": 1183,
+   "m90": 1183,
    "n30": 1,
    "n90": 1
   },
@@ -1276,8 +1268,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 17644,
-   "m90": 17644,
+   "m30": 17705,
+   "m90": 17705,
    "n30": 2,
    "n90": 2
   },
@@ -1306,20 +1298,20 @@
    "n90": 1
   },
   "wise": {
-   "m30": 17414,
-   "m90": 17414,
+   "m30": 17475,
+   "m90": 17475,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 19918,
-   "m90": 19918,
+   "m30": 19979,
+   "m90": 19979,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 1187,
-   "m90": 1187,
+   "m30": 1248,
+   "m90": 1248,
    "n30": 5,
    "n90": 5
   }
