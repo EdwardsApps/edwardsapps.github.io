@@ -1,14 +1,27 @@
 {
- "attempted_at": "2026-12-01T23:46:47Z",
- "banners": [],
- "checked_at": "2026-12-01T23:46:47Z",
+ "attempted_at": "2026-12-02T00:17:35Z",
+ "banners": [
+  {
+   "kind": "plumbing",
+   "svc": "cloudflare",
+   "text": "Cloudflare is reporting major problems. A great many unrelated websites and apps run on it, so other things may be slow or failing too. It is very unlikely to be your wifi."
+  }
+ ],
+ "checked_at": "2026-12-02T00:17:35Z",
  "counts": {
-  "major": 1,
+  "major": 2,
   "minor": 7,
-  "ok": 68,
+  "ok": 67,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-01T23:54:28Z",
+   "svc": "cloudflare",
+   "title": "Elevated errors for R2 uploads in Eastern North America"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +434,6 @@
    "started": "2026-11-18T15:52:00Z",
    "svc": "apple",
    "title": "Stocks: issue"
-  },
-  {
-   "ended": "",
-   "level": "minor",
-   "started": "2026-11-18T14:43:08Z",
-   "svc": "hmrc-cis",
-   "title": "CIS subcontractor verification delays"
   }
  ],
  "services": {
@@ -518,12 +524,20 @@
    "source": "official"
   },
   "cloudflare": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Cloudflare is investigating an increase in errors for Cloudflare R2. Some requests to write objects (for example PutObject and UploadPart) to buckets located in Eastern North America are failing with HTTP 500 or 503 errors, and some…",
+     "started": "2026-12-01T23:54:28Z",
+     "title": "Elevated errors for R2 uploads in Eastern North America",
+     "url": "https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8"
+    }
+   ],
+   "level": "major",
    "name": "Cloudflare",
    "notes": [
     "1 smaller notice on their status page that should not affect most people."
    ],
+   "since": "2026-12-01T23:54:28Z",
    "source": "official"
   },
   "companies-house": {
@@ -1180,14 +1194,14 @@
    "n90": 4
   },
   "cloudflare": {
-   "m30": 1545,
-   "m90": 1545,
-   "n30": 4,
-   "n90": 4
+   "m30": 1568,
+   "m90": 1568,
+   "n30": 5,
+   "n90": 5
   },
   "creditsafe": {
-   "m30": 6376,
-   "m90": 6376,
+   "m30": 6406,
+   "m90": 6406,
    "n30": 2,
    "n90": 2
   },
@@ -1210,8 +1224,8 @@
    "n90": 11
   },
   "gocardless": {
-   "m30": 103,
-   "m90": 103,
+   "m30": 134,
+   "m90": 134,
    "n30": 1,
    "n90": 1
   },
@@ -1234,14 +1248,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 19263,
-   "m90": 19263,
+   "m30": 19294,
+   "m90": 19294,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 1327,
-   "m90": 1327,
+   "m30": 1358,
+   "m90": 1358,
    "n30": 1,
    "n90": 1
   },
@@ -1282,8 +1296,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 17849,
-   "m90": 17849,
+   "m30": 17880,
+   "m90": 17880,
    "n30": 2,
    "n90": 2
   },
@@ -1312,20 +1326,20 @@
    "n90": 1
   },
   "wise": {
-   "m30": 17619,
-   "m90": 17619,
+   "m30": 17650,
+   "m90": 17650,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 20123,
-   "m90": 20123,
+   "m30": 20154,
+   "m90": 20154,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 1392,
-   "m90": 1392,
+   "m30": 1423,
+   "m90": 1423,
    "n30": 5,
    "n90": 5
   }

@@ -475,6 +475,13 @@
    "started": "2026-12-01T22:02:51Z",
    "svc": "gocardless",
    "title": "BECS NZ Payouts Delayed - December 2, 2026"
+  },
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-01T23:54:28Z",
+   "svc": "cloudflare",
+   "title": "Elevated errors for R2 uploads in Eastern North America"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
