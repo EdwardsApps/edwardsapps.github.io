@@ -1,5 +1,5 @@
 {
- "attempted_at": "2026-12-02T01:29:21Z",
+ "attempted_at": "2026-12-02T02:00:14Z",
  "banners": [
   {
    "kind": "plumbing",
@@ -7,16 +7,16 @@
    "text": "Cloudflare is reporting major problems. A great many unrelated websites and apps run on it, so other things may be slow or failing too. It is very unlikely to be your wifi."
   }
  ],
- "checked_at": "2026-12-02T01:29:21Z",
+ "checked_at": "2026-12-02T02:00:14Z",
  "counts": {
   "major": 2,
-  "minor": 7,
-  "ok": 67,
+  "minor": 6,
+  "ok": 68,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-02T01:39:37Z",
    "level": "minor",
    "started": "2026-12-02T00:23:04Z",
    "svc": "chatgpt",
@@ -510,18 +510,10 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [
-    {
-     "detail": "We’ve applied a mitigation to help this issue; some errors may continue to occur. We are monitoring the issue and will continue to update.",
-     "started": "2026-12-02T00:23:04Z",
-     "title": "Elevated errors with ChatGPT conversations",
-     "url": "https://status.openai.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "ChatGPT (OpenAI)",
    "notes": [],
-   "since": "2026-12-02T00:23:04Z",
    "source": "official"
   },
   "claude": {
@@ -534,7 +526,7 @@
   "cloudflare": {
    "items": [
     {
-     "detail": "Cloudflare is investigating an increase in errors for Cloudflare R2. Some requests to write objects (for example PutObject and UploadPart) to buckets located in Eastern North America are failing with HTTP 500 or 503 errors, and some…",
+     "detail": "A fix has been implemented and we are monitoring the results.",
      "started": "2026-12-01T23:54:28Z",
      "title": "Elevated errors for R2 uploads in Eastern North America",
      "url": "https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8"
@@ -1182,8 +1174,8 @@
    "n90": 1
   },
   "chatgpt": {
-   "m30": 3324,
-   "m90": 3324,
+   "m30": 3334,
+   "m90": 3334,
    "n30": 9,
    "n90": 9
   },
@@ -1194,14 +1186,14 @@
    "n90": 4
   },
   "cloudflare": {
-   "m30": 1639,
-   "m90": 1639,
+   "m30": 1670,
+   "m90": 1670,
    "n30": 5,
    "n90": 5
   },
   "creditsafe": {
-   "m30": 6478,
-   "m90": 6478,
+   "m30": 6509,
+   "m90": 6509,
    "n30": 2,
    "n90": 2
   },
@@ -1248,14 +1240,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 19366,
-   "m90": 19366,
+   "m30": 19397,
+   "m90": 19397,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 1429,
-   "m90": 1429,
+   "m30": 1460,
+   "m90": 1460,
    "n30": 1,
    "n90": 1
   },
@@ -1296,8 +1288,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 17951,
-   "m90": 17951,
+   "m30": 17982,
+   "m90": 17982,
    "n30": 2,
    "n90": 2
   },
@@ -1326,20 +1318,20 @@
    "n90": 1
   },
   "wise": {
-   "m30": 17721,
-   "m90": 17721,
+   "m30": 17752,
+   "m90": 17752,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 20225,
-   "m90": 20225,
+   "m30": 20256,
+   "m90": 20256,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 1494,
-   "m90": 1494,
+   "m30": 1525,
+   "m90": 1525,
    "n30": 5,
    "n90": 5
   }
