@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-02T23:02:56Z",
+ "attempted_at": "2026-12-03T00:56:03Z",
  "banners": [],
- "checked_at": "2026-12-02T23:02:56Z",
+ "checked_at": "2026-12-03T00:56:03Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-02T23:13:18Z",
    "level": "minor",
    "started": "2026-12-02T22:24:24Z",
    "svc": "github",
@@ -604,18 +604,10 @@
    "source": "official"
   },
   "github": {
-   "items": [
-    {
-     "detail": "We are continuing to process the backlog and will provide another update within 30 minutes.",
-     "started": "2026-12-02T22:24:24Z",
-     "title": "Disruption with some GitHub services",
-     "url": "https://stspg.io/y9p49lzj0f3f"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "GitHub",
    "notes": [],
-   "since": "2026-12-02T22:24:24Z",
    "source": "official"
   },
   "gocardless": {
@@ -954,7 +946,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "4 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1038,7 +1030,7 @@
   "zoom": {
    "items": [
     {
-     "detail": "Our team continues to work with our underlying carrier on a resolution, we will keep you informed with timely updates as progress is made.",
+     "detail": "The service degradation affecting Zoom Phone Outbound Calls for a Subset of Users in China has been successfully resolved. Our team will continue to monitor the situation closely and keep you informed of any further developments.",
      "started": "2026-12-01T12:45:29Z",
      "title": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
      "url": "https://stspg.io/bl75vnhj3bjz"
@@ -1046,7 +1038,9 @@
    ],
    "level": "minor",
    "name": "Zoom",
-   "notes": [],
+   "notes": [
+    "Planned maintenance under way: Zoom Phone Maintenance: EU02 - FRA4 Data Center: November 30, 2026"
+   ],
    "since": "2026-12-01T12:45:29Z",
    "source": "official"
   }
@@ -1203,8 +1197,8 @@
    "n90": 5
   },
   "creditsafe": {
-   "m30": 7772,
-   "m90": 7772,
+   "m30": 7885,
+   "m90": 7885,
    "n30": 2,
    "n90": 2
   },
@@ -1221,8 +1215,8 @@
    "n90": 1
   },
   "github": {
-   "m30": 1045,
-   "m90": 1045,
+   "m30": 1055,
+   "m90": 1055,
    "n30": 14,
    "n90": 14
   },
@@ -1251,8 +1245,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 20659,
-   "m90": 20659,
+   "m30": 20772,
+   "m90": 20772,
    "n30": 1,
    "n90": 1
   },
@@ -1293,8 +1287,8 @@
    "n90": 1
   },
   "onepassword": {
-   "m30": 400,
-   "m90": 400,
+   "m30": 513,
+   "m90": 513,
    "n30": 1,
    "n90": 1
   },
@@ -1305,8 +1299,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 19245,
-   "m90": 19245,
+   "m30": 19358,
+   "m90": 19358,
    "n30": 2,
    "n90": 2
   },
@@ -1335,8 +1329,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 19015,
-   "m90": 19015,
+   "m30": 19128,
+   "m90": 19128,
    "n30": 1,
    "n90": 1
   },
@@ -1347,8 +1341,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 2788,
-   "m90": 2788,
+   "m30": 2901,
+   "m90": 2901,
    "n30": 5,
    "n90": 5
   }
