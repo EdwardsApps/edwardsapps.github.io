@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-02T12:36:10Z",
+ "attempted_at": "2026-12-02T12:46:27Z",
  "banners": [],
- "checked_at": "2026-12-02T12:36:10Z",
+ "checked_at": "2026-12-02T12:46:27Z",
  "counts": {
   "major": 0,
-  "minor": 6,
-  "ok": 70,
+  "minor": 7,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-02T12:37:44Z",
+   "svc": "github",
+   "title": "Disruption with some GitHub services"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-19T15:56:02Z",
    "svc": "github",
    "title": "Degraded availability for GPT-6 Luna in Copilot"
-  },
-  {
-   "ended": "2026-11-19T09:38:15Z",
-   "level": "minor",
-   "started": "2026-11-19T09:10:24Z",
-   "svc": "claude",
-   "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2"
   }
  ],
  "services": {
@@ -598,10 +598,18 @@
    "source": "official"
   },
   "github": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We are investigating elevated error rates affecting requests to the MAI-Code-2 model. Some users may experience failed requests or temporary service unavailability. Our engineering team is actively investigating the issue and working to…",
+     "started": "2026-12-02T12:37:44Z",
+     "title": "Disruption with some GitHub services",
+     "url": "https://stspg.io/pf9wn8kj0jh1"
+    }
+   ],
+   "level": "minor",
    "name": "GitHub",
    "notes": [],
+   "since": "2026-12-02T12:37:44Z",
    "source": "official"
   },
   "gocardless": {
@@ -1182,8 +1190,8 @@
    "n90": 5
   },
   "creditsafe": {
-   "m30": 7145,
-   "m90": 7145,
+   "m30": 7155,
+   "m90": 7155,
    "n30": 2,
    "n90": 2
   },
@@ -1200,10 +1208,10 @@
    "n90": 1
   },
   "github": {
-   "m30": 715,
-   "m90": 715,
-   "n30": 11,
-   "n90": 11
+   "m30": 723,
+   "m90": 723,
+   "n30": 12,
+   "n90": 12
   },
   "gocardless": {
    "m30": 196,
@@ -1218,8 +1226,8 @@
    "n90": 2
   },
   "govnotify": {
-   "m30": 572,
-   "m90": 572,
+   "m30": 582,
+   "m90": 582,
    "n30": 2,
    "n90": 2
   },
@@ -1230,8 +1238,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 20033,
-   "m90": 20033,
+   "m30": 20043,
+   "m90": 20043,
    "n30": 1,
    "n90": 1
   },
@@ -1278,8 +1286,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 18618,
-   "m90": 18618,
+   "m30": 18629,
+   "m90": 18629,
    "n30": 2,
    "n90": 2
   },
@@ -1308,8 +1316,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 18388,
-   "m90": 18388,
+   "m30": 18399,
+   "m90": 18399,
    "n30": 1,
    "n90": 1
   },
@@ -1320,8 +1328,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 2161,
-   "m90": 2161,
+   "m30": 2171,
+   "m90": 2171,
    "n30": 5,
    "n90": 5
   }
