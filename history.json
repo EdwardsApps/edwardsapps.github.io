@@ -534,7 +534,7 @@
   },
   {
    "ended": "",
-   "level": "minor",
+   "level": "major",
    "started": "2026-12-02T16:26:01Z",
    "svc": "github",
    "title": "Incident with Webhooks and Actions"
