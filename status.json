@@ -1,5 +1,5 @@
 {
- "attempted_at": "2026-12-02T02:00:14Z",
+ "attempted_at": "2026-12-02T02:10:26Z",
  "banners": [
   {
    "kind": "plumbing",
@@ -7,11 +7,11 @@
    "text": "Cloudflare is reporting major problems. A great many unrelated websites and apps run on it, so other things may be slow or failing too. It is very unlikely to be your wifi."
   }
  ],
- "checked_at": "2026-12-02T02:00:14Z",
+ "checked_at": "2026-12-02T02:10:26Z",
  "counts": {
-  "major": 2,
-  "minor": 6,
-  "ok": 68,
+  "major": 1,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
@@ -93,14 +93,14 @@
    "title": "Service Degradation Affecting Zoom Marketplace App"
   },
   {
-   "ended": "",
+   "ended": "2026-12-02T02:10:26Z",
    "level": "major",
    "started": "2026-12-01T03:21:23Z",
    "svc": "xero",
    "title": "Global: Xero Partner Hub - customers may be seeing errors and slowness in Partner Hub."
   },
   {
-   "ended": "",
+   "ended": "2026-12-02T02:10:26Z",
    "level": "minor",
    "started": "2026-12-01T01:39:27Z",
    "svc": "microsoft365",
@@ -752,18 +752,10 @@
    "source": "mixed"
   },
   "microsoft365": {
-   "items": [
-    {
-     "detail": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
-     "started": "",
-     "title": "Outlook.com: Service restored",
-     "url": "https://status.cloud.microsoft/"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Microsoft 365",
    "notes": [],
-   "since": "2026-12-01T01:39:27Z",
    "source": "official"
   },
   "monday": {
@@ -1009,18 +1001,10 @@
    "source": "official"
   },
   "xero": {
-   "items": [
-    {
-     "detail": "Customers should now be able to use Xero Partner Hub. We’ve implemented a fix and are continuing to monitor the results. Thanks for your patience, and we’re sorry for the disruption.",
-     "started": "2026-12-01T03:21:23Z",
-     "title": "Global: Xero Partner Hub - customers may be seeing errors and slowness in Partner Hub.",
-     "url": "https://stspg.io/275pprrx3w8v"
-    }
-   ],
-   "level": "major",
+   "items": [],
+   "level": "ok",
    "name": "Xero",
    "notes": [],
-   "since": "2026-12-01T03:21:23Z",
    "source": "official"
   },
   "youtube": {
@@ -1186,14 +1170,14 @@
    "n90": 4
   },
   "cloudflare": {
-   "m30": 1670,
-   "m90": 1670,
+   "m30": 1680,
+   "m90": 1680,
    "n30": 5,
    "n90": 5
   },
   "creditsafe": {
-   "m30": 6509,
-   "m90": 6509,
+   "m30": 6519,
+   "m90": 6519,
    "n30": 2,
    "n90": 2
   },
@@ -1240,14 +1224,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 19397,
-   "m90": 19397,
+   "m30": 19407,
+   "m90": 19407,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 1460,
-   "m90": 1460,
+   "m30": 1470,
+   "m90": 1470,
    "n30": 1,
    "n90": 1
   },
@@ -1288,8 +1272,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 17982,
-   "m90": 17982,
+   "m30": 17993,
+   "m90": 17993,
    "n30": 2,
    "n90": 2
   },
@@ -1318,20 +1302,20 @@
    "n90": 1
   },
   "wise": {
-   "m30": 17752,
-   "m90": 17752,
+   "m30": 17762,
+   "m90": 17762,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 20256,
-   "m90": 20256,
+   "m30": 20267,
+   "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 1525,
-   "m90": 1525,
+   "m30": 1535,
+   "m90": 1535,
    "n30": 5,
    "n90": 5
   }
