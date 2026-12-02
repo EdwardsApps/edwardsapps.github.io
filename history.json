@@ -489,6 +489,13 @@
    "started": "2026-12-02T00:23:04Z",
    "svc": "chatgpt",
    "title": "Elevated errors with ChatGPT conversations"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-02T03:56:57Z",
+   "svc": "claude",
+   "title": "Degraded performance on claude.ai and platform.claude.com"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
