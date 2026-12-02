@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-02T22:21:58Z",
+ "attempted_at": "2026-12-02T23:02:56Z",
  "banners": [],
- "checked_at": "2026-12-02T22:21:58Z",
+ "checked_at": "2026-12-02T23:02:56Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-02T22:24:24Z",
+   "svc": "github",
+   "title": "Disruption with some GitHub services"
+  },
   {
    "ended": "2026-12-02T20:59:41Z",
    "level": "major",
@@ -421,13 +428,6 @@
    "started": "2026-11-19T17:06:26Z",
    "svc": "github",
    "title": "Disruption with some GitHub services"
-  },
-  {
-   "ended": "2026-11-19T22:27:27Z",
-   "level": "minor",
-   "started": "2026-11-19T16:53:51Z",
-   "svc": "sumup",
-   "title": "SumUp POS fiscal signing issues in Germany"
   }
  ],
  "services": {
@@ -604,10 +604,18 @@
    "source": "official"
   },
   "github": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We are continuing to process the backlog and will provide another update within 30 minutes.",
+     "started": "2026-12-02T22:24:24Z",
+     "title": "Disruption with some GitHub services",
+     "url": "https://stspg.io/y9p49lzj0f3f"
+    }
+   ],
+   "level": "minor",
    "name": "GitHub",
    "notes": [],
+   "since": "2026-12-02T22:24:24Z",
    "source": "official"
   },
   "gocardless": {
@@ -1195,8 +1203,8 @@
    "n90": 5
   },
   "creditsafe": {
-   "m30": 7731,
-   "m90": 7731,
+   "m30": 7772,
+   "m90": 7772,
    "n30": 2,
    "n90": 2
   },
@@ -1213,10 +1221,10 @@
    "n90": 1
   },
   "github": {
-   "m30": 1007,
-   "m90": 1007,
-   "n30": 13,
-   "n90": 13
+   "m30": 1045,
+   "m90": 1045,
+   "n30": 14,
+   "n90": 14
   },
   "gocardless": {
    "m30": 196,
@@ -1243,8 +1251,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 20618,
-   "m90": 20618,
+   "m30": 20659,
+   "m90": 20659,
    "n30": 1,
    "n90": 1
   },
@@ -1285,8 +1293,8 @@
    "n90": 1
   },
   "onepassword": {
-   "m30": 359,
-   "m90": 359,
+   "m30": 400,
+   "m90": 400,
    "n30": 1,
    "n90": 1
   },
@@ -1297,8 +1305,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 19204,
-   "m90": 19204,
+   "m30": 19245,
+   "m90": 19245,
    "n30": 2,
    "n90": 2
   },
@@ -1327,8 +1335,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 18974,
-   "m90": 18974,
+   "m30": 19015,
+   "m90": 19015,
    "n30": 1,
    "n90": 1
   },
@@ -1339,8 +1347,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 2747,
-   "m90": 2747,
+   "m30": 2788,
+   "m90": 2788,
    "n30": 5,
    "n90": 5
   }

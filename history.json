@@ -538,6 +538,13 @@
    "started": "2026-12-02T16:26:01Z",
    "svc": "github",
    "title": "Incident with Webhooks and Actions"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-02T22:24:24Z",
+   "svc": "github",
+   "title": "Disruption with some GitHub services"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
