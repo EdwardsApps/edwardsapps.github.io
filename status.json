@@ -1,14 +1,28 @@
 {
- "attempted_at": "2026-12-02T16:22:24Z",
+ "attempted_at": "2026-12-02T16:42:55Z",
  "banners": [],
- "checked_at": "2026-12-02T16:22:24Z",
+ "checked_at": "2026-12-02T16:42:55Z",
  "counts": {
   "major": 1,
-  "minor": 4,
-  "ok": 71,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-02T16:26:01Z",
+   "svc": "github",
+   "title": "Incident with Webhooks and Actions"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-02T16:22:09Z",
+   "svc": "onepassword",
+   "title": "Elevated latency and timeouts on Events API"
+  },
   {
    "ended": "2026-12-02T12:56:49Z",
    "level": "minor",
@@ -414,20 +428,6 @@
    "started": "2026-11-19T16:53:51Z",
    "svc": "sumup",
    "title": "SumUp POS fiscal signing issues in Germany"
-  },
-  {
-   "ended": "2026-11-19T16:58:36Z",
-   "level": "major",
-   "started": "2026-11-19T16:01:12Z",
-   "svc": "chatgpt",
-   "title": "Elevated error rates for gpt-6 Luna API requests"
-  },
-  {
-   "ended": "2026-11-19T16:38:12Z",
-   "level": "minor",
-   "started": "2026-11-19T15:56:02Z",
-   "svc": "github",
-   "title": "Degraded availability for GPT-6 Luna in Copilot"
   }
  ],
  "services": {
@@ -604,10 +604,18 @@
    "source": "official"
   },
   "github": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Actions is experiencing degraded availability. We are continuing to investigate.",
+     "started": "2026-12-02T16:26:01Z",
+     "title": "Incident with Webhooks and Actions",
+     "url": "https://stspg.io/1vhl5mtky7g3"
+    }
+   ],
+   "level": "minor",
    "name": "GitHub",
    "notes": [],
+   "since": "2026-12-02T16:26:01Z",
    "source": "official"
   },
   "gocardless": {
@@ -793,10 +801,18 @@
    "source": "official"
   },
   "onepassword": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We are investigating an issue causing increased latency and intermittent failures when retrieving events through the 1Password Events API. Customers using reporting and/or the Events API may experience delays or failed requests. We are…",
+     "started": "2026-12-02T16:22:09Z",
+     "title": "Elevated latency and timeouts on Events API",
+     "url": "https://stspg.io/md3jcv788mdg"
+    }
+   ],
+   "level": "minor",
    "name": "1Password",
    "notes": [],
+   "since": "2026-12-02T16:22:09Z",
    "source": "official"
   },
   "paypal": {
@@ -1187,8 +1203,8 @@
    "n90": 5
   },
   "creditsafe": {
-   "m30": 7371,
-   "m90": 7371,
+   "m30": 7392,
+   "m90": 7392,
    "n30": 2,
    "n90": 2
   },
@@ -1205,10 +1221,10 @@
    "n90": 1
   },
   "github": {
-   "m30": 734,
-   "m90": 734,
-   "n30": 12,
-   "n90": 12
+   "m30": 750,
+   "m90": 750,
+   "n30": 13,
+   "n90": 13
   },
   "gocardless": {
    "m30": 196,
@@ -1235,8 +1251,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 20259,
-   "m90": 20259,
+   "m30": 20279,
+   "m90": 20279,
    "n30": 1,
    "n90": 1
   },
@@ -1276,6 +1292,12 @@
    "n30": 1,
    "n90": 1
   },
+  "onepassword": {
+   "m30": 20,
+   "m90": 20,
+   "n30": 1,
+   "n90": 1
+  },
   "playstation": {
    "m30": 61,
    "m90": 61,
@@ -1283,8 +1305,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 18845,
-   "m90": 18845,
+   "m30": 18865,
+   "m90": 18865,
    "n30": 2,
    "n90": 2
   },
@@ -1313,8 +1335,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 18614,
-   "m90": 18614,
+   "m30": 18635,
+   "m90": 18635,
    "n30": 1,
    "n90": 1
   },
@@ -1325,8 +1347,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 2387,
-   "m90": 2387,
+   "m30": 2408,
+   "m90": 2408,
    "n30": 5,
    "n90": 5
   }
