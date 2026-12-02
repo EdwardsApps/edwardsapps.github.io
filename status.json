@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-02T20:49:21Z",
+ "attempted_at": "2026-12-02T22:21:58Z",
  "banners": [],
- "checked_at": "2026-12-02T20:49:21Z",
+ "checked_at": "2026-12-02T22:21:58Z",
  "counts": {
-  "major": 2,
+  "major": 1,
   "minor": 5,
-  "ok": 69,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-02T20:59:41Z",
    "level": "major",
    "started": "2026-12-02T16:26:01Z",
    "svc": "github",
@@ -604,18 +604,10 @@
    "source": "official"
   },
   "github": {
-   "items": [
-    {
-     "detail": "Notifications are now recovering and we are processing the backlog of delayed notifications. Other affected services, including GitHub Actions, have recovered. Some workflow-triggering events from earlier in the incident were not…",
-     "started": "2026-12-02T16:26:01Z",
-     "title": "Incident with Webhooks and Actions",
-     "url": "https://stspg.io/1vhl5mtky7g3"
-    }
-   ],
-   "level": "major",
+   "items": [],
+   "level": "ok",
    "name": "GitHub",
    "notes": [],
-   "since": "2026-12-02T16:26:01Z",
    "source": "official"
   },
   "gocardless": {
@@ -803,7 +795,7 @@
   "onepassword": {
    "items": [
     {
-     "detail": "Our infrastructure provider has identified the issue and are working towards a fix.",
+     "detail": "The issue has been mitigated and we are seeing signs of recovery but will continue to monitor.",
      "started": "2026-12-02T16:22:09Z",
      "title": "Elevated latency and timeouts on Events API",
      "url": "https://stspg.io/md3jcv788mdg"
@@ -954,7 +946,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "5 smaller notices on their status page that should not affect most people."
+    "4 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1203,8 +1195,8 @@
    "n90": 5
   },
   "creditsafe": {
-   "m30": 7638,
-   "m90": 7638,
+   "m30": 7731,
+   "m90": 7731,
    "n30": 2,
    "n90": 2
   },
@@ -1221,8 +1213,8 @@
    "n90": 1
   },
   "github": {
-   "m30": 997,
-   "m90": 997,
+   "m30": 1007,
+   "m90": 1007,
    "n30": 13,
    "n90": 13
   },
@@ -1251,8 +1243,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 20526,
-   "m90": 20526,
+   "m30": 20618,
+   "m90": 20618,
    "n30": 1,
    "n90": 1
   },
@@ -1293,8 +1285,8 @@
    "n90": 1
   },
   "onepassword": {
-   "m30": 267,
-   "m90": 267,
+   "m30": 359,
+   "m90": 359,
    "n30": 1,
    "n90": 1
   },
@@ -1305,8 +1297,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 19111,
-   "m90": 19111,
+   "m30": 19204,
+   "m90": 19204,
    "n30": 2,
    "n90": 2
   },
@@ -1335,8 +1327,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 18881,
-   "m90": 18881,
+   "m30": 18974,
+   "m90": 18974,
    "n30": 1,
    "n90": 1
   },
@@ -1347,8 +1339,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 2654,
-   "m90": 2654,
+   "m30": 2747,
+   "m90": 2747,
    "n30": 5,
    "n90": 5
   }
