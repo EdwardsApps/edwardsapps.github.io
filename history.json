@@ -503,6 +503,13 @@
    "started": "2026-12-02T08:21:00Z",
    "svc": "notion",
    "title": "Database views may fail to load"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-02T08:39:54Z",
+   "svc": "asana",
+   "title": "Affected: Mobile"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
