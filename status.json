@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-02T08:19:23Z",
+ "attempted_at": "2026-12-02T08:29:45Z",
  "banners": [],
- "checked_at": "2026-12-02T08:19:23Z",
+ "checked_at": "2026-12-02T08:29:45Z",
  "counts": {
   "major": 0,
-  "minor": 5,
-  "ok": 71,
+  "minor": 6,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-02T08:21:00Z",
+   "svc": "notion",
+   "title": "Database views may fail to load"
+  },
   {
    "ended": "2026-12-02T05:14:57Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-18T20:44:33Z",
    "svc": "vercel",
    "title": "Delays in observability data"
-  },
-  {
-   "ended": "2026-11-18T19:30:01Z",
-   "level": "minor",
-   "started": "2026-11-18T18:58:08Z",
-   "svc": "playstation",
-   "title": "Gaming and social: degraded"
   }
  ],
  "services": {
@@ -773,10 +773,18 @@
    "source": "official"
   },
   "notion": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Some customers may be unable to load database views and see a “Something went wrong” error. We’re investigating the issue and working on a fix.",
+     "started": "2026-12-02T08:21:00Z",
+     "title": "Database views may fail to load",
+     "url": "https://www.notion-status.com"
+    }
+   ],
+   "level": "minor",
    "name": "Notion",
    "notes": [],
+   "since": "2026-12-02T08:21:00Z",
    "source": "official"
   },
   "onelogin": {
@@ -1162,8 +1170,8 @@
    "n90": 5
   },
   "creditsafe": {
-   "m30": 6888,
-   "m90": 6888,
+   "m30": 6899,
+   "m90": 6899,
    "n30": 2,
    "n90": 2
   },
@@ -1210,8 +1218,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 19776,
-   "m90": 19776,
+   "m30": 19786,
+   "m90": 19786,
    "n30": 1,
    "n90": 1
   },
@@ -1240,10 +1248,10 @@
    "n90": 1
   },
   "notion": {
-   "m30": 344,
-   "m90": 344,
-   "n30": 1,
-   "n90": 1
+   "m30": 352,
+   "m90": 352,
+   "n30": 2,
+   "n90": 2
   },
   "onelogin": {
    "m30": 229,
@@ -1258,8 +1266,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 18362,
-   "m90": 18362,
+   "m30": 18372,
+   "m90": 18372,
    "n30": 2,
    "n90": 2
   },
@@ -1288,8 +1296,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 18131,
-   "m90": 18131,
+   "m30": 18142,
+   "m90": 18142,
    "n30": 1,
    "n90": 1
   },
@@ -1300,8 +1308,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 1904,
-   "m90": 1904,
+   "m30": 1915,
+   "m90": 1915,
    "n30": 5,
    "n90": 5
   }
