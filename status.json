@@ -1,5 +1,5 @@
 {
- "attempted_at": "2026-12-02T01:08:50Z",
+ "attempted_at": "2026-12-02T01:29:21Z",
  "banners": [
   {
    "kind": "plumbing",
@@ -7,11 +7,11 @@
    "text": "Cloudflare is reporting major problems. A great many unrelated websites and apps run on it, so other things may be slow or failing too. It is very unlikely to be your wifi."
   }
  ],
- "checked_at": "2026-12-02T01:08:50Z",
+ "checked_at": "2026-12-02T01:29:21Z",
  "counts": {
   "major": 2,
-  "minor": 8,
-  "ok": 66,
+  "minor": 7,
+  "ok": 67,
   "unknown": 0
  },
  "recent": [
@@ -30,7 +30,7 @@
    "title": "Elevated errors for R2 uploads in Eastern North America"
   },
   {
-   "ended": "",
+   "ended": "2026-12-02T01:19:03Z",
    "level": "minor",
    "started": "2026-12-01T22:02:51Z",
    "svc": "gocardless",
@@ -627,18 +627,10 @@
    "source": "official"
   },
   "gocardless": {
-   "items": [
-    {
-     "detail": "We are currently experiencing a connection issue with our banking partner, affecting a number of BECS NZ payouts and collections scheduled for December 2, 2026. As a result, these payments are delayed. Our team is working closely with the…",
-     "started": "2026-12-01T22:02:51Z",
-     "title": "BECS NZ Payouts Delayed - December 2, 2026",
-     "url": "https://www.gocardless-status.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "GoCardless",
    "notes": [],
-   "since": "2026-12-01T22:02:51Z",
    "source": "official"
   },
   "godaddy": {
@@ -1190,8 +1182,8 @@
    "n90": 1
   },
   "chatgpt": {
-   "m30": 3303,
-   "m90": 3303,
+   "m30": 3324,
+   "m90": 3324,
    "n30": 9,
    "n90": 9
   },
@@ -1202,14 +1194,14 @@
    "n90": 4
   },
   "cloudflare": {
-   "m30": 1619,
-   "m90": 1619,
+   "m30": 1639,
+   "m90": 1639,
    "n30": 5,
    "n90": 5
   },
   "creditsafe": {
-   "m30": 6458,
-   "m90": 6458,
+   "m30": 6478,
+   "m90": 6478,
    "n30": 2,
    "n90": 2
   },
@@ -1232,8 +1224,8 @@
    "n90": 11
   },
   "gocardless": {
-   "m30": 185,
-   "m90": 185,
+   "m30": 196,
+   "m90": 196,
    "n30": 1,
    "n90": 1
   },
@@ -1256,14 +1248,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 19345,
-   "m90": 19345,
+   "m30": 19366,
+   "m90": 19366,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 1409,
-   "m90": 1409,
+   "m30": 1429,
+   "m90": 1429,
    "n30": 1,
    "n90": 1
   },
@@ -1304,8 +1296,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 17931,
-   "m90": 17931,
+   "m30": 17951,
+   "m90": 17951,
    "n30": 2,
    "n90": 2
   },
@@ -1334,20 +1326,20 @@
    "n90": 1
   },
   "wise": {
-   "m30": 17701,
-   "m90": 17701,
+   "m30": 17721,
+   "m90": 17721,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 20205,
-   "m90": 20205,
+   "m30": 20225,
+   "m90": 20225,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 1474,
-   "m90": 1474,
+   "m30": 1494,
+   "m90": 1494,
    "n30": 5,
    "n90": 5
   }

@@ -470,7 +470,7 @@
    "title": "Increased latency for GitHub notifications"
   },
   {
-   "ended": "",
+   "ended": "2026-12-02T01:19:03Z",
    "level": "minor",
    "started": "2026-12-01T22:02:51Z",
    "svc": "gocardless",
