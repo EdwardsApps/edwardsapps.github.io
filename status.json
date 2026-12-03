@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-03T15:38:37Z",
+ "attempted_at": "2026-12-04T00:56:27Z",
  "banners": [],
- "checked_at": "2026-12-03T15:38:37Z",
+ "checked_at": "2026-12-04T00:56:27Z",
  "counts": {
   "major": 1,
-  "minor": 3,
-  "ok": 72,
+  "minor": 2,
+  "ok": 73,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-03T15:48:50Z",
    "level": "minor",
    "started": "2026-12-03T14:06:39Z",
    "svc": "zoom",
@@ -924,7 +924,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "5 smaller notices on their status page that should not affect most people."
+    "7 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1006,18 +1006,10 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [
-    {
-     "detail": "The issue affecting Zoom Phone inbound and outbound calls in Colombia region has been successfully resolved. Our team will continue to monitor the situation closely and keep you informed of any further developments.",
-     "started": "2026-12-03T14:06:39Z",
-     "title": "Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region",
-     "url": "https://stspg.io/1p78yn3v4n4q"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Zoom",
    "notes": [],
-   "since": "2026-12-03T14:06:39Z",
    "source": "official"
   }
  },
@@ -1227,8 +1219,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 21655,
-   "m90": 21655,
+   "m30": 22213,
+   "m90": 22213,
    "n30": 1,
    "n90": 1
   },
@@ -1281,8 +1273,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 20241,
-   "m90": 20241,
+   "m30": 20799,
+   "m90": 20799,
    "n30": 2,
    "n90": 2
   },
@@ -1311,8 +1303,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 20011,
-   "m90": 20011,
+   "m30": 20569,
+   "m90": 20569,
    "n30": 1,
    "n90": 1
   },
@@ -1323,8 +1315,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 3002,
-   "m90": 3002,
+   "m30": 3013,
+   "m90": 3013,
    "n30": 6,
    "n90": 6
   }
