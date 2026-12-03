@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-03T11:01:28Z",
+ "attempted_at": "2026-12-03T11:22:11Z",
  "banners": [],
- "checked_at": "2026-12-03T11:01:28Z",
+ "checked_at": "2026-12-03T11:22:11Z",
  "counts": {
-  "major": 1,
+  "major": 2,
   "minor": 2,
-  "ok": 73,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-03T11:08:56Z",
+   "svc": "dropbox",
+   "title": "Replay is not working as expected for some users"
+  },
   {
    "ended": "2026-12-03T02:28:16Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-19T21:39:24Z",
    "svc": "godaddy",
    "title": "Account Login Degraded"
-  },
-  {
-   "ended": "",
-   "level": "minor",
-   "started": "2026-11-19T18:07:27Z",
-   "svc": "wise",
-   "title": "Delayed transfers to COP"
   }
  ],
  "services": {
@@ -522,7 +522,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -548,10 +548,18 @@
    "source": "official"
   },
   "dropbox": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We are currently investigating this issue.",
+     "started": "2026-12-03T11:08:56Z",
+     "title": "Replay is not working as expected for some users",
+     "url": "https://stspg.io/k424fs40znsz"
+    }
+   ],
+   "level": "major",
    "name": "Dropbox",
    "notes": [],
+   "since": "2026-12-03T11:08:56Z",
    "source": "official"
   },
   "ebay": {
@@ -1177,10 +1185,10 @@
    "n90": 2
   },
   "dropbox": {
-   "m30": 221,
-   "m90": 221,
-   "n30": 2,
-   "n90": 2
+   "m30": 234,
+   "m90": 234,
+   "n30": 3,
+   "n90": 3
   },
   "epic": {
    "m30": 38,
@@ -1219,8 +1227,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 21378,
-   "m90": 21378,
+   "m30": 21399,
+   "m90": 21399,
    "n30": 1,
    "n90": 1
   },
@@ -1273,8 +1281,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 19964,
-   "m90": 19964,
+   "m30": 19984,
+   "m90": 19984,
    "n30": 2,
    "n90": 2
   },
@@ -1303,8 +1311,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 19734,
-   "m90": 19734,
+   "m30": 19754,
+   "m90": 19754,
    "n30": 1,
    "n90": 1
   },
