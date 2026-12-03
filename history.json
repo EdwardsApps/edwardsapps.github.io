@@ -559,6 +559,13 @@
    "started": "2026-12-03T11:08:56Z",
    "svc": "dropbox",
    "title": "Replay is not working as expected for some users"
+  },
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-03T11:29:40Z",
+   "svc": "github",
+   "title": "Disruption with some GitHub services"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
