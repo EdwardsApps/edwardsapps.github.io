@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-03T01:06:15Z",
+ "attempted_at": "2026-12-03T02:07:45Z",
  "banners": [],
- "checked_at": "2026-12-03T01:06:15Z",
+ "checked_at": "2026-12-03T02:07:45Z",
  "counts": {
   "major": 1,
-  "minor": 4,
-  "ok": 71,
+  "minor": 3,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
@@ -24,7 +24,7 @@
    "title": "Incident with Webhooks and Actions"
   },
   {
-   "ended": "",
+   "ended": "2026-12-03T01:16:30Z",
    "level": "minor",
    "started": "2026-12-02T16:22:09Z",
    "svc": "onepassword",
@@ -793,18 +793,10 @@
    "source": "official"
   },
   "onepassword": {
-   "items": [
-    {
-     "detail": "The issue has been mitigated and we are seeing signs of recovery but will continue to monitor.",
-     "started": "2026-12-02T16:22:09Z",
-     "title": "Elevated latency and timeouts on Events API",
-     "url": "https://stspg.io/md3jcv788mdg"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "1Password",
    "notes": [],
-   "since": "2026-12-02T16:22:09Z",
    "source": "official"
   },
   "paypal": {
@@ -1056,7 +1048,7 @@
   "claude": {},
   "cloudflare": {},
   "companies-house": {
-   "fails": 0
+   "fails": 1
   },
   "creditsafe": {},
   "discord": {},
@@ -1189,8 +1181,8 @@
    "n90": 5
   },
   "creditsafe": {
-   "m30": 7895,
-   "m90": 7895,
+   "m30": 7957,
+   "m90": 7957,
    "n30": 2,
    "n90": 2
   },
@@ -1237,8 +1229,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 20783,
-   "m90": 20783,
+   "m30": 20844,
+   "m90": 20844,
    "n30": 1,
    "n90": 1
   },
@@ -1279,8 +1271,8 @@
    "n90": 1
   },
   "onepassword": {
-   "m30": 524,
-   "m90": 524,
+   "m30": 534,
+   "m90": 534,
    "n30": 1,
    "n90": 1
   },
@@ -1291,8 +1283,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 19368,
-   "m90": 19368,
+   "m30": 19430,
+   "m90": 19430,
    "n30": 2,
    "n90": 2
   },
@@ -1321,8 +1313,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 19138,
-   "m90": 19138,
+   "m30": 19200,
+   "m90": 19200,
    "n30": 1,
    "n90": 1
   },
