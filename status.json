@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-03T00:56:03Z",
+ "attempted_at": "2026-12-03T01:06:15Z",
  "banners": [],
- "checked_at": "2026-12-03T00:56:03Z",
+ "checked_at": "2026-12-03T01:06:15Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 4,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
@@ -122,7 +122,7 @@
    "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption"
   },
   {
-   "ended": "",
+   "ended": "2026-12-03T01:06:15Z",
    "level": "minor",
    "started": "2026-12-01T12:45:29Z",
    "svc": "zoom",
@@ -946,7 +946,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1028,20 +1028,12 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [
-    {
-     "detail": "The service degradation affecting Zoom Phone Outbound Calls for a Subset of Users in China has been successfully resolved. Our team will continue to monitor the situation closely and keep you informed of any further developments.",
-     "started": "2026-12-01T12:45:29Z",
-     "title": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
-     "url": "https://stspg.io/bl75vnhj3bjz"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Zoom",
    "notes": [
     "Planned maintenance under way: Zoom Phone Maintenance: EU02 - FRA4 Data Center: November 30, 2026"
    ],
-   "since": "2026-12-01T12:45:29Z",
    "source": "official"
   }
  },
@@ -1197,8 +1189,8 @@
    "n90": 5
   },
   "creditsafe": {
-   "m30": 7885,
-   "m90": 7885,
+   "m30": 7895,
+   "m90": 7895,
    "n30": 2,
    "n90": 2
   },
@@ -1245,8 +1237,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 20772,
-   "m90": 20772,
+   "m30": 20783,
+   "m90": 20783,
    "n30": 1,
    "n90": 1
   },
@@ -1287,8 +1279,8 @@
    "n90": 1
   },
   "onepassword": {
-   "m30": 513,
-   "m90": 513,
+   "m30": 524,
+   "m90": 524,
    "n30": 1,
    "n90": 1
   },
@@ -1299,8 +1291,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 19358,
-   "m90": 19358,
+   "m30": 19368,
+   "m90": 19368,
    "n30": 2,
    "n90": 2
   },
@@ -1329,8 +1321,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 19128,
-   "m90": 19128,
+   "m30": 19138,
+   "m90": 19138,
    "n30": 1,
    "n90": 1
   },
@@ -1341,8 +1333,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 2901,
-   "m90": 2901,
+   "m30": 2911,
+   "m90": 2911,
    "n30": 5,
    "n90": 5
   }
