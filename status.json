@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-03T14:06:14Z",
+ "attempted_at": "2026-12-03T15:38:37Z",
  "banners": [],
- "checked_at": "2026-12-03T14:06:14Z",
+ "checked_at": "2026-12-03T15:38:37Z",
  "counts": {
   "major": 1,
-  "minor": 2,
-  "ok": 73,
+  "minor": 3,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-03T14:06:39Z",
+   "svc": "zoom",
+   "title": "Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region"
+  },
   {
    "ended": "2026-12-03T12:03:12Z",
    "level": "major",
@@ -421,13 +428,6 @@
    "started": "2026-11-20T17:22:51Z",
    "svc": "monzo",
    "title": "Affected: 📨 SMS Outbound"
-  },
-  {
-   "ended": "2026-11-20T11:14:23Z",
-   "level": "minor",
-   "started": "2026-11-20T10:52:23Z",
-   "svc": "godaddy",
-   "title": "Voice Support Services Degraded"
   }
  ],
  "services": {
@@ -924,7 +924,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "4 smaller notices on their status page that should not affect most people."
+    "5 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1006,10 +1006,18 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "The issue affecting Zoom Phone inbound and outbound calls in Colombia region has been successfully resolved. Our team will continue to monitor the situation closely and keep you informed of any further developments.",
+     "started": "2026-12-03T14:06:39Z",
+     "title": "Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region",
+     "url": "https://stspg.io/1p78yn3v4n4q"
+    }
+   ],
+   "level": "minor",
    "name": "Zoom",
    "notes": [],
+   "since": "2026-12-03T14:06:39Z",
    "source": "official"
   }
  },
@@ -1219,8 +1227,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 21563,
-   "m90": 21563,
+   "m30": 21655,
+   "m90": 21655,
    "n30": 1,
    "n90": 1
   },
@@ -1273,8 +1281,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 20148,
-   "m90": 20148,
+   "m30": 20241,
+   "m90": 20241,
    "n30": 2,
    "n90": 2
   },
@@ -1303,8 +1311,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 19918,
-   "m90": 19918,
+   "m30": 20011,
+   "m90": 20011,
    "n30": 1,
    "n90": 1
   },
@@ -1315,10 +1323,10 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 2911,
-   "m90": 2911,
-   "n30": 5,
-   "n90": 5
+   "m30": 3002,
+   "m90": 3002,
+   "n30": 6,
+   "n90": 6
   }
  },
  "tracking_since": "2026-11-17T20:55:16Z",
