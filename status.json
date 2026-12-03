@@ -1,23 +1,23 @@
 {
- "attempted_at": "2026-12-03T11:52:55Z",
+ "attempted_at": "2026-12-03T14:06:14Z",
  "banners": [],
- "checked_at": "2026-12-03T11:52:55Z",
+ "checked_at": "2026-12-03T14:06:14Z",
  "counts": {
-  "major": 3,
+  "major": 1,
   "minor": 2,
-  "ok": 71,
+  "ok": 73,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-03T12:03:12Z",
    "level": "major",
    "started": "2026-12-03T11:29:40Z",
    "svc": "github",
    "title": "Disruption with some GitHub services"
   },
   {
-   "ended": "",
+   "ended": "2026-12-03T12:03:12Z",
    "level": "major",
    "started": "2026-12-03T11:08:56Z",
    "svc": "dropbox",
@@ -522,7 +522,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -548,18 +548,10 @@
    "source": "official"
   },
   "dropbox": {
-   "items": [
-    {
-     "detail": "We are currently investigating this issue.",
-     "started": "2026-12-03T11:08:56Z",
-     "title": "Replay is not working as expected for some users",
-     "url": "https://stspg.io/k424fs40znsz"
-    }
-   ],
-   "level": "major",
+   "items": [],
+   "level": "ok",
    "name": "Dropbox",
    "notes": [],
-   "since": "2026-12-03T11:08:56Z",
    "source": "official"
   },
   "ebay": {
@@ -598,18 +590,10 @@
    "source": "official"
   },
   "github": {
-   "items": [
-    {
-     "detail": "Copilot AI Model Providers is experiencing degraded performance. We are continuing to investigate.",
-     "started": "2026-12-03T11:29:40Z",
-     "title": "Disruption with some GitHub services",
-     "url": "https://stspg.io/44r0zc0cdyxh"
-    }
-   ],
-   "level": "major",
+   "items": [],
+   "level": "ok",
    "name": "GitHub",
    "notes": [],
-   "since": "2026-12-03T11:29:40Z",
    "source": "official"
   },
   "gocardless": {
@@ -940,7 +924,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "4 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1193,8 +1177,8 @@
    "n90": 2
   },
   "dropbox": {
-   "m30": 264,
-   "m90": 264,
+   "m30": 275,
+   "m90": 275,
    "n30": 3,
    "n90": 3
   },
@@ -1205,8 +1189,8 @@
    "n90": 1
   },
   "github": {
-   "m30": 1078,
-   "m90": 1078,
+   "m30": 1088,
+   "m90": 1088,
    "n30": 15,
    "n90": 15
   },
@@ -1235,8 +1219,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 21429,
-   "m90": 21429,
+   "m30": 21563,
+   "m90": 21563,
    "n30": 1,
    "n90": 1
   },
@@ -1289,8 +1273,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 20015,
-   "m90": 20015,
+   "m30": 20148,
+   "m90": 20148,
    "n30": 2,
    "n90": 2
   },
@@ -1319,8 +1303,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 19785,
-   "m90": 19785,
+   "m30": 19918,
+   "m90": 19918,
    "n30": 1,
    "n90": 1
   },

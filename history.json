@@ -554,14 +554,14 @@
    "title": "Our checks can't reach it, so it may be down"
   },
   {
-   "ended": "",
+   "ended": "2026-12-03T12:03:12Z",
    "level": "major",
    "started": "2026-12-03T11:08:56Z",
    "svc": "dropbox",
    "title": "Replay is not working as expected for some users"
   },
   {
-   "ended": "",
+   "ended": "2026-12-03T12:03:12Z",
    "level": "major",
    "started": "2026-12-03T11:29:40Z",
    "svc": "github",
