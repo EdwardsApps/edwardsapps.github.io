@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-03T10:30:39Z",
+ "attempted_at": "2026-12-03T11:01:28Z",
  "banners": [],
- "checked_at": "2026-12-03T10:30:39Z",
+ "checked_at": "2026-12-03T11:01:28Z",
  "counts": {
   "major": 1,
-  "minor": 3,
-  "ok": 72,
+  "minor": 2,
+  "ok": 73,
   "unknown": 0
  },
  "recent": [
@@ -178,7 +178,7 @@
    "title": "Elevated errors in ChatGPT"
   },
   {
-   "ended": "",
+   "ended": "2026-12-03T10:40:56Z",
    "level": "minor",
    "started": "2026-11-30T12:22:44Z",
    "svc": "creditsafe",
@@ -534,18 +534,10 @@
    "source": "probe"
   },
   "creditsafe": {
-   "items": [
-    {
-     "detail": "We want to apologise for the technical difficulties you may be experiencing today when trying to access Spain Company reports. Our dedicated IT team have identified the issue at supplier end are working to resolve the issue as quickly as…",
-     "started": "2026-12-02T15:39:37Z",
-     "title": "Service Degradation Spain Company Reports",
-     "url": "https://status.creditsafe.com/issues/6b103bb93a2a0664bedcd6b9"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Creditsafe",
    "notes": [],
-   "since": "2026-11-30T12:22:44Z",
    "source": "official"
   },
   "discord": {
@@ -1179,8 +1171,8 @@
    "n90": 1
   },
   "creditsafe": {
-   "m30": 8459,
-   "m90": 8459,
+   "m30": 8470,
+   "m90": 8470,
    "n30": 2,
    "n90": 2
   },
@@ -1227,8 +1219,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 21347,
-   "m90": 21347,
+   "m30": 21378,
+   "m90": 21378,
    "n30": 1,
    "n90": 1
   },
@@ -1281,8 +1273,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 19933,
-   "m90": 19933,
+   "m30": 19964,
+   "m90": 19964,
    "n30": 2,
    "n90": 2
   },
@@ -1311,8 +1303,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 19703,
-   "m90": 19703,
+   "m30": 19734,
+   "m90": 19734,
    "n30": 1,
    "n90": 1
   },
