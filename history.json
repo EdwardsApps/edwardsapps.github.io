@@ -545,6 +545,13 @@
    "started": "2026-12-02T22:24:24Z",
    "svc": "github",
    "title": "Disruption with some GitHub services"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-03T02:17:58Z",
+   "svc": "companies-house",
+   "title": "Our checks can't reach it, so it may be down"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

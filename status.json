@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-03T02:07:45Z",
+ "attempted_at": "2026-12-03T02:17:58Z",
  "banners": [],
- "checked_at": "2026-12-03T02:07:45Z",
+ "checked_at": "2026-12-03T02:17:58Z",
  "counts": {
   "major": 1,
-  "minor": 3,
-  "ok": 72,
+  "minor": 4,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-03T02:17:58Z",
+   "svc": "companies-house",
+   "title": "Our checks can't reach it, so it may be down"
+  },
   {
    "ended": "2026-12-02T23:13:18Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-19T18:07:27Z",
    "svc": "wise",
    "title": "Delayed transfers to COP"
-  },
-  {
-   "ended": "2026-11-19T18:30:59Z",
-   "level": "minor",
-   "started": "2026-11-19T17:06:26Z",
-   "svc": "github",
-   "title": "Disruption with some GitHub services"
   }
  ],
  "services": {
@@ -527,10 +527,18 @@
    "source": "official"
   },
   "companies-house": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "This is our own test, not an official statement.",
+     "started": "",
+     "title": "Our checks can't reach it, so it may be down",
+     "url": ""
+    }
+   ],
+   "level": "minor",
    "name": "Companies House",
    "notes": [],
+   "since": "2026-12-03T02:17:58Z",
    "source": "probe"
   },
   "creditsafe": {
@@ -1048,7 +1056,7 @@
   "claude": {},
   "cloudflare": {},
   "companies-house": {
-   "fails": 1
+   "fails": 2
   },
   "creditsafe": {},
   "discord": {},
@@ -1180,9 +1188,15 @@
    "n30": 5,
    "n90": 5
   },
+  "companies-house": {
+   "m30": 0,
+   "m90": 0,
+   "n30": 1,
+   "n90": 1
+  },
   "creditsafe": {
-   "m30": 7957,
-   "m90": 7957,
+   "m30": 7967,
+   "m90": 7967,
    "n30": 2,
    "n90": 2
   },
@@ -1229,8 +1243,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 20844,
-   "m90": 20844,
+   "m30": 20854,
+   "m90": 20854,
    "n30": 1,
    "n90": 1
   },
@@ -1283,8 +1297,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 19430,
-   "m90": 19430,
+   "m30": 19440,
+   "m90": 19440,
    "n30": 2,
    "n90": 2
   },
@@ -1313,8 +1327,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 19200,
-   "m90": 19200,
+   "m30": 19210,
+   "m90": 19210,
    "n30": 1,
    "n90": 1
   },
