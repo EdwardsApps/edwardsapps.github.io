@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-03T02:17:58Z",
+ "attempted_at": "2026-12-03T10:30:39Z",
  "banners": [],
- "checked_at": "2026-12-03T02:17:58Z",
+ "checked_at": "2026-12-03T10:30:39Z",
  "counts": {
   "major": 1,
-  "minor": 4,
-  "ok": 71,
+  "minor": 3,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-03T02:28:16Z",
    "level": "minor",
    "started": "2026-12-03T02:17:58Z",
    "svc": "companies-house",
@@ -527,18 +527,10 @@
    "source": "official"
   },
   "companies-house": {
-   "items": [
-    {
-     "detail": "This is our own test, not an official statement.",
-     "started": "",
-     "title": "Our checks can't reach it, so it may be down",
-     "url": ""
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Companies House",
    "notes": [],
-   "since": "2026-12-03T02:17:58Z",
    "source": "probe"
   },
   "creditsafe": {
@@ -548,12 +540,6 @@
      "started": "2026-12-02T15:39:37Z",
      "title": "Service Degradation Spain Company Reports",
      "url": "https://status.creditsafe.com/issues/6b103bb93a2a0664bedcd6b9"
-    },
-    {
-     "detail": "We would like to provide some further information regarding the ongoing work to improve the performance and stability of KYC Protect. Our technology teams have continued to investigate the issues reported by customers following…",
-     "started": "2026-11-24T14:35:53Z",
-     "title": "KYC Protect Downtime",
-     "url": "https://status.creditsafe.com/issues/6b05a0c99b5a6c603c911d0e"
     }
    ],
    "level": "minor",
@@ -946,7 +932,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1031,9 +1017,7 @@
    "items": [],
    "level": "ok",
    "name": "Zoom",
-   "notes": [
-    "Planned maintenance under way: Zoom Phone Maintenance: EU02 - FRA4 Data Center: November 30, 2026"
-   ],
+   "notes": [],
    "source": "official"
   }
  },
@@ -1056,7 +1040,7 @@
   "claude": {},
   "cloudflare": {},
   "companies-house": {
-   "fails": 2
+   "fails": 0
   },
   "creditsafe": {},
   "discord": {},
@@ -1189,14 +1173,14 @@
    "n90": 5
   },
   "companies-house": {
-   "m30": 0,
-   "m90": 0,
+   "m30": 10,
+   "m90": 10,
    "n30": 1,
    "n90": 1
   },
   "creditsafe": {
-   "m30": 7967,
-   "m90": 7967,
+   "m30": 8459,
+   "m90": 8459,
    "n30": 2,
    "n90": 2
   },
@@ -1243,8 +1227,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 20854,
-   "m90": 20854,
+   "m30": 21347,
+   "m90": 21347,
    "n30": 1,
    "n90": 1
   },
@@ -1297,8 +1281,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 19440,
-   "m90": 19440,
+   "m30": 19933,
+   "m90": 19933,
    "n30": 2,
    "n90": 2
   },
@@ -1327,8 +1311,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 19210,
-   "m90": 19210,
+   "m30": 19703,
+   "m90": 19703,
    "n30": 1,
    "n90": 1
   },
