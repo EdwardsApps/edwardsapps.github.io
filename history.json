@@ -573,6 +573,13 @@
    "started": "2026-12-03T14:06:39Z",
    "svc": "zoom",
    "title": "Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-04T01:00:28Z",
+   "svc": "github",
+   "title": "Incident with Actions"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
