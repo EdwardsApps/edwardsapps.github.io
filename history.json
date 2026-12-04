@@ -575,7 +575,7 @@
    "title": "Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region"
   },
   {
-   "ended": "",
+   "ended": "2026-12-04T02:36:15Z",
    "level": "minor",
    "started": "2026-12-04T01:00:28Z",
    "svc": "github",

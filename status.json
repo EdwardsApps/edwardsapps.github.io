@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-04T02:26:00Z",
+ "attempted_at": "2026-12-04T08:55:19Z",
  "banners": [],
- "checked_at": "2026-12-04T02:26:00Z",
+ "checked_at": "2026-12-04T08:55:19Z",
  "counts": {
   "major": 1,
-  "minor": 3,
-  "ok": 72,
+  "minor": 2,
+  "ok": 73,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-04T02:36:15Z",
    "level": "minor",
    "started": "2026-12-04T01:00:28Z",
    "svc": "github",
@@ -590,18 +590,10 @@
    "source": "official"
   },
   "github": {
-   "items": [
-    {
-     "detail": "All service have recovered and are operational. Users may observe stale Actions logs while the system processes a backlog.",
-     "started": "2026-12-04T01:00:28Z",
-     "title": "Incident with Actions",
-     "url": "https://stspg.io/ty2lj8g7ps5q"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "GitHub",
    "notes": [],
-   "since": "2026-12-04T01:00:28Z",
    "source": "official"
   },
   "gocardless": {
@@ -932,7 +924,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "6 smaller notices on their status page that should not affect most people."
+    "4 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1197,8 +1189,8 @@
    "n90": 1
   },
   "github": {
-   "m30": 1173,
-   "m90": 1173,
+   "m30": 1183,
+   "m90": 1183,
    "n30": 16,
    "n90": 16
   },
@@ -1227,8 +1219,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 22302,
-   "m90": 22302,
+   "m30": 22692,
+   "m90": 22692,
    "n30": 1,
    "n90": 1
   },
@@ -1281,8 +1273,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 20888,
-   "m90": 20888,
+   "m30": 21277,
+   "m90": 21277,
    "n30": 2,
    "n90": 2
   },
@@ -1311,8 +1303,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 20658,
-   "m90": 20658,
+   "m30": 21047,
+   "m90": 21047,
    "n30": 1,
    "n90": 1
   },
