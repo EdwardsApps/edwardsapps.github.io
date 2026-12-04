@@ -580,6 +580,13 @@
    "started": "2026-12-04T01:00:28Z",
    "svc": "github",
    "title": "Incident with Actions"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-04T09:00:54Z",
+   "svc": "zoom",
+   "title": "Service Degradation Affecting Zoom Billing and Payments Web Pages."
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
