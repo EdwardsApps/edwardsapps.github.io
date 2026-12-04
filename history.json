@@ -594,6 +594,13 @@
    "started": "2026-12-04T16:30:07Z",
    "svc": "sumup",
    "title": "POS fiscal reporting disruption in Italy"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-04T22:46:18Z",
+   "svc": "chatgpt",
+   "title": "Elevated error rates in the Agents API"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
