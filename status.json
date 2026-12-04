@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-04T16:26:44Z",
+ "attempted_at": "2026-12-04T17:28:15Z",
  "banners": [],
- "checked_at": "2026-12-04T16:26:44Z",
+ "checked_at": "2026-12-04T17:28:15Z",
  "counts": {
-  "major": 1,
+  "major": 2,
   "minor": 2,
-  "ok": 73,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-04T16:30:07Z",
+   "svc": "sumup",
+   "title": "POS fiscal reporting disruption in Italy"
+  },
   {
    "ended": "2026-12-04T10:07:02Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-20T19:28:42Z",
    "svc": "dropbox",
    "title": "Dropbox is not working as expected for some users"
-  },
-  {
-   "ended": "2026-11-20T19:46:30Z",
-   "level": "minor",
-   "started": "2026-11-20T18:48:22Z",
-   "svc": "box",
-   "title": "[Medium] Issue with Box Forms, File Request, and Box Doc Gen"
   }
  ],
  "services": {
@@ -629,16 +629,14 @@
    "level": "ok",
    "name": "GOV.UK Notify",
    "notes": [],
-   "source": "official",
-   "stale": true
+   "source": "official"
   },
   "govpay": {
    "items": [],
    "level": "ok",
    "name": "GOV.UK Pay",
    "notes": [],
-   "source": "official",
-   "stale": true
+   "source": "official"
   },
   "hmrc": {
    "items": [],
@@ -778,8 +776,7 @@
    "level": "ok",
    "name": "GOV.UK One Login",
    "notes": [],
-   "source": "official",
-   "stale": true
+   "source": "official"
   },
   "onepassword": {
    "items": [],
@@ -858,8 +855,7 @@
    "level": "ok",
    "name": "Spotify",
    "notes": [],
-   "source": "official",
-   "stale": true
+   "source": "official"
   },
   "square": {
    "items": [],
@@ -883,10 +879,18 @@
    "source": "probe"
   },
   "sumup": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Since 17:21 CET (16:21 UTC), the Agenzia delle Entrate (AdE) has been accepting online commercial document submissions again, and the situation appears to have recovered. We will continue to monitor the situation.",
+     "started": "2026-12-04T16:30:07Z",
+     "title": "POS fiscal reporting disruption in Italy",
+     "url": "https://status.sumup.com"
+    }
+   ],
+   "level": "major",
    "name": "SumUp",
    "notes": [],
+   "since": "2026-12-04T16:30:07Z",
    "source": "official"
   },
   "telegram": {
@@ -954,12 +958,6 @@
      "started": "2026-12-02T11:20:35Z",
      "title": "Temporary suspension of GHS transfers",
      "url": "https://stspg.io/wjxsgfj9q9tt"
-    },
-    {
-     "detail": "Some payments to COP are still delayed due to an ongoing technical issue with one of our banking partners. We’re working closely with our partner to resolve this. Payments up to 9,500,000 COP made to personal recipients with a Bancolombia…",
-     "started": "2026-11-19T18:07:27Z",
-     "title": "Delayed transfers to COP",
-     "url": "https://stspg.io/2k7qjwf7gp7t"
     }
    ],
    "level": "minor",
@@ -1051,14 +1049,8 @@
   "godaddy": {},
   "google-cloud": {},
   "google-workspace": {},
-  "govnotify": {
-   "errors": 1,
-   "last_error": "TimeoutError: The read operation timed out"
-  },
-  "govpay": {
-   "errors": 1,
-   "last_error": "TimeoutError: The read operation timed out"
-  },
+  "govnotify": {},
+  "govpay": {},
   "hmrc": {},
   "hmrc-cis": {},
   "hmrc-ct": {},
@@ -1082,10 +1074,7 @@
   },
   "netlify": {},
   "notion": {},
-  "onelogin": {
-   "errors": 1,
-   "last_error": "TimeoutError: The read operation timed out"
-  },
+  "onelogin": {},
   "onepassword": {},
   "paypal": {},
   "playstation": {},
@@ -1097,10 +1086,7 @@
   "snapchat": {
    "fails": 0
   },
-  "spotify": {
-   "errors": 1,
-   "last_error": "TimeoutError: The read operation timed out"
-  },
+  "spotify": {},
   "square": {},
   "squarespace": {},
   "stripe": {
@@ -1231,8 +1217,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 23143,
-   "m90": 23143,
+   "m30": 23205,
+   "m90": 23205,
    "n30": 1,
    "n90": 1
   },
@@ -1285,8 +1271,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 21729,
-   "m90": 21729,
+   "m30": 21790,
+   "m90": 21790,
    "n30": 2,
    "n90": 2
   },
@@ -1297,10 +1283,10 @@
    "n90": 2
   },
   "sumup": {
-   "m30": 471,
-   "m90": 471,
-   "n30": 3,
-   "n90": 3
+   "m30": 529,
+   "m90": 529,
+   "n30": 4,
+   "n90": 4
   },
   "trello": {
    "m30": 284,
@@ -1315,8 +1301,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 21499,
-   "m90": 21499,
+   "m30": 21560,
+   "m90": 21560,
    "n30": 1,
    "n90": 1
   },
