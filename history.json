@@ -589,7 +589,7 @@
    "title": "Service Degradation Affecting Zoom Billing and Payments Web Pages."
   },
   {
-   "ended": "",
+   "ended": "2026-12-04T17:38:40Z",
    "level": "major",
    "started": "2026-12-04T16:30:07Z",
    "svc": "sumup",

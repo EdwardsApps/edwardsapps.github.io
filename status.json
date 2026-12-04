@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-04T17:28:15Z",
+ "attempted_at": "2026-12-04T22:46:02Z",
  "banners": [],
- "checked_at": "2026-12-04T17:28:15Z",
+ "checked_at": "2026-12-04T22:46:02Z",
  "counts": {
-  "major": 2,
+  "major": 1,
   "minor": 2,
-  "ok": 72,
+  "ok": 73,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-04T17:38:40Z",
    "level": "major",
    "started": "2026-12-04T16:30:07Z",
    "svc": "sumup",
@@ -423,11 +423,11 @@
    "title": "Users may experience issues managing their subscriptions in Canva"
   },
   {
-   "ended": "2026-11-20T20:17:15Z",
-   "level": "major",
-   "started": "2026-11-20T19:28:42Z",
-   "svc": "dropbox",
-   "title": "Dropbox is not working as expected for some users"
+   "ended": "",
+   "level": "minor",
+   "started": "2026-11-19T18:07:27Z",
+   "svc": "wise",
+   "title": "Delayed transfers to COP"
   }
  ],
  "services": {
@@ -507,7 +507,9 @@
    "items": [],
    "level": "ok",
    "name": "ChatGPT (OpenAI)",
-   "notes": [],
+   "notes": [
+    "1 smaller notice on their status page that should not affect most people."
+   ],
    "source": "official"
   },
   "claude": {
@@ -879,18 +881,10 @@
    "source": "probe"
   },
   "sumup": {
-   "items": [
-    {
-     "detail": "Since 17:21 CET (16:21 UTC), the Agenzia delle Entrate (AdE) has been accepting online commercial document submissions again, and the situation appears to have recovered. We will continue to monitor the situation.",
-     "started": "2026-12-04T16:30:07Z",
-     "title": "POS fiscal reporting disruption in Italy",
-     "url": "https://status.sumup.com"
-    }
-   ],
-   "level": "major",
+   "items": [],
+   "level": "ok",
    "name": "SumUp",
    "notes": [],
-   "since": "2026-12-04T16:30:07Z",
    "source": "official"
   },
   "telegram": {
@@ -1217,8 +1211,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 23205,
-   "m90": 23205,
+   "m30": 23522,
+   "m90": 23522,
    "n30": 1,
    "n90": 1
   },
@@ -1271,8 +1265,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 21790,
-   "m90": 21790,
+   "m30": 22108,
+   "m90": 22108,
    "n30": 2,
    "n90": 2
   },
@@ -1283,8 +1277,8 @@
    "n90": 2
   },
   "sumup": {
-   "m30": 529,
-   "m90": 529,
+   "m30": 539,
+   "m90": 539,
    "n30": 4,
    "n90": 4
   },
@@ -1301,8 +1295,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 21560,
-   "m90": 21560,
+   "m30": 21878,
+   "m90": 21878,
    "n30": 1,
    "n90": 1
   },
