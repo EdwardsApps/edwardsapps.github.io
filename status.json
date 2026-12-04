@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-04T09:56:48Z",
+ "attempted_at": "2026-12-04T16:26:44Z",
  "banners": [],
- "checked_at": "2026-12-04T09:56:48Z",
+ "checked_at": "2026-12-04T16:26:44Z",
  "counts": {
   "major": 1,
-  "minor": 3,
-  "ok": 72,
+  "minor": 2,
+  "ok": 73,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-04T10:07:02Z",
    "level": "minor",
    "started": "2026-12-04T09:00:54Z",
    "svc": "zoom",
@@ -522,7 +522,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "1 smaller notice on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -629,14 +629,16 @@
    "level": "ok",
    "name": "GOV.UK Notify",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "govpay": {
    "items": [],
    "level": "ok",
    "name": "GOV.UK Pay",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "hmrc": {
    "items": [],
@@ -776,7 +778,8 @@
    "level": "ok",
    "name": "GOV.UK One Login",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "onepassword": {
    "items": [],
@@ -820,12 +823,6 @@
      "started": "2026-12-02T14:50:11Z",
      "title": "Sage 50 Accounts - Partial Outage",
      "url": "https://stspg.io/s347qk0n3587"
-    },
-    {
-     "detail": "Investigations continue to add a fix for customers that are unable to onboard or reauthenticate with Barclays Bank from Sage Sole Trader.",
-     "started": "2026-11-23T15:43:57Z",
-     "title": "Banking Service - Partial Outage",
-     "url": "https://stspg.io/jmpww7gt96ht"
     }
    ],
    "level": "major",
@@ -861,7 +858,8 @@
    "level": "ok",
    "name": "Spotify",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "square": {
    "items": [],
@@ -924,7 +922,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "5 smaller notices on their status page that should not affect most people."
+    "6 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1006,18 +1004,12 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [
-    {
-     "detail": "The issue affecting loading and entry of new credit card information on landing pages has been resolved. Our team will continue to monitor the situation closely and keep you informed of any further developments.",
-     "started": "2026-12-04T09:00:54Z",
-     "title": "Service Degradation Affecting Zoom Billing and Payments Pages.",
-     "url": "https://stspg.io/9njbq9flk6d0"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Zoom",
-   "notes": [],
-   "since": "2026-12-04T09:00:54Z",
+   "notes": [
+    "Planned maintenance under way: Zoom Phone India Maintenance (Mumbai) : December 04, 2026"
+   ],
    "source": "official"
   }
  },
@@ -1059,8 +1051,14 @@
   "godaddy": {},
   "google-cloud": {},
   "google-workspace": {},
-  "govnotify": {},
-  "govpay": {},
+  "govnotify": {
+   "errors": 1,
+   "last_error": "TimeoutError: The read operation timed out"
+  },
+  "govpay": {
+   "errors": 1,
+   "last_error": "TimeoutError: The read operation timed out"
+  },
   "hmrc": {},
   "hmrc-cis": {},
   "hmrc-ct": {},
@@ -1084,7 +1082,10 @@
   },
   "netlify": {},
   "notion": {},
-  "onelogin": {},
+  "onelogin": {
+   "errors": 1,
+   "last_error": "TimeoutError: The read operation timed out"
+  },
   "onepassword": {},
   "paypal": {},
   "playstation": {},
@@ -1096,7 +1097,10 @@
   "snapchat": {
    "fails": 0
   },
-  "spotify": {},
+  "spotify": {
+   "errors": 1,
+   "last_error": "TimeoutError: The read operation timed out"
+  },
   "square": {},
   "squarespace": {},
   "stripe": {
@@ -1227,8 +1231,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 22753,
-   "m90": 22753,
+   "m30": 23143,
+   "m90": 23143,
    "n30": 1,
    "n90": 1
   },
@@ -1281,8 +1285,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 21339,
-   "m90": 21339,
+   "m30": 21729,
+   "m90": 21729,
    "n30": 2,
    "n90": 2
   },
@@ -1311,8 +1315,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 21109,
-   "m90": 21109,
+   "m30": 21499,
+   "m90": 21499,
    "n30": 1,
    "n90": 1
   },
@@ -1323,8 +1327,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 3068,
-   "m90": 3068,
+   "m30": 3079,
+   "m90": 3079,
    "n30": 7,
    "n90": 7
   }
