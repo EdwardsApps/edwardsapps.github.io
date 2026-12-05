@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-05T16:28:53Z",
+ "attempted_at": "2026-12-05T19:13:00Z",
  "banners": [],
- "checked_at": "2026-12-05T16:28:53Z",
+ "checked_at": "2026-12-05T19:13:00Z",
  "counts": {
   "major": 1,
-  "minor": 4,
-  "ok": 71,
+  "minor": 3,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-05T16:39:03Z",
    "level": "minor",
    "started": "2026-12-05T16:27:19Z",
    "svc": "epic",
@@ -532,7 +532,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "1 smaller notice on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -572,18 +572,10 @@
    "source": "probe"
   },
   "epic": {
-   "items": [
-    {
-     "detail": "We're working to resolve an issue where some players may have difficulty logging into or matchmaking in Fortnite. We'll share an update as soon as the issue is resolved, or we have more info to share.",
-     "started": "2026-12-05T16:27:19Z",
-     "title": "Fortnite Login & Matchmaking Issues",
-     "url": "https://stspg.io/tncskr23h4jb"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Epic Games and Fortnite",
    "notes": [],
-   "since": "2026-12-05T16:27:19Z",
    "source": "official"
   },
   "facebook": {
@@ -936,7 +928,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "4 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1155,8 +1147,8 @@
    "n90": 1
   },
   "chatgpt": {
-   "m30": 4396,
-   "m90": 4396,
+   "m30": 4560,
+   "m90": 4560,
    "n30": 10,
    "n90": 10
   },
@@ -1191,8 +1183,8 @@
    "n90": 3
   },
   "epic": {
-   "m30": 39,
-   "m90": 39,
+   "m30": 49,
+   "m90": 49,
    "n30": 2,
    "n90": 2
   },
@@ -1227,8 +1219,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 24585,
-   "m90": 24585,
+   "m30": 24749,
+   "m90": 24749,
    "n30": 1,
    "n90": 1
   },
@@ -1281,8 +1273,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 23171,
-   "m90": 23171,
+   "m30": 23335,
+   "m90": 23335,
    "n30": 2,
    "n90": 2
   },
@@ -1311,8 +1303,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 22941,
-   "m90": 22941,
+   "m30": 23105,
+   "m90": 23105,
    "n30": 1,
    "n90": 1
   },
