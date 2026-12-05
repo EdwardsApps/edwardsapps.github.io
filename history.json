@@ -601,6 +601,13 @@
    "started": "2026-12-04T22:46:18Z",
    "svc": "chatgpt",
    "title": "Elevated error rates in the Agents API"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-05T16:27:19Z",
+   "svc": "epic",
+   "title": "Fortnite Login & Matchmaking Issues"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
