@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-05T19:13:00Z",
+ "attempted_at": "2026-12-05T22:06:41Z",
  "banners": [],
- "checked_at": "2026-12-05T19:13:00Z",
+ "checked_at": "2026-12-05T22:06:41Z",
  "counts": {
   "major": 1,
-  "minor": 3,
-  "ok": 72,
+  "minor": 2,
+  "ok": 73,
   "unknown": 0
  },
  "recent": [
@@ -17,7 +17,7 @@
    "title": "Fortnite Login & Matchmaking Issues"
   },
   {
-   "ended": "",
+   "ended": "2026-12-05T19:22:57Z",
    "level": "minor",
    "started": "2026-12-04T22:46:18Z",
    "svc": "chatgpt",
@@ -504,20 +504,12 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [
-    {
-     "detail": "We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds.",
-     "started": "2026-12-04T22:46:18Z",
-     "title": "Elevated error rates in the Agents API",
-     "url": "https://status.openai.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "ChatGPT (OpenAI)",
    "notes": [
     "1 smaller notice on their status page that should not affect most people."
    ],
-   "since": "2026-12-04T22:46:18Z",
    "source": "official"
   },
   "claude": {
@@ -532,7 +524,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "1 smaller notice on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -575,7 +567,9 @@
    "items": [],
    "level": "ok",
    "name": "Epic Games and Fortnite",
-   "notes": [],
+   "notes": [
+    "Planned maintenance under way: Fortnite: Downtime for v44.00 Update"
+   ],
    "source": "official"
   },
   "facebook": {
@@ -1147,8 +1141,8 @@
    "n90": 1
   },
   "chatgpt": {
-   "m30": 4560,
-   "m90": 4560,
+   "m30": 4570,
+   "m90": 4570,
    "n30": 10,
    "n90": 10
   },
@@ -1219,8 +1213,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 24749,
-   "m90": 24749,
+   "m30": 24923,
+   "m90": 24923,
    "n30": 1,
    "n90": 1
   },
@@ -1273,8 +1267,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 23335,
-   "m90": 23335,
+   "m30": 23509,
+   "m90": 23509,
    "n30": 2,
    "n90": 2
   },
@@ -1303,8 +1297,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 23105,
-   "m90": 23105,
+   "m30": 23279,
+   "m90": 23279,
    "n30": 1,
    "n90": 1
   },
