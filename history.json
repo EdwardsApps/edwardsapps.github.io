@@ -608,6 +608,13 @@
    "started": "2026-12-05T16:27:19Z",
    "svc": "epic",
    "title": "Fortnite Login & Matchmaking Issues"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-05T22:08:45Z",
+   "svc": "chatgpt",
+   "title": "Elevated errors in ChatGPT conversations"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
