@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-06T01:20:54Z",
+ "attempted_at": "2026-12-06T01:31:07Z",
  "banners": [],
- "checked_at": "2026-12-06T01:20:54Z",
+ "checked_at": "2026-12-06T01:31:07Z",
  "counts": {
   "major": 1,
-  "minor": 3,
-  "ok": 72,
+  "minor": 2,
+  "ok": 73,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-06T01:31:07Z",
    "level": "minor",
    "started": "2026-12-05T22:08:45Z",
    "svc": "chatgpt",
@@ -504,20 +504,12 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [
-    {
-     "detail": "Error rates for ChatGPT conversations have decreased after mitigation. We’re monitoring to make sure the improvement holds.",
-     "started": "2026-12-05T22:08:45Z",
-     "title": "Elevated errors in ChatGPT conversations",
-     "url": "https://status.openai.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "ChatGPT (OpenAI)",
    "notes": [
     "1 smaller notice on their status page that should not affect most people."
    ],
-   "since": "2026-12-05T22:08:45Z",
    "source": "official"
   },
   "claude": {
@@ -1147,8 +1139,8 @@
    "n90": 1
   },
   "chatgpt": {
-   "m30": 4762,
-   "m90": 4762,
+   "m30": 4772,
+   "m90": 4772,
    "n30": 11,
    "n90": 11
   },
@@ -1219,8 +1211,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 25117,
-   "m90": 25117,
+   "m30": 25127,
+   "m90": 25127,
    "n30": 1,
    "n90": 1
   },
@@ -1273,8 +1265,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 23703,
-   "m90": 23703,
+   "m30": 23713,
+   "m90": 23713,
    "n30": 2,
    "n90": 2
   },
@@ -1303,8 +1295,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 23473,
-   "m90": 23473,
+   "m30": 23483,
+   "m90": 23483,
    "n30": 1,
    "n90": 1
   },
