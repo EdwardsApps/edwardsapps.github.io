@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-06T02:53:25Z",
+ "attempted_at": "2026-12-06T16:31:12Z",
  "banners": [],
- "checked_at": "2026-12-06T02:53:25Z",
+ "checked_at": "2026-12-06T16:31:12Z",
  "counts": {
   "major": 1,
-  "minor": 3,
-  "ok": 72,
+  "minor": 2,
+  "ok": 73,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-06T03:03:38Z",
    "level": "minor",
    "started": "2026-12-06T01:34:55Z",
    "svc": "chatgpt",
@@ -504,20 +504,12 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [
-    {
-     "detail": "We have identified that some users may have trouble signing in to ChatGPT because push notifications for multi-factor authentication are delayed or fail to arrive. We are working on implementing a mitigation.",
-     "started": "2026-12-06T01:34:55Z",
-     "title": "Delayed sign-in verification in ChatGPT",
-     "url": "https://status.openai.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "ChatGPT (OpenAI)",
    "notes": [
     "1 smaller notice on their status page that should not affect most people."
    ],
-   "since": "2026-12-06T01:34:55Z",
    "source": "official"
   },
   "claude": {
@@ -1147,8 +1139,8 @@
    "n90": 1
   },
   "chatgpt": {
-   "m30": 4850,
-   "m90": 4850,
+   "m30": 4860,
+   "m90": 4860,
    "n30": 12,
    "n90": 12
   },
@@ -1219,8 +1211,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 25210,
-   "m90": 25210,
+   "m30": 26028,
+   "m90": 26028,
    "n30": 1,
    "n90": 1
   },
@@ -1273,8 +1265,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 23796,
-   "m90": 23796,
+   "m30": 24613,
+   "m90": 24613,
    "n30": 2,
    "n90": 2
   },
@@ -1303,8 +1295,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 23565,
-   "m90": 23565,
+   "m30": 24383,
+   "m90": 24383,
    "n30": 1,
    "n90": 1
   },
