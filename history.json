@@ -615,6 +615,13 @@
    "started": "2026-12-05T22:08:45Z",
    "svc": "chatgpt",
    "title": "Elevated errors in ChatGPT conversations"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-06T01:34:55Z",
+   "svc": "chatgpt",
+   "title": "Delayed sign-in verification in ChatGPT"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

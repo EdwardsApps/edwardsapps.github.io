@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-06T01:31:07Z",
+ "attempted_at": "2026-12-06T02:53:25Z",
  "banners": [],
- "checked_at": "2026-12-06T01:31:07Z",
+ "checked_at": "2026-12-06T02:53:25Z",
  "counts": {
   "major": 1,
-  "minor": 2,
-  "ok": 73,
+  "minor": 3,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-06T01:34:55Z",
+   "svc": "chatgpt",
+   "title": "Delayed sign-in verification in ChatGPT"
+  },
   {
    "ended": "2026-12-06T01:31:07Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-23T12:14:28Z",
    "svc": "sumup",
    "title": "We are having issues with instant Euro payment processing. Transfers will be delayed."
-  },
-  {
-   "ended": "2026-11-23T11:17:58Z",
-   "level": "minor",
-   "started": "2026-11-23T09:49:22Z",
-   "svc": "claude",
-   "title": "Elevated errors for multiple models"
   }
  ],
  "services": {
@@ -504,12 +504,20 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We have identified that some users may have trouble signing in to ChatGPT because push notifications for multi-factor authentication are delayed or fail to arrive. We are working on implementing a mitigation.",
+     "started": "2026-12-06T01:34:55Z",
+     "title": "Delayed sign-in verification in ChatGPT",
+     "url": "https://status.openai.com"
+    }
+   ],
+   "level": "minor",
    "name": "ChatGPT (OpenAI)",
    "notes": [
     "1 smaller notice on their status page that should not affect most people."
    ],
+   "since": "2026-12-06T01:34:55Z",
    "source": "official"
   },
   "claude": {
@@ -1139,10 +1147,10 @@
    "n90": 1
   },
   "chatgpt": {
-   "m30": 4772,
-   "m90": 4772,
-   "n30": 11,
-   "n90": 11
+   "m30": 4850,
+   "m90": 4850,
+   "n30": 12,
+   "n90": 12
   },
   "claude": {
    "m30": 13615,
@@ -1211,8 +1219,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 25127,
-   "m90": 25127,
+   "m30": 25210,
+   "m90": 25210,
    "n30": 1,
    "n90": 1
   },
@@ -1265,8 +1273,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 23713,
-   "m90": 23713,
+   "m30": 23796,
+   "m90": 23796,
    "n30": 2,
    "n90": 2
   },
@@ -1295,8 +1303,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 23483,
-   "m90": 23483,
+   "m30": 23565,
+   "m90": 23565,
    "n30": 1,
    "n90": 1
   },
