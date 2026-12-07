@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-07T20:03:18Z",
+ "attempted_at": "2026-12-07T20:34:08Z",
  "banners": [],
- "checked_at": "2026-12-07T20:03:18Z",
+ "checked_at": "2026-12-07T20:34:08Z",
  "counts": {
-  "major": 2,
+  "major": 1,
   "minor": 3,
-  "ok": 71,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-07T20:13:34Z",
    "level": "major",
    "started": "2026-12-07T19:29:21Z",
    "svc": "github",
@@ -522,7 +522,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "1 smaller notice on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -598,18 +598,10 @@
    "source": "official"
   },
   "github": {
-   "items": [
-    {
-     "detail": "The issue affecting GitHub Actions and GitHub Pages on GitHub.com has been mitigated, and services have returned to normal operation. We are continuing to monitor to confirm stability before resolving the incident.",
-     "started": "2026-12-07T19:29:21Z",
-     "title": "Disruption with GitHub Actions",
-     "url": "https://stspg.io/cnznxb68y8n8"
-    }
-   ],
-   "level": "major",
+   "items": [],
+   "level": "ok",
    "name": "GitHub",
    "notes": [],
-   "since": "2026-12-07T19:29:21Z",
    "source": "official"
   },
   "gocardless": {
@@ -1199,8 +1191,8 @@
    "n90": 2
   },
   "dropbox": {
-   "m30": 404,
-   "m90": 404,
+   "m30": 435,
+   "m90": 435,
    "n30": 4,
    "n90": 4
   },
@@ -1211,8 +1203,8 @@
    "n90": 2
   },
   "github": {
-   "m30": 1216,
-   "m90": 1216,
+   "m30": 1227,
+   "m90": 1227,
    "n30": 17,
    "n90": 17
   },
@@ -1241,8 +1233,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 27680,
-   "m90": 27680,
+   "m30": 27711,
+   "m90": 27711,
    "n30": 1,
    "n90": 1
   },
@@ -1295,8 +1287,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 26265,
-   "m90": 26265,
+   "m30": 26296,
+   "m90": 26296,
    "n30": 2,
    "n90": 2
   },
@@ -1325,8 +1317,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 26035,
-   "m90": 26035,
+   "m30": 26066,
+   "m90": 26066,
    "n30": 1,
    "n90": 1
   },
