@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-07T21:45:51Z",
+ "attempted_at": "2026-12-08T05:17:11Z",
  "banners": [],
- "checked_at": "2026-12-07T21:45:51Z",
+ "checked_at": "2026-12-08T05:17:11Z",
  "counts": {
   "major": 1,
-  "minor": 3,
-  "ok": 72,
+  "minor": 4,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-07T21:56:04Z",
+   "svc": "hubspot",
+   "title": "Affected: Marketing Tools, Website and Sales Tools"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -416,13 +423,6 @@
    "title": "Claude for Microsoft 365 add-in missing for some users"
   },
   {
-   "ended": "2026-11-23T22:34:49Z",
-   "level": "major",
-   "started": "2026-11-23T22:20:18Z",
-   "svc": "netlify",
-   "title": "Elevated errors for builds"
-  },
-  {
    "ended": "",
    "level": "major",
    "started": "2026-11-23T15:23:22Z",
@@ -621,7 +621,9 @@
    "items": [],
    "level": "ok",
    "name": "Google Workspace",
-   "notes": [],
+   "notes": [
+    "1 smaller notice on their status page."
+   ],
    "source": "official"
   },
   "govnotify": {
@@ -702,10 +704,20 @@
    "source": "official"
   },
   "hubspot": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "",
+     "started": "",
+     "title": "Affected: Marketing Tools, Website and Sales Tools",
+     "url": "https://status.hubspot.com"
+    }
+   ],
+   "level": "minor",
    "name": "HubSpot",
-   "notes": [],
+   "notes": [
+    "1 smaller notice on their status page that should not affect most people."
+   ],
+   "since": "2026-12-07T21:56:04Z",
    "source": "official"
   },
   "instagram": {
@@ -732,9 +744,9 @@
   "microsoft365": {
    "items": [
     {
-     "detail": "We're looking into a potential problem impacting Microsoft 365 Copilot Chat",
+     "detail": "Users may not be receiving responses from Microsoft Copilot to their prompts relating to uploaded local files",
      "started": "",
-     "title": "Microsoft Copilot: Service degradation",
+     "title": "Microsoft Copilot: Service restored",
      "url": "https://status.cloud.microsoft/"
     }
    ],
@@ -824,16 +836,16 @@
   "sage": {
    "items": [
     {
+     "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
+     "started": "2026-12-07T23:09:41Z",
+     "title": "Sage Intacct - Partial Outage",
+     "url": "https://stspg.io/hskrvp82zc5f"
+    },
+    {
      "detail": "We have identified an issue that prevented customers in North America from accessing the service. The service is now restored and performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
      "started": "2026-12-07T16:01:40Z",
      "title": "Sage HCM (Criterion) - Degraded Performance",
      "url": "https://stspg.io/rrs3jshjndjf"
-    },
-    {
-     "detail": "We have identified an issue affecting customers in Canada, where invoices are being sent but not delivered to recipients. We are currently investigating",
-     "started": "2026-12-07T15:29:47Z",
-     "title": "Sage Business Cloud Accounting (NA) - Degraded Performance",
-     "url": "https://stspg.io/k4hzy23v5ljk"
     },
     {
      "detail": "We have identified an issue preventing a small subset of customers in the UK from accessing Sage 50 accounts. Customers are presented with “SBDDesktop not responding” error message when attempting to log in. We are currently investigating.",
@@ -944,7 +956,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "5 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1233,14 +1245,20 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 27782,
-   "m90": 27782,
+   "m30": 28234,
+   "m90": 28234,
+   "n30": 1,
+   "n90": 1
+  },
+  "hubspot": {
+   "m30": 441,
+   "m90": 441,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 1470,
-   "m90": 1470,
+   "m30": 1921,
+   "m90": 1921,
    "n30": 2,
    "n90": 2
   },
@@ -1287,8 +1305,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 26368,
-   "m90": 26368,
+   "m30": 26819,
+   "m90": 26819,
    "n30": 2,
    "n90": 2
   },
@@ -1317,8 +1335,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 26138,
-   "m90": 26138,
+   "m30": 26589,
+   "m90": 26589,
    "n30": 1,
    "n90": 1
   },

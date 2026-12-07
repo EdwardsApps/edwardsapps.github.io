@@ -657,6 +657,13 @@
    "started": "2026-12-07T21:45:51Z",
    "svc": "microsoft365",
    "title": "Microsoft Copilot: Service degradation"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-07T21:56:04Z",
+   "svc": "hubspot",
+   "title": "Affected: Marketing Tools, Website and Sales Tools"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
