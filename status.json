@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-07T17:27:23Z",
+ "attempted_at": "2026-12-07T17:48:00Z",
  "banners": [],
- "checked_at": "2026-12-07T17:27:23Z",
+ "checked_at": "2026-12-07T17:48:00Z",
  "counts": {
   "major": 1,
-  "minor": 3,
-  "ok": 72,
+  "minor": 2,
+  "ok": 73,
   "unknown": 0
  },
  "recent": [
@@ -17,7 +17,7 @@
    "title": "Elevated errors for multiple models"
   },
   {
-   "ended": "",
+   "ended": "2026-12-07T17:37:40Z",
    "level": "minor",
    "started": "2026-12-07T02:58:56Z",
    "svc": "chatgpt",
@@ -504,20 +504,10 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [
-    {
-     "detail": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-     "started": "2026-12-07T02:58:56Z",
-     "title": "Elevated errors with ChatGPT conversations",
-     "url": "https://status.openai.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "ChatGPT (OpenAI)",
-   "notes": [
-    "1 smaller notice on their status page that should not affect most people."
-   ],
-   "since": "2026-12-07T02:58:56Z",
+   "notes": [],
    "source": "official"
   },
   "claude": {
@@ -946,7 +936,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "4 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1165,8 +1155,8 @@
    "n90": 1
   },
   "chatgpt": {
-   "m30": 5728,
-   "m90": 5728,
+   "m30": 5738,
+   "m90": 5738,
    "n30": 13,
    "n90": 13
   },
@@ -1237,8 +1227,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 27524,
-   "m90": 27524,
+   "m30": 27544,
+   "m90": 27544,
    "n30": 1,
    "n90": 1
   },
@@ -1291,8 +1281,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 26110,
-   "m90": 26110,
+   "m30": 26130,
+   "m90": 26130,
    "n30": 2,
    "n90": 2
   },
@@ -1321,8 +1311,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 25879,
-   "m90": 25879,
+   "m30": 25900,
+   "m90": 25900,
    "n30": 1,
    "n90": 1
   },
