@@ -650,6 +650,13 @@
    "started": "2026-12-07T19:29:21Z",
    "svc": "github",
    "title": "Disruption with GitHub Actions"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-07T21:45:51Z",
+   "svc": "microsoft365",
+   "title": "Microsoft Copilot: Service degradation"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
