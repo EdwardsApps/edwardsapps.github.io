@@ -643,6 +643,13 @@
    "started": "2026-12-07T17:53:20Z",
    "svc": "dropbox",
    "title": "Dropbox is not working as expected for some users"
+  },
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-07T19:29:21Z",
+   "svc": "github",
+   "title": "Disruption with GitHub Actions"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
