@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-07T08:13:04Z",
+ "attempted_at": "2026-12-07T17:27:23Z",
  "banners": [],
- "checked_at": "2026-12-07T08:13:04Z",
+ "checked_at": "2026-12-07T17:27:23Z",
  "counts": {
-  "major": 2,
+  "major": 1,
   "minor": 3,
-  "ok": 71,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-07T08:23:16Z",
    "level": "major",
    "started": "2026-12-07T07:30:15Z",
    "svc": "claude",
@@ -423,11 +423,11 @@
    "title": "Authentication service degraded."
   },
   {
-   "ended": "2026-11-23T16:45:57Z",
-   "level": "minor",
-   "started": "2026-11-23T15:50:14Z",
-   "svc": "chatgpt",
-   "title": "Elevated errors with GPT-6 conversations on paid ChatGPT plans"
+   "ended": "",
+   "level": "major",
+   "started": "2026-11-23T15:23:22Z",
+   "svc": "sage",
+   "title": "Banking Service - Partial Outage"
   }
  ],
  "services": {
@@ -521,18 +521,10 @@
    "source": "official"
   },
   "claude": {
-   "items": [
-    {
-     "detail": "We have identified the cause of elevated errors on requests to multiple Claude models, most models have recovered. We will provide an update as soon as possible.",
-     "started": "2026-12-07T07:30:15Z",
-     "title": "Elevated errors for multiple models",
-     "url": "https://stspg.io/cqvbn61lxbwh"
-    }
-   ],
-   "level": "major",
+   "items": [],
+   "level": "ok",
    "name": "Claude (Anthropic)",
    "notes": [],
-   "since": "2026-12-07T07:30:15Z",
    "source": "official"
   },
   "cloudflare": {
@@ -540,7 +532,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "1 smaller notice on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -834,6 +826,24 @@
   "sage": {
    "items": [
     {
+     "detail": "We have identified an issue that prevented customers in North America from accessing the service. The service is now restored and performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
+     "started": "2026-12-07T16:01:40Z",
+     "title": "Sage HCM (Criterion) - Degraded Performance",
+     "url": "https://stspg.io/rrs3jshjndjf"
+    },
+    {
+     "detail": "We have identified an issue affecting customers in Canada, where invoices are being sent but not delivered to recipients. We are currently investigating",
+     "started": "2026-12-07T15:29:47Z",
+     "title": "Sage Business Cloud Accounting (NA) - Degraded Performance",
+     "url": "https://stspg.io/k4hzy23v5ljk"
+    },
+    {
+     "detail": "We have identified an issue preventing a small subset of customers in the UK from accessing Sage 50 accounts. Customers are presented with “SBDDesktop not responding” error message when attempting to log in. We are currently investigating.",
+     "started": "2026-12-07T12:30:25Z",
+     "title": "Sage 50 Accounts - Partial Outage",
+     "url": "https://stspg.io/wb4xhxtzj05y"
+    },
+    {
      "detail": "We have identified an issue preventing a subset of customers in the UK from submitting VAT returns to HMRC through Sage 50 Accounts. At the HMRC login screen, affected users are receiving an \"Unhandled exception error. Value cannot be…",
      "started": "2026-12-02T14:50:11Z",
      "title": "Sage 50 Accounts - Partial Outage",
@@ -936,7 +946,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "4 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1155,14 +1165,14 @@
    "n90": 1
   },
   "chatgpt": {
-   "m30": 5174,
-   "m90": 5174,
+   "m30": 5728,
+   "m90": 5728,
    "n30": 13,
    "n90": 13
   },
   "claude": {
-   "m30": 13657,
-   "m90": 13657,
+   "m30": 13668,
+   "m90": 13668,
    "n30": 6,
    "n90": 6
   },
@@ -1227,8 +1237,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 26969,
-   "m90": 26969,
+   "m30": 27524,
+   "m90": 27524,
    "n30": 1,
    "n90": 1
   },
@@ -1281,8 +1291,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 25555,
-   "m90": 25555,
+   "m30": 26110,
+   "m90": 26110,
    "n30": 2,
    "n90": 2
   },
@@ -1311,8 +1321,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 25325,
-   "m90": 25325,
+   "m30": 25879,
+   "m90": 25879,
    "n30": 1,
    "n90": 1
   },
