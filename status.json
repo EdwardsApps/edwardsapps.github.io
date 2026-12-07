@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-07T17:48:00Z",
+ "attempted_at": "2026-12-07T19:25:12Z",
  "banners": [],
- "checked_at": "2026-12-07T17:48:00Z",
+ "checked_at": "2026-12-07T19:25:12Z",
  "counts": {
   "major": 1,
-  "minor": 2,
-  "ok": 73,
+  "minor": 3,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-07T17:53:20Z",
+   "svc": "dropbox",
+   "title": "Dropbox is not working as expected for some users"
+  },
   {
    "ended": "2026-12-07T08:23:16Z",
    "level": "major",
@@ -402,20 +409,6 @@
    "title": "Elevated errors for builds"
   },
   {
-   "ended": "2026-11-23T18:18:03Z",
-   "level": "major",
-   "started": "2026-11-23T17:54:00Z",
-   "svc": "shopify",
-   "title": "Errors at Checkout and Point Of Sale"
-  },
-  {
-   "ended": "2026-11-23T18:48:41Z",
-   "level": "major",
-   "started": "2026-11-23T17:54:00Z",
-   "svc": "shopify",
-   "title": "Errors at Checkout and Point Of Sale"
-  },
-  {
    "ended": "2026-11-23T20:52:24Z",
    "level": "major",
    "started": "2026-11-23T16:08:23Z",
@@ -428,6 +421,13 @@
    "started": "2026-11-23T15:23:22Z",
    "svc": "sage",
    "title": "Banking Service - Partial Outage"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-11-19T18:07:27Z",
+   "svc": "wise",
+   "title": "Delayed transfers to COP"
   }
  ],
  "services": {
@@ -522,7 +522,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "1 smaller notice on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -548,10 +548,18 @@
    "source": "official"
   },
   "dropbox": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "A fix has been implemented and we are monitoring the results.",
+     "started": "2026-12-07T17:53:20Z",
+     "title": "Dropbox is not working as expected for some users",
+     "url": "https://stspg.io/h4n93dydh55g"
+    }
+   ],
+   "level": "minor",
    "name": "Dropbox",
    "notes": [],
+   "since": "2026-12-07T17:53:20Z",
    "source": "official"
   },
   "ebay": {
@@ -768,7 +776,9 @@
    "items": [],
    "level": "ok",
    "name": "Notion",
-   "notes": [],
+   "notes": [
+    "1 smaller notice on their status page that should not affect most people."
+   ],
    "source": "official"
   },
   "onelogin": {
@@ -1015,9 +1025,7 @@
    "items": [],
    "level": "ok",
    "name": "Zoom",
-   "notes": [
-    "Planned maintenance under way: Zoom Phone India Maintenance (Mumbai) : December 04, 2026"
-   ],
+   "notes": [],
    "source": "official"
   }
  },
@@ -1185,10 +1193,10 @@
    "n90": 2
   },
   "dropbox": {
-   "m30": 275,
-   "m90": 275,
-   "n30": 3,
-   "n90": 3
+   "m30": 366,
+   "m90": 366,
+   "n30": 4,
+   "n90": 4
   },
   "epic": {
    "m30": 49,
@@ -1227,8 +1235,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 27544,
-   "m90": 27544,
+   "m30": 27642,
+   "m90": 27642,
    "n30": 1,
    "n90": 1
   },
@@ -1281,8 +1289,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 26130,
-   "m90": 26130,
+   "m30": 26227,
+   "m90": 26227,
    "n30": 2,
    "n90": 2
   },
@@ -1311,8 +1319,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 25900,
-   "m90": 25900,
+   "m30": 25997,
+   "m90": 25997,
    "n30": 1,
    "n90": 1
   },

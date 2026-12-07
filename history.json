@@ -636,6 +636,13 @@
    "started": "2026-12-07T07:30:15Z",
    "svc": "claude",
    "title": "Elevated errors for multiple models"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-07T17:53:20Z",
+   "svc": "dropbox",
+   "title": "Dropbox is not working as expected for some users"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
