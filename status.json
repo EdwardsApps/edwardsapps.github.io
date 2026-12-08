@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-08T22:23:12Z",
+ "attempted_at": "2026-12-09T00:57:09Z",
  "banners": [],
- "checked_at": "2026-12-08T22:23:12Z",
+ "checked_at": "2026-12-09T00:57:09Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-08T22:33:23Z",
    "level": "minor",
    "started": "2026-12-08T22:21:22Z",
    "svc": "slack",
@@ -522,7 +522,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "1 smaller notice on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -756,12 +756,6 @@
      "started": "",
      "title": "Outlook.com: Service degradation",
      "url": "https://status.cloud.microsoft/"
-    },
-    {
-     "detail": "Users may not be receiving responses from Microsoft Copilot to their prompts relating to uploaded local files",
-     "started": "",
-     "title": "Microsoft Copilot: Service restored",
-     "url": "https://status.cloud.microsoft/"
     }
    ],
    "level": "minor",
@@ -877,18 +871,12 @@
    "source": "official"
   },
   "slack": {
-   "items": [
-    {
-     "detail": "Slack is updating how connections are encrypted, using hybrid post-quantum encryption to protect your data against future threats. The rollout will be gradual and starts Wednesday December 9th 2026. It will happen in phases over the…",
-     "started": "2026-12-08T22:21:22Z",
-     "title": "Hybrid Post-Quantum Encryption Updates",
-     "url": "https://slack-status.com/2026-12/fba5a1806dc01de1"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Slack",
-   "notes": [],
-   "since": "2026-12-08T22:21:22Z",
+   "notes": [
+    "Hybrid Post-Quantum Encryption Updates"
+   ],
    "source": "official"
   },
   "snapchat": {
@@ -966,7 +954,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "4 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1207,8 +1195,8 @@
    "n90": 1
   },
   "creditsafe": {
-   "m30": 9024,
-   "m90": 9024,
+   "m30": 9178,
+   "m90": 9178,
    "n30": 3,
    "n90": 3
   },
@@ -1255,20 +1243,20 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 29260,
-   "m90": 29260,
+   "m30": 29414,
+   "m90": 29414,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 1467,
-   "m90": 1467,
+   "m30": 1621,
+   "m90": 1621,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 2947,
-   "m90": 2947,
+   "m30": 3101,
+   "m90": 3101,
    "n30": 2,
    "n90": 2
   },
@@ -1315,8 +1303,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 27845,
-   "m90": 27845,
+   "m30": 27999,
+   "m90": 27999,
    "n30": 2,
    "n90": 2
   },
@@ -1327,8 +1315,8 @@
    "n90": 2
   },
   "slack": {
-   "m30": 1,
-   "m90": 1,
+   "m30": 12,
+   "m90": 12,
    "n30": 1,
    "n90": 1
   },
@@ -1357,8 +1345,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 27615,
-   "m90": 27615,
+   "m30": 27769,
+   "m90": 27769,
    "n30": 1,
    "n90": 1
   },
