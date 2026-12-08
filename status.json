@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-08T20:20:06Z",
+ "attempted_at": "2026-12-08T22:12:53Z",
  "banners": [],
- "checked_at": "2026-12-08T20:20:06Z",
+ "checked_at": "2026-12-08T22:12:53Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-08T20:30:17Z",
    "level": "minor",
    "started": "2026-12-08T19:23:43Z",
    "svc": "squarespace",
@@ -905,18 +905,10 @@
    "source": "official"
   },
   "squarespace": {
-   "items": [
-    {
-     "detail": "A fix has been implemented and we are monitoring the results.",
-     "started": "2026-12-08T19:23:43Z",
-     "title": "Connectivity Issues",
-     "url": "https://stspg.io/1dyrtvdhj4mw"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Squarespace",
    "notes": [],
-   "since": "2026-12-08T19:23:43Z",
    "source": "official"
   },
   "stripe": {
@@ -1207,8 +1199,8 @@
    "n90": 1
   },
   "creditsafe": {
-   "m30": 8901,
-   "m90": 8901,
+   "m30": 9014,
+   "m90": 9014,
    "n30": 3,
    "n90": 3
   },
@@ -1255,20 +1247,20 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 29136,
-   "m90": 29136,
+   "m30": 29249,
+   "m90": 29249,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 1344,
-   "m90": 1344,
+   "m30": 1456,
+   "m90": 1456,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 2824,
-   "m90": 2824,
+   "m30": 2937,
+   "m90": 2937,
    "n30": 2,
    "n90": 2
   },
@@ -1315,8 +1307,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 27722,
-   "m90": 27722,
+   "m30": 27835,
+   "m90": 27835,
    "n30": 2,
    "n90": 2
   },
@@ -1327,8 +1319,8 @@
    "n90": 2
   },
   "squarespace": {
-   "m30": 56,
-   "m90": 56,
+   "m30": 66,
+   "m90": 66,
    "n30": 1,
    "n90": 1
   },
@@ -1351,8 +1343,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 27492,
-   "m90": 27492,
+   "m30": 27605,
+   "m90": 27605,
    "n30": 1,
    "n90": 1
   },
