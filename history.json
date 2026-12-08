@@ -678,6 +678,13 @@
    "started": "2026-12-08T10:35:46Z",
    "svc": "netlify",
    "title": "Analytics and Billing Usage Metrics Delayed or Unavailable"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-08T13:08:26Z",
+   "svc": "creditsafe",
+   "title": "Affected: UK & Ireland (www.creditsafeuk.com, creditsafe.ie)"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
