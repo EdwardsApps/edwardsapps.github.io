@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-08T22:12:53Z",
+ "attempted_at": "2026-12-08T22:23:12Z",
  "banners": [],
- "checked_at": "2026-12-08T22:12:53Z",
+ "checked_at": "2026-12-08T22:23:12Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-08T22:21:22Z",
+   "svc": "slack",
+   "title": "Hybrid Post-Quantum Encryption Updates"
+  },
   {
    "ended": "2026-12-08T20:30:17Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-25T07:31:08Z",
    "svc": "zoom",
    "title": "Service Degradation Affecting Zoom Phone Inbound Calls for Subset of Jio subscribers in India"
-  },
-  {
-   "ended": "2026-11-25T01:23:02Z",
-   "level": "major",
-   "started": "2026-11-25T00:08:17Z",
-   "svc": "github",
-   "title": "Disruption with some GitHub services"
   }
  ],
  "services": {
@@ -877,10 +877,18 @@
    "source": "official"
   },
   "slack": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Slack is updating how connections are encrypted, using hybrid post-quantum encryption to protect your data against future threats. The rollout will be gradual and starts Wednesday December 9th 2026. It will happen in phases over the…",
+     "started": "2026-12-08T22:21:22Z",
+     "title": "Hybrid Post-Quantum Encryption Updates",
+     "url": "https://slack-status.com/2026-12/fba5a1806dc01de1"
+    }
+   ],
+   "level": "minor",
    "name": "Slack",
    "notes": [],
+   "since": "2026-12-08T22:21:22Z",
    "source": "official"
   },
   "snapchat": {
@@ -1199,8 +1207,8 @@
    "n90": 1
   },
   "creditsafe": {
-   "m30": 9014,
-   "m90": 9014,
+   "m30": 9024,
+   "m90": 9024,
    "n30": 3,
    "n90": 3
   },
@@ -1247,20 +1255,20 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 29249,
-   "m90": 29249,
+   "m30": 29260,
+   "m90": 29260,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 1456,
-   "m90": 1456,
+   "m30": 1467,
+   "m90": 1467,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 2937,
-   "m90": 2937,
+   "m30": 2947,
+   "m90": 2947,
    "n30": 2,
    "n90": 2
   },
@@ -1307,8 +1315,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 27835,
-   "m90": 27835,
+   "m30": 27845,
+   "m90": 27845,
    "n30": 2,
    "n90": 2
   },
@@ -1317,6 +1325,12 @@
    "m90": 78,
    "n30": 2,
    "n90": 2
+  },
+  "slack": {
+   "m30": 1,
+   "m90": 1,
+   "n30": 1,
+   "n90": 1
   },
   "squarespace": {
    "m30": 66,
@@ -1343,8 +1357,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 27605,
-   "m90": 27605,
+   "m30": 27615,
+   "m90": 27615,
    "n30": 1,
    "n90": 1
   },
