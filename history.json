@@ -671,6 +671,13 @@
    "started": "2026-12-08T05:21:28Z",
    "svc": "canva",
    "title": "Some users may have issues using Canva Search"
+  },
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-08T10:35:46Z",
+   "svc": "netlify",
+   "title": "Analytics and Billing Usage Metrics Delayed or Unavailable"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
