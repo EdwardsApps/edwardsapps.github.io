@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-08T18:57:54Z",
+ "attempted_at": "2026-12-08T19:18:27Z",
  "banners": [],
- "checked_at": "2026-12-08T18:57:54Z",
+ "checked_at": "2026-12-08T19:18:27Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-08T19:08:10Z",
    "level": "minor",
    "started": "2026-12-08T18:00:12Z",
    "svc": "dropbox",
@@ -556,18 +556,10 @@
    "source": "official"
   },
   "dropbox": {
-   "items": [
-    {
-     "detail": "We are currently investigating this issue.",
-     "started": "2026-12-08T18:00:12Z",
-     "title": "Dropbox is not working as expected for some users",
-     "url": "https://stspg.io/3nkxmczlvvft"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Dropbox",
    "notes": [],
-   "since": "2026-12-08T18:00:12Z",
    "source": "official"
   },
   "ebay": {
@@ -1213,14 +1205,14 @@
    "n90": 1
   },
   "creditsafe": {
-   "m30": 8819,
-   "m90": 8819,
+   "m30": 8840,
+   "m90": 8840,
    "n30": 3,
    "n90": 3
   },
   "dropbox": {
-   "m30": 503,
-   "m90": 503,
+   "m30": 513,
+   "m90": 513,
    "n30": 5,
    "n90": 5
   },
@@ -1261,20 +1253,20 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 29054,
-   "m90": 29054,
+   "m30": 29075,
+   "m90": 29075,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 1261,
-   "m90": 1261,
+   "m30": 1282,
+   "m90": 1282,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 2742,
-   "m90": 2742,
+   "m30": 2762,
+   "m90": 2762,
    "n30": 2,
    "n90": 2
   },
@@ -1321,8 +1313,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 27640,
-   "m90": 27640,
+   "m30": 27661,
+   "m90": 27661,
    "n30": 2,
    "n90": 2
   },
@@ -1351,8 +1343,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 27410,
-   "m90": 27410,
+   "m30": 27431,
+   "m90": 27431,
    "n30": 1,
    "n90": 1
   },
