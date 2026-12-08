@@ -685,6 +685,13 @@
    "started": "2026-12-08T13:08:26Z",
    "svc": "creditsafe",
    "title": "Affected: UK & Ireland (www.creditsafeuk.com, creditsafe.ie)"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-08T18:00:12Z",
+   "svc": "dropbox",
+   "title": "Dropbox is not working as expected for some users"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
