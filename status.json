@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-08T05:17:11Z",
+ "attempted_at": "2026-12-08T05:27:21Z",
  "banners": [],
- "checked_at": "2026-12-08T05:17:11Z",
+ "checked_at": "2026-12-08T05:27:21Z",
  "counts": {
   "major": 1,
-  "minor": 4,
-  "ok": 71,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-08T05:21:28Z",
+   "svc": "canva",
+   "title": "Some users may have issues using Canva Search"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-24T00:10:40Z",
    "svc": "claude",
    "title": "Claude for Microsoft 365 add-in missing for some users"
-  },
-  {
-   "ended": "",
-   "level": "major",
-   "started": "2026-11-23T15:23:22Z",
-   "svc": "sage",
-   "title": "Banking Service - Partial Outage"
   }
  ],
  "services": {
@@ -497,10 +497,18 @@
    "source": "official"
   },
   "canva": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We believe we have identified the issue and are implementing a fix",
+     "started": "2026-12-08T05:21:28Z",
+     "title": "Some users may have issues using Canva Search",
+     "url": "https://stspg.io/zj96bn01429p"
+    }
+   ],
+   "level": "minor",
    "name": "Canva",
    "notes": [],
+   "since": "2026-12-08T05:21:28Z",
    "source": "official"
   },
   "chatgpt": {
@@ -1167,10 +1175,10 @@
    "n90": 1
   },
   "canva": {
-   "m30": 17,
-   "m90": 17,
-   "n30": 1,
-   "n90": 1
+   "m30": 22,
+   "m90": 22,
+   "n30": 2,
+   "n90": 2
   },
   "chatgpt": {
    "m30": 5738,
@@ -1245,20 +1253,20 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 28234,
-   "m90": 28234,
+   "m30": 28244,
+   "m90": 28244,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 441,
-   "m90": 441,
+   "m30": 451,
+   "m90": 451,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 1921,
-   "m90": 1921,
+   "m30": 1931,
+   "m90": 1931,
    "n30": 2,
    "n90": 2
   },
@@ -1305,8 +1313,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 26819,
-   "m90": 26819,
+   "m30": 26829,
+   "m90": 26829,
    "n30": 2,
    "n90": 2
   },
@@ -1335,8 +1343,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 26589,
-   "m90": 26589,
+   "m30": 26599,
+   "m90": 26599,
    "n30": 1,
    "n90": 1
   },

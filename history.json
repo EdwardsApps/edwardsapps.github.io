@@ -664,6 +664,13 @@
    "started": "2026-12-07T21:56:04Z",
    "svc": "hubspot",
    "title": "Affected: Marketing Tools, Website and Sales Tools"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-08T05:21:28Z",
+   "svc": "canva",
+   "title": "Some users may have issues using Canva Search"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
