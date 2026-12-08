@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-08T19:18:27Z",
+ "attempted_at": "2026-12-08T20:20:06Z",
  "banners": [],
- "checked_at": "2026-12-08T19:18:27Z",
+ "checked_at": "2026-12-08T20:20:06Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-08T19:23:43Z",
+   "svc": "squarespace",
+   "title": "Connectivity Issues"
+  },
   {
    "ended": "2026-12-08T19:08:10Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-25T00:08:17Z",
    "svc": "github",
    "title": "Disruption with some GitHub services"
-  },
-  {
-   "ended": "2026-11-27T13:28:23Z",
-   "level": "major",
-   "started": "2026-11-24T14:35:53Z",
-   "svc": "creditsafe",
-   "title": "KYC Protect Downtime"
   }
  ],
  "services": {
@@ -850,12 +850,6 @@
   "sage": {
    "items": [
     {
-     "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
-     "started": "2026-12-07T23:09:41Z",
-     "title": "Sage Intacct - Partial Outage",
-     "url": "https://stspg.io/hskrvp82zc5f"
-    },
-    {
      "detail": "We have identified an issue preventing a small subset of customers in the UK from accessing Sage 50 accounts. Customers are presented with “SBDDesktop not responding” error message when attempting to log in. We are currently investigating.",
      "started": "2026-12-07T12:30:25Z",
      "title": "Sage 50 Accounts - Partial Outage",
@@ -911,10 +905,18 @@
    "source": "official"
   },
   "squarespace": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "A fix has been implemented and we are monitoring the results.",
+     "started": "2026-12-08T19:23:43Z",
+     "title": "Connectivity Issues",
+     "url": "https://stspg.io/1dyrtvdhj4mw"
+    }
+   ],
+   "level": "minor",
    "name": "Squarespace",
    "notes": [],
+   "since": "2026-12-08T19:23:43Z",
    "source": "official"
   },
   "stripe": {
@@ -964,7 +966,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "4 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1205,8 +1207,8 @@
    "n90": 1
   },
   "creditsafe": {
-   "m30": 8840,
-   "m90": 8840,
+   "m30": 8901,
+   "m90": 8901,
    "n30": 3,
    "n90": 3
   },
@@ -1253,20 +1255,20 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 29075,
-   "m90": 29075,
+   "m30": 29136,
+   "m90": 29136,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 1282,
-   "m90": 1282,
+   "m30": 1344,
+   "m90": 1344,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 2762,
-   "m90": 2762,
+   "m30": 2824,
+   "m90": 2824,
    "n30": 2,
    "n90": 2
   },
@@ -1313,8 +1315,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 27661,
-   "m90": 27661,
+   "m30": 27722,
+   "m90": 27722,
    "n30": 2,
    "n90": 2
   },
@@ -1323,6 +1325,12 @@
    "m90": 78,
    "n30": 2,
    "n90": 2
+  },
+  "squarespace": {
+   "m30": 56,
+   "m90": 56,
+   "n30": 1,
+   "n90": 1
   },
   "sumup": {
    "m30": 539,
@@ -1343,8 +1351,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 27431,
-   "m90": 27431,
+   "m30": 27492,
+   "m90": 27492,
    "n30": 1,
    "n90": 1
   },

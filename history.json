@@ -692,6 +692,13 @@
    "started": "2026-12-08T18:00:12Z",
    "svc": "dropbox",
    "title": "Dropbox is not working as expected for some users"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-08T19:23:43Z",
+   "svc": "squarespace",
+   "title": "Connectivity Issues"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
