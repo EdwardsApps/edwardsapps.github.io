@@ -734,6 +734,13 @@
    "started": "2026-12-09T03:08:46Z",
    "svc": "godaddy",
    "title": "GoDaddy Payments – Payment Processing Degraded"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-09T18:34:39Z",
+   "svc": "zoom",
+   "title": "Service Degradation Affecting A Subset of Users with ZoomMate"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
