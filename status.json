@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-09T00:57:09Z",
+ "attempted_at": "2026-12-09T01:07:30Z",
  "banners": [],
- "checked_at": "2026-12-09T00:57:09Z",
+ "checked_at": "2026-12-09T01:07:30Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-09T00:37:00Z",
+   "svc": "apple",
+   "title": "App Store, Apple Music, Apple TV and iTunes Store: outage"
+  },
   {
    "ended": "2026-12-08T22:33:23Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-25T11:48:13Z",
    "svc": "chatgpt",
    "title": "ChatGPT is experiencing elevated conversation errors affecting Education, Team, Business, Pro, and Plus plans"
-  },
-  {
-   "ended": "2026-11-25T08:33:19Z",
-   "level": "minor",
-   "started": "2026-11-25T07:31:08Z",
-   "svc": "zoom",
-   "title": "Service Degradation Affecting Zoom Phone Inbound Calls for Subset of Jio subscribers in India"
   }
  ],
  "services": {
@@ -439,10 +439,18 @@
    "source": "probe"
   },
   "apple": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Users are experiencing a problem with this service. We are investigating this issue. Some users are affected.",
+     "started": "2026-12-09T00:37:00Z",
+     "title": "App Store, Apple Music, Apple TV and iTunes Store: outage",
+     "url": "https://www.apple.com/uk/support/systemstatus/"
+    }
+   ],
+   "level": "minor",
    "name": "Apple",
    "notes": [],
+   "since": "2026-12-09T00:37:00Z",
    "source": "official"
   },
   "asana": {
@@ -1147,10 +1155,10 @@
  },
  "stats": {
   "apple": {
-   "m30": 879,
-   "m90": 879,
-   "n30": 2,
-   "n90": 2
+   "m30": 909,
+   "m90": 909,
+   "n30": 3,
+   "n90": 3
   },
   "asana": {
    "m30": 41,
@@ -1195,8 +1203,8 @@
    "n90": 1
   },
   "creditsafe": {
-   "m30": 9178,
-   "m90": 9178,
+   "m30": 9189,
+   "m90": 9189,
    "n30": 3,
    "n90": 3
   },
@@ -1243,20 +1251,20 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 29414,
-   "m90": 29414,
+   "m30": 29424,
+   "m90": 29424,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 1621,
-   "m90": 1621,
+   "m30": 1631,
+   "m90": 1631,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 3101,
-   "m90": 3101,
+   "m30": 3111,
+   "m90": 3111,
    "n30": 2,
    "n90": 2
   },
@@ -1303,8 +1311,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 27999,
-   "m90": 27999,
+   "m30": 28010,
+   "m90": 28010,
    "n30": 2,
    "n90": 2
   },
@@ -1345,8 +1353,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 27769,
-   "m90": 27769,
+   "m30": 27780,
+   "m90": 27780,
    "n30": 1,
    "n90": 1
   },

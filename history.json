@@ -706,6 +706,13 @@
    "started": "2026-12-08T22:21:22Z",
    "svc": "slack",
    "title": "Hybrid Post-Quantum Encryption Updates"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-09T00:37:00Z",
+   "svc": "apple",
+   "title": "App Store, Apple Music, Apple TV and iTunes Store: outage"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
