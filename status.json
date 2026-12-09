@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-09T22:57:35Z",
+ "attempted_at": "2026-12-10T00:55:13Z",
  "banners": [],
- "checked_at": "2026-12-09T22:57:35Z",
+ "checked_at": "2026-12-10T00:55:13Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
@@ -108,7 +108,7 @@
    "title": "Affected: Marketing Tools, Website and Sales Tools"
   },
   {
-   "ended": "",
+   "ended": "2026-12-09T23:12:40Z",
    "level": "minor",
    "started": "2026-12-07T21:45:51Z",
    "svc": "microsoft365",
@@ -748,18 +748,10 @@
    "source": "mixed"
   },
   "microsoft365": {
-   "items": [
-    {
-     "detail": "Some users may be unable to send email messages to intended recipients through Outlook.com",
-     "started": "",
-     "title": "Outlook.com: Service restored",
-     "url": "https://status.cloud.microsoft/"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Microsoft 365",
    "notes": [],
-   "since": "2026-12-07T21:45:51Z",
    "source": "official"
   },
   "monday": {
@@ -841,12 +833,6 @@
   },
   "sage": {
    "items": [
-    {
-     "detail": "We are investigating a potential issue with the service. An update will be provided within 30 minutes.",
-     "started": "2026-12-09T22:52:39Z",
-     "title": "Sage Construction Management - Partial Outage",
-     "url": "https://stspg.io/wlmjynwphxmq"
-    },
     {
      "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
      "started": "2026-12-09T19:46:15Z",
@@ -964,7 +950,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "7 smaller notices on their status page that should not affect most people."
+    "6 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1044,7 +1030,7 @@
     {
      "detail": "We have successfully identified the root cause affecting Number feature changes for a subset of telephone numbers due to an underlying carrier issue in North America Our team is actively working with our underlying carrier on a…",
      "started": "2026-12-09T21:31:14Z",
-     "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
+     "title": "Service Degradation Affecting Number Feature changes for a subset of North American telephone numbers",
      "url": "https://stspg.io/dcdbh3ms7rfc"
     }
    ],
@@ -1225,8 +1211,8 @@
    "n90": 5
   },
   "epic": {
-   "m30": 201,
-   "m90": 201,
+   "m30": 319,
+   "m90": 319,
    "n30": 3,
    "n90": 3
   },
@@ -1261,20 +1247,20 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 30734,
-   "m90": 30734,
+   "m30": 30852,
+   "m90": 30852,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 2941,
-   "m90": 2941,
+   "m30": 3059,
+   "m90": 3059,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 4421,
-   "m90": 4421,
+   "m30": 4436,
+   "m90": 4436,
    "n30": 2,
    "n90": 2
   },
@@ -1321,8 +1307,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 29320,
-   "m90": 29320,
+   "m30": 29437,
+   "m90": 29437,
    "n30": 2,
    "n90": 2
   },
@@ -1363,8 +1349,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 29090,
-   "m90": 29090,
+   "m30": 29207,
+   "m90": 29207,
    "n30": 1,
    "n90": 1
   },
@@ -1375,8 +1361,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 3216,
-   "m90": 3216,
+   "m30": 3333,
+   "m90": 3333,
    "n30": 9,
    "n90": 9
   }
