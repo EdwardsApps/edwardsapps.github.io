@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-09T05:03:17Z",
+ "attempted_at": "2026-12-09T06:04:46Z",
  "banners": [],
- "checked_at": "2026-12-09T05:03:17Z",
+ "checked_at": "2026-12-09T06:04:46Z",
  "counts": {
   "major": 1,
-  "minor": 7,
-  "ok": 68,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-09T05:13:32Z",
    "level": "minor",
    "started": "2026-12-09T03:08:46Z",
    "svc": "godaddy",
@@ -441,9 +441,9 @@
   "apple": {
    "items": [
     {
-     "detail": "Users may be experiencing a problem with all services. We are investigating this issue. Some users are affected.",
+     "detail": "Users may be experiencing intermittent issues with this service. Some users are affected.",
      "started": "2026-12-09T00:37:00Z",
-     "title": "App Store, Apple Music, Apple TV, Podcasts and 1 more: outage",
+     "title": "Apple TV, App Store, Apple Music, Podcasts and 1 more: outage",
      "url": "https://www.apple.com/uk/support/systemstatus/"
     }
    ],
@@ -620,18 +620,10 @@
    "source": "official"
   },
   "godaddy": {
-   "items": [
-    {
-     "detail": "We are currently investigating degraded payment processing affecting GoDaddy Payments customers in the US and Canada. Some customers may be experiencing failures when attempting to process transactions. We are actively working to restore…",
-     "started": "2026-12-09T03:08:46Z",
-     "title": "GoDaddy Payments – Payment Processing Degraded",
-     "url": "https://stspg.io/rzc3hsjnjfnm"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "GoDaddy",
    "notes": [],
-   "since": "2026-12-09T03:08:46Z",
    "source": "official"
   },
   "google-cloud": {
@@ -819,7 +811,9 @@
    "items": [],
    "level": "ok",
    "name": "GOV.UK One Login",
-   "notes": [],
+   "notes": [
+    "Planned maintenance under way: GOV.UK One Login - Planned Maintenance"
+   ],
    "source": "official"
   },
   "onepassword": {
@@ -970,7 +964,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "4 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1163,8 +1157,8 @@
  },
  "stats": {
   "apple": {
-   "m30": 1237,
-   "m90": 1237,
+   "m30": 1298,
+   "m90": 1298,
    "n30": 4,
    "n90": 4
   },
@@ -1211,8 +1205,8 @@
    "n90": 1
   },
   "creditsafe": {
-   "m30": 9424,
-   "m90": 9424,
+   "m30": 9486,
+   "m90": 9486,
    "n30": 3,
    "n90": 3
   },
@@ -1241,8 +1235,8 @@
    "n90": 1
   },
   "godaddy": {
-   "m30": 153,
-   "m90": 153,
+   "m30": 163,
+   "m90": 163,
    "n30": 3,
    "n90": 3
   },
@@ -1259,20 +1253,20 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 29660,
-   "m90": 29660,
+   "m30": 29721,
+   "m90": 29721,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 1867,
-   "m90": 1867,
+   "m30": 1928,
+   "m90": 1928,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 3347,
-   "m90": 3347,
+   "m30": 3408,
+   "m90": 3408,
    "n30": 2,
    "n90": 2
   },
@@ -1319,8 +1313,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 28245,
-   "m90": 28245,
+   "m30": 28307,
+   "m90": 28307,
    "n30": 2,
    "n90": 2
   },
@@ -1361,8 +1355,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 28015,
-   "m90": 28015,
+   "m30": 28077,
+   "m90": 28077,
    "n30": 1,
    "n90": 1
   },
