@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-09T01:55:35Z",
+ "attempted_at": "2026-12-09T02:09:01Z",
  "banners": [],
- "checked_at": "2026-12-09T01:55:35Z",
+ "checked_at": "2026-12-09T02:09:01Z",
  "counts": {
   "major": 1,
-  "minor": 7,
-  "ok": 68,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
@@ -17,7 +17,7 @@
    "title": "Some users unable to make purchases in the Claude iOS app"
   },
   {
-   "ended": "",
+   "ended": "2026-12-09T02:09:01Z",
    "level": "minor",
    "started": "2026-12-09T00:37:00Z",
    "svc": "apple",
@@ -439,18 +439,10 @@
    "source": "probe"
   },
   "apple": {
-   "items": [
-    {
-     "detail": "Users are experiencing a problem with this service. We are investigating this issue. Some users are affected.",
-     "started": "2026-12-09T00:37:00Z",
-     "title": "App Store, Apple Music, Apple TV, Podcasts and 1 more: outage",
-     "url": "https://www.apple.com/uk/support/systemstatus/"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Apple",
    "notes": [],
-   "since": "2026-12-09T00:37:00Z",
    "source": "official"
   },
   "asana": {
@@ -631,7 +623,9 @@
    "items": [],
    "level": "ok",
    "name": "GoDaddy",
-   "notes": [],
+   "notes": [
+    "1 smaller notice on their status page that should not affect most people."
+   ],
    "source": "official"
   },
   "google-cloud": {
@@ -1163,8 +1157,8 @@
  },
  "stats": {
   "apple": {
-   "m30": 957,
-   "m90": 957,
+   "m30": 971,
+   "m90": 971,
    "n30": 3,
    "n90": 3
   },
@@ -1193,8 +1187,8 @@
    "n90": 13
   },
   "claude": {
-   "m30": 13706,
-   "m90": 13706,
+   "m30": 13719,
+   "m90": 13719,
    "n30": 7,
    "n90": 7
   },
@@ -1211,8 +1205,8 @@
    "n90": 1
   },
   "creditsafe": {
-   "m30": 9237,
-   "m90": 9237,
+   "m30": 9250,
+   "m90": 9250,
    "n30": 3,
    "n90": 3
   },
@@ -1259,20 +1253,20 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 29472,
-   "m90": 29472,
+   "m30": 29485,
+   "m90": 29485,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 1679,
-   "m90": 1679,
+   "m30": 1692,
+   "m90": 1692,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 3159,
-   "m90": 3159,
+   "m30": 3173,
+   "m90": 3173,
    "n30": 2,
    "n90": 2
   },
@@ -1319,8 +1313,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 28058,
-   "m90": 28058,
+   "m30": 28071,
+   "m90": 28071,
    "n30": 2,
    "n90": 2
   },
@@ -1361,8 +1355,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 27828,
-   "m90": 27828,
+   "m30": 27841,
+   "m90": 27841,
    "n30": 1,
    "n90": 1
   },
