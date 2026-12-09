@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-09T06:04:46Z",
+ "attempted_at": "2026-12-09T11:02:48Z",
  "banners": [],
- "checked_at": "2026-12-09T06:04:46Z",
+ "checked_at": "2026-12-09T11:02:48Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
@@ -31,7 +31,7 @@
    "title": "App Store, Apple Music, Apple TV and iTunes Store: outage"
   },
   {
-   "ended": "",
+   "ended": "2026-12-09T06:14:58Z",
    "level": "minor",
    "started": "2026-12-09T00:37:00Z",
    "svc": "apple",
@@ -439,18 +439,10 @@
    "source": "probe"
   },
   "apple": {
-   "items": [
-    {
-     "detail": "Users may be experiencing intermittent issues with this service. Some users are affected.",
-     "started": "2026-12-09T00:37:00Z",
-     "title": "Apple TV, App Store, Apple Music, Podcasts and 1 more: outage",
-     "url": "https://www.apple.com/uk/support/systemstatus/"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Apple",
    "notes": [],
-   "since": "2026-12-09T00:37:00Z",
    "source": "official"
   },
   "asana": {
@@ -637,9 +629,7 @@
    "items": [],
    "level": "ok",
    "name": "Google Workspace",
-   "notes": [
-    "1 smaller notice on their status page."
-   ],
+   "notes": [],
    "source": "official"
   },
   "govnotify": {
@@ -811,9 +801,7 @@
    "items": [],
    "level": "ok",
    "name": "GOV.UK One Login",
-   "notes": [
-    "Planned maintenance under way: GOV.UK One Login - Planned Maintenance"
-   ],
+   "notes": [],
    "source": "official"
   },
   "onepassword": {
@@ -964,7 +952,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "4 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1157,8 +1145,8 @@
  },
  "stats": {
   "apple": {
-   "m30": 1298,
-   "m90": 1298,
+   "m30": 1308,
+   "m90": 1308,
    "n30": 4,
    "n90": 4
   },
@@ -1205,8 +1193,8 @@
    "n90": 1
   },
   "creditsafe": {
-   "m30": 9486,
-   "m90": 9486,
+   "m30": 9784,
+   "m90": 9784,
    "n30": 3,
    "n90": 3
   },
@@ -1253,20 +1241,20 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 29721,
-   "m90": 29721,
+   "m30": 30019,
+   "m90": 30019,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 1928,
-   "m90": 1928,
+   "m30": 2226,
+   "m90": 2226,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 3408,
-   "m90": 3408,
+   "m30": 3706,
+   "m90": 3706,
    "n30": 2,
    "n90": 2
   },
@@ -1313,8 +1301,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 28307,
-   "m90": 28307,
+   "m30": 28605,
+   "m90": 28605,
    "n30": 2,
    "n90": 2
   },
@@ -1355,8 +1343,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 28077,
-   "m90": 28077,
+   "m30": 28375,
+   "m90": 28375,
    "n30": 1,
    "n90": 1
   },
