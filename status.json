@@ -1,7 +1,7 @@
 {
- "attempted_at": "2026-12-09T02:09:01Z",
+ "attempted_at": "2026-12-09T03:00:15Z",
  "banners": [],
- "checked_at": "2026-12-09T02:09:01Z",
+ "checked_at": "2026-12-09T03:00:15Z",
  "counts": {
   "major": 1,
   "minor": 6,
@@ -10,7 +10,7 @@
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-09T02:19:24Z",
    "level": "minor",
    "started": "2026-12-09T01:17:10Z",
    "svc": "claude",
@@ -22,6 +22,13 @@
    "started": "2026-12-09T00:37:00Z",
    "svc": "apple",
    "title": "App Store, Apple Music, Apple TV and iTunes Store: outage"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-09T00:37:00Z",
+   "svc": "apple",
+   "title": "App Store, Apple Music, Apple TV, Podcasts and 1 more: outage"
   },
   {
    "ended": "2026-12-08T22:33:23Z",
@@ -421,13 +428,6 @@
    "started": "2026-11-25T15:55:19Z",
    "svc": "github",
    "title": "Investigating degraded experiences across GitHub products"
-  },
-  {
-   "ended": "2026-11-25T15:53:04Z",
-   "level": "major",
-   "started": "2026-11-25T14:19:10Z",
-   "svc": "sumup",
-   "title": "We are experiencing issues with card transactions in Europe"
   }
  ],
  "services": {
@@ -439,10 +439,18 @@
    "source": "probe"
   },
   "apple": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Users experienced a problem with all services. Some users were affected.",
+     "started": "2026-12-09T00:37:00Z",
+     "title": "App Store, Apple Music, Apple TV, Podcasts and 1 more: outage",
+     "url": "https://www.apple.com/uk/support/systemstatus/"
+    }
+   ],
+   "level": "minor",
    "name": "Apple",
    "notes": [],
+   "since": "2026-12-09T00:37:00Z",
    "source": "official"
   },
   "asana": {
@@ -511,18 +519,10 @@
    "source": "official"
   },
   "claude": {
-   "items": [
-    {
-     "detail": "We have identified an issue with an upstream provider that is causing purchases in the Claude iOS app to fail, including new subscriptions, plan upgrades, and usage credits. We will provide an update as soon as possible.",
-     "started": "2026-12-09T01:17:10Z",
-     "title": "Some users unable to make purchases in the Claude iOS app",
-     "url": "https://stspg.io/w8qh6bxhn3vr"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Claude (Anthropic)",
    "notes": [],
-   "since": "2026-12-09T01:17:10Z",
    "source": "official"
   },
   "cloudflare": {
@@ -623,9 +623,7 @@
    "items": [],
    "level": "ok",
    "name": "GoDaddy",
-   "notes": [
-    "1 smaller notice on their status page that should not affect most people."
-   ],
+   "notes": [],
    "source": "official"
   },
   "google-cloud": {
@@ -1157,10 +1155,10 @@
  },
  "stats": {
   "apple": {
-   "m30": 971,
-   "m90": 971,
-   "n30": 3,
-   "n90": 3
+   "m30": 1114,
+   "m90": 1114,
+   "n30": 4,
+   "n90": 4
   },
   "asana": {
    "m30": 41,
@@ -1187,8 +1185,8 @@
    "n90": 13
   },
   "claude": {
-   "m30": 13719,
-   "m90": 13719,
+   "m30": 13730,
+   "m90": 13730,
    "n30": 7,
    "n90": 7
   },
@@ -1205,8 +1203,8 @@
    "n90": 1
   },
   "creditsafe": {
-   "m30": 9250,
-   "m90": 9250,
+   "m30": 9301,
+   "m90": 9301,
    "n30": 3,
    "n90": 3
   },
@@ -1253,20 +1251,20 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 29485,
-   "m90": 29485,
+   "m30": 29537,
+   "m90": 29537,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 1692,
-   "m90": 1692,
+   "m30": 1744,
+   "m90": 1744,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 3173,
-   "m90": 3173,
+   "m30": 3224,
+   "m90": 3224,
    "n30": 2,
    "n90": 2
   },
@@ -1313,8 +1311,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 28071,
-   "m90": 28071,
+   "m30": 28122,
+   "m90": 28122,
    "n30": 2,
    "n90": 2
   },
@@ -1355,8 +1353,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 27841,
-   "m90": 27841,
+   "m30": 27892,
+   "m90": 27892,
    "n30": 1,
    "n90": 1
   },
