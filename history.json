@@ -748,6 +748,13 @@
    "started": "2026-12-09T20:25:10Z",
    "svc": "epic",
    "title": "Sanction appeal portal can return \"Please enter a valid Reference ID\" for a valid reference id"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-09T21:31:14Z",
+   "svc": "zoom",
+   "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
