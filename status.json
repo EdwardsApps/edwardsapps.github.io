@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-09T19:16:14Z",
+ "attempted_at": "2026-12-09T20:17:51Z",
  "banners": [],
- "checked_at": "2026-12-09T19:16:14Z",
+ "checked_at": "2026-12-09T20:17:51Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 4,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-09T19:26:28Z",
    "level": "minor",
    "started": "2026-12-09T18:34:39Z",
    "svc": "zoom",
@@ -522,7 +522,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "1 smaller notice on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -834,6 +834,12 @@
   "sage": {
    "items": [
     {
+     "detail": "We are currently investigating an issue in the USA preventing customers from calculating and processing payroll batches. Affected customers are receiving an error message advising them to contact Sage HCM Support. All other product…",
+     "started": "2026-12-09T19:46:15Z",
+     "title": "Sage HCM (Criterion) - Partial Outage",
+     "url": "https://stspg.io/x4885k7hbvmm"
+    },
+    {
      "detail": "We have identified an issue preventing a small subset of customers in the UK from accessing Sage 50 accounts. Customers are presented with “SBDDesktop not responding” error message when attempting to log in. We are currently investigating.",
      "started": "2026-12-07T12:30:25Z",
      "title": "Sage 50 Accounts - Partial Outage",
@@ -944,7 +950,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "6 smaller notices on their status page that should not affect most people."
+    "7 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1020,18 +1026,10 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [
-    {
-     "detail": "The service degradation affecting a subset of users with ZoomMate has been successfully resolved. Our team will continue to monitor the situation closely and keep you informed of any further developments.",
-     "started": "2026-12-09T18:34:39Z",
-     "title": "Service Degradation Affecting A Subset of Users with ZoomMate",
-     "url": "https://stspg.io/9d72b8zl0lyg"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Zoom",
    "notes": [],
-   "since": "2026-12-09T18:34:39Z",
    "source": "official"
   }
  },
@@ -1241,20 +1239,20 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 30513,
-   "m90": 30513,
+   "m30": 30574,
+   "m90": 30574,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 2720,
-   "m90": 2720,
+   "m30": 2781,
+   "m90": 2781,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 4200,
-   "m90": 4200,
+   "m30": 4262,
+   "m90": 4262,
    "n30": 2,
    "n90": 2
   },
@@ -1301,8 +1299,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 29098,
-   "m90": 29098,
+   "m30": 29160,
+   "m90": 29160,
    "n30": 2,
    "n90": 2
   },
@@ -1343,8 +1341,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 28868,
-   "m90": 28868,
+   "m30": 28930,
+   "m90": 28930,
    "n30": 1,
    "n90": 1
   },
@@ -1355,8 +1353,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 3120,
-   "m90": 3120,
+   "m30": 3130,
+   "m90": 3130,
    "n30": 8,
    "n90": 8
   }
