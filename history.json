@@ -713,6 +713,13 @@
    "started": "2026-12-09T00:37:00Z",
    "svc": "apple",
    "title": "App Store, Apple Music, Apple TV and iTunes Store: outage"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-09T01:17:10Z",
+   "svc": "claude",
+   "title": "Some users unable to make purchases in the Claude iOS app"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

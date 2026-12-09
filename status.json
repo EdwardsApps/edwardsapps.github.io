@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-09T01:07:30Z",
+ "attempted_at": "2026-12-09T01:55:35Z",
  "banners": [],
- "checked_at": "2026-12-09T01:07:30Z",
+ "checked_at": "2026-12-09T01:55:35Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 7,
+  "ok": 68,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-09T01:17:10Z",
+   "svc": "claude",
+   "title": "Some users unable to make purchases in the Claude iOS app"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-25T14:19:10Z",
    "svc": "sumup",
    "title": "We are experiencing issues with card transactions in Europe"
-  },
-  {
-   "ended": "2026-11-25T16:14:53Z",
-   "level": "minor",
-   "started": "2026-11-25T11:48:13Z",
-   "svc": "chatgpt",
-   "title": "ChatGPT is experiencing elevated conversation errors affecting Education, Team, Business, Pro, and Plus plans"
   }
  ],
  "services": {
@@ -443,7 +443,7 @@
     {
      "detail": "Users are experiencing a problem with this service. We are investigating this issue. Some users are affected.",
      "started": "2026-12-09T00:37:00Z",
-     "title": "App Store, Apple Music, Apple TV and iTunes Store: outage",
+     "title": "App Store, Apple Music, Apple TV, Podcasts and 1 more: outage",
      "url": "https://www.apple.com/uk/support/systemstatus/"
     }
    ],
@@ -519,10 +519,18 @@
    "source": "official"
   },
   "claude": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We have identified an issue with an upstream provider that is causing purchases in the Claude iOS app to fail, including new subscriptions, plan upgrades, and usage credits. We will provide an update as soon as possible.",
+     "started": "2026-12-09T01:17:10Z",
+     "title": "Some users unable to make purchases in the Claude iOS app",
+     "url": "https://stspg.io/w8qh6bxhn3vr"
+    }
+   ],
+   "level": "minor",
    "name": "Claude (Anthropic)",
    "notes": [],
+   "since": "2026-12-09T01:17:10Z",
    "source": "official"
   },
   "cloudflare": {
@@ -962,7 +970,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1155,8 +1163,8 @@
  },
  "stats": {
   "apple": {
-   "m30": 909,
-   "m90": 909,
+   "m30": 957,
+   "m90": 957,
    "n30": 3,
    "n90": 3
   },
@@ -1185,10 +1193,10 @@
    "n90": 13
   },
   "claude": {
-   "m30": 13668,
-   "m90": 13668,
-   "n30": 6,
-   "n90": 6
+   "m30": 13706,
+   "m90": 13706,
+   "n30": 7,
+   "n90": 7
   },
   "cloudflare": {
    "m30": 1691,
@@ -1203,8 +1211,8 @@
    "n90": 1
   },
   "creditsafe": {
-   "m30": 9189,
-   "m90": 9189,
+   "m30": 9237,
+   "m90": 9237,
    "n30": 3,
    "n90": 3
   },
@@ -1251,20 +1259,20 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 29424,
-   "m90": 29424,
+   "m30": 29472,
+   "m90": 29472,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 1631,
-   "m90": 1631,
+   "m30": 1679,
+   "m90": 1679,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 3111,
-   "m90": 3111,
+   "m30": 3159,
+   "m90": 3159,
    "n30": 2,
    "n90": 2
   },
@@ -1311,8 +1319,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 28010,
-   "m90": 28010,
+   "m30": 28058,
+   "m90": 28058,
    "n30": 2,
    "n90": 2
   },
@@ -1353,8 +1361,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 27780,
-   "m90": 27780,
+   "m30": 27828,
+   "m90": 27828,
    "n30": 1,
    "n90": 1
   },
