@@ -741,6 +741,13 @@
    "started": "2026-12-09T18:34:39Z",
    "svc": "zoom",
    "title": "Service Degradation Affecting A Subset of Users with ZoomMate"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-09T20:25:10Z",
+   "svc": "epic",
+   "title": "Sanction appeal portal can return \"Please enter a valid Reference ID\" for a valid reference id"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

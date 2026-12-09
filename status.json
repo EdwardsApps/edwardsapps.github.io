@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-09T20:17:51Z",
+ "attempted_at": "2026-12-09T21:29:49Z",
  "banners": [],
- "checked_at": "2026-12-09T20:17:51Z",
+ "checked_at": "2026-12-09T21:29:49Z",
  "counts": {
   "major": 1,
-  "minor": 4,
-  "ok": 71,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-09T20:25:10Z",
+   "svc": "epic",
+   "title": "Sanction appeal portal can return \"Please enter a valid Reference ID\" for a valid reference id"
+  },
   {
    "ended": "2026-12-09T19:26:28Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-26T10:45:45Z",
    "svc": "govpay",
    "title": "Ongoing issue with payments timing out"
-  },
-  {
-   "ended": "2026-11-26T00:47:36Z",
-   "level": "minor",
-   "started": "2026-11-25T23:06:54Z",
-   "svc": "github",
-   "title": "LFS degradation for some customers"
   }
  ],
  "services": {
@@ -522,7 +522,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "1 smaller notice on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -562,10 +562,18 @@
    "source": "probe"
   },
   "epic": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We've identified an issue with Sanction appeals, where our portal can return \"Please enter a valid Reference ID\" for a valid reference id. We're looking into a fix.",
+     "started": "2026-12-09T20:25:10Z",
+     "title": "Sanction appeal portal can return \"Please enter a valid Reference ID\" for a valid reference id",
+     "url": "https://stspg.io/56fmc609bfdk"
+    }
+   ],
+   "level": "minor",
    "name": "Epic Games and Fortnite",
    "notes": [],
+   "since": "2026-12-09T20:25:10Z",
    "source": "official"
   },
   "facebook": {
@@ -744,7 +752,7 @@
     {
      "detail": "Some users may be unable to send email messages to intended recipients through Outlook.com",
      "started": "",
-     "title": "Outlook.com: Service degradation",
+     "title": "Outlook.com: Service restored",
      "url": "https://status.cloud.microsoft/"
     }
    ],
@@ -834,7 +842,7 @@
   "sage": {
    "items": [
     {
-     "detail": "We are currently investigating an issue in the USA preventing customers from calculating and processing payroll batches. Affected customers are receiving an error message advising them to contact Sage HCM Support. All other product…",
+     "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
      "started": "2026-12-09T19:46:15Z",
      "title": "Sage HCM (Criterion) - Partial Outage",
      "url": "https://stspg.io/x4885k7hbvmm"
@@ -1203,10 +1211,10 @@
    "n90": 5
   },
   "epic": {
-   "m30": 49,
-   "m90": 49,
-   "n30": 2,
-   "n90": 2
+   "m30": 113,
+   "m90": 113,
+   "n30": 3,
+   "n90": 3
   },
   "github": {
    "m30": 1227,
@@ -1239,20 +1247,20 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 30574,
-   "m90": 30574,
+   "m30": 30646,
+   "m90": 30646,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 2781,
-   "m90": 2781,
+   "m30": 2853,
+   "m90": 2853,
    "n30": 1,
    "n90": 1
   },
   "microsoft365": {
-   "m30": 4262,
-   "m90": 4262,
+   "m30": 4333,
+   "m90": 4333,
    "n30": 2,
    "n90": 2
   },
@@ -1299,8 +1307,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 29160,
-   "m90": 29160,
+   "m30": 29232,
+   "m90": 29232,
    "n30": 2,
    "n90": 2
   },
@@ -1341,8 +1349,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 28930,
-   "m90": 28930,
+   "m30": 29002,
+   "m90": 29002,
    "n30": 1,
    "n90": 1
   },
