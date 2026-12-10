@@ -87,8 +87,7 @@
           <div class="canvas-inputs"><span>Spreadsheets</span><span>Job sheets</span><span>Conversations</span></div>
           <div class="canvas-connector" aria-hidden="true"><i></i><i></i><i></i></div>
           <div class="canvas-core"><span class="canvas-app-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div><small>BUILT AROUND YOU</small><strong>Your next working tool.</strong></div></div>
-          <div class="canvas-output"><span aria-hidden="true">✓</span><div><strong>Less re-keying. More doing.</strong><p>One connected place for the work.</p></div></div>
-          <div class="canvas-bottomline"><span>Real workflows</span><span>Working software</span><span>One person</span></div>
+          <div class="canvas-output"><span aria-hidden="true">✓</span><div><strong>Enter data once</strong><p>Share records across your team.</p></div></div>
         </div>
       </div>
     </section>
@@ -96,9 +95,9 @@
 
     <section class="section brief-studio" id="build-planner" aria-labelledby="planner-heading">
       <div class="wrap">
-        <div class="brief-studio-intro"><div><p class="kicker">A small tool for your next big idea</p><h2 id="planner-heading">Less blank page.<br><span>More starting point.</span></h2></div><p>You know the work. This helps put it into words. Pick what gets in the way, and shape a brief you can take to Peter.</p></div>
+        <div class="brief-studio-intro"><div><p class="kicker">Project brief builder</p><h2 id="planner-heading">Outline your project</h2></div><p>Choose the tasks you want to improve and describe the result you need.</p></div>
         <div class="brief-planner" data-brief-planner hidden>
-          <aside class="planner-sidebar"><span class="planner-studio-label"><i aria-hidden="true"></i> THE BRIEF BUILDER</span><h3>Let's make<br>work feel<br><em>lighter.</em></h3><p>Three small steps.<br>A useful conversation starter.</p><div class="planner-live-notes" aria-hidden="true"><span>YOUR WORKING NOTES</span><p data-planner-note="friction">Find the friction.</p><p data-planner-note="people">Bring the right people.</p><p data-planner-note="outcome">Picture a better day.</p></div><p class="planner-local-note">Your draft stays in this browser until you send the enquiry.</p></aside>
+          <aside class="planner-sidebar"><span class="planner-studio-label"><i aria-hidden="true"></i> THE BRIEF BUILDER</span><h3>Your project brief</h3><p>Describe the task, the people involved and the result you need.</p><div class="planner-live-notes" aria-hidden="true"><span>YOUR WORKING NOTES</span><p data-planner-note="friction">Current tasks</p><p data-planner-note="people">People involved</p><p data-planner-note="outcome">Desired outcome</p></div><p class="planner-local-note">Your draft stays in this browser until you send the enquiry.</p></aside>
           <div class="planner-workspace">
             <ol class="planner-progress" aria-label="Brief builder steps"><li><button type="button" data-planner-step="0" aria-current="step"><span>01</span> The friction</button></li><li><button type="button" data-planner-step="1" disabled><span>02</span> The people</button></li><li><button type="button" data-planner-step="2" disabled><span>03</span> The outcome</button></li></ol>
             <form id="brief-planner-form" novalidate>
@@ -117,11 +116,11 @@
                 <label><input type="radio" name="people" value="a business and its customers"><span>A business and its customers</span></label>
                 <label><input type="radio" name="people" value="my own day-to-day work"><span>Just me, for now</span></label>
               </div><label class="planner-field-label" for="planner-tools">Where does the work live now? <span>optional</span></label><input id="planner-tools" name="current_tools" type="text" maxlength="180" placeholder="For example, Excel, WhatsApp and paper job sheets" autocomplete="off"></fieldset>
-              <fieldset data-planner-panel="2" hidden><legend tabindex="-1">What would a good day look like?</legend><p class="planner-help">A sentence or two is enough. You can leave this blank and talk it through with Peter.</p><label class="planner-field-label" for="planner-outcome">I'd like us to be able to… <span>optional</span></label><textarea id="planner-outcome" name="outcome" rows="5" maxlength="1200" placeholder="For example, give everyone one clear view of tomorrow's jobs, without checking three different places."></textarea><div class="planner-ground-rule"><span aria-hidden="true">↗</span><p>This creates a starting brief. Peter will help work out what fits, with a clear scope and price agreed before building.</p></div></fieldset>
+              <fieldset data-planner-panel="2" hidden><legend tabindex="-1">What should the software help you do?</legend><p class="planner-help">Describe the result you want in one or two sentences.</p><label class="planner-field-label" for="planner-outcome">I'd like us to be able to… <span>optional</span></label><textarea id="planner-outcome" name="outcome" rows="5" maxlength="1200" placeholder="For example, give everyone one clear view of tomorrow's jobs, without checking three different places."></textarea><div class="planner-ground-rule"><span aria-hidden="true">↗</span><p>This creates a starting brief. Peter will help work out what fits, with a clear scope and price agreed before building.</p></div></fieldset>
               <p id="planner-feedback" class="planner-feedback" role="status" aria-live="polite"></p>
               <div class="planner-actions"><button type="button" class="planner-back" data-planner-back hidden>← Back</button><span class="planner-step-count" data-planner-count>Step 1 of 3</span><button type="submit" class="button button-primary" data-planner-next>Next: the people</button></div>
             </form>
-            <div class="planner-result" data-planner-result hidden><span class="planner-result-check" aria-hidden="true">✓</span><p class="kicker">Your starting point</p><h3 tabindex="-1">That's a brief worth<br>having a conversation about.</h3><p>Read it through, make it yours, and bring it across to the enquiry form.</p><label class="planner-field-label" for="planner-brief">Your brief <span>you can edit this</span></label><textarea id="planner-brief" rows="11" maxlength="3500"></textarea><div class="planner-result-actions"><a class="button button-primary" data-planner-enquiry href="enquiry.html?from=planner">Take this to Peter</a><button type="button" class="planner-copy" data-planner-copy>Copy the brief</button></div><p class="planner-copy-status" data-planner-copy-status role="status" aria-live="polite"></p><button type="button" class="planner-reset" data-planner-reset>← Start a fresh brief</button></div>
+            <div class="planner-result" data-planner-result hidden><span class="planner-result-check" aria-hidden="true">✓</span><p class="kicker">Your starting point</p><h3 tabindex="-1">That's a brief worth<br>having a conversation about.</h3><p>Review the details, then add the brief to your enquiry.</p><label class="planner-field-label" for="planner-brief">Your brief <span>you can edit this</span></label><textarea id="planner-brief" rows="11" maxlength="3500"></textarea><div class="planner-result-actions"><a class="button button-primary" data-planner-enquiry href="enquiry.html?from=planner">Take this to Peter</a><button type="button" class="planner-copy" data-planner-copy>Copy the brief</button></div><p class="planner-copy-status" data-planner-copy-status role="status" aria-live="polite"></p><button type="button" class="planner-reset" data-planner-reset>← Start a fresh brief</button></div>
           </div>
         </div>
         <noscript><p class="planner-noscript">The brief builder needs JavaScript. A few words about what's slow, who does the work and what would help is all Peter needs. <a href="enquiry.html">Write your enquiry here.</a></p></noscript>
@@ -131,12 +130,12 @@
     <section class="section company-process" aria-labelledby="how-heading">
       <div class="wrap">
         <p class="kicker">How it works</p>
-        <h2 id="how-heading" class="sheet-head">How a build usually goes.</h2>
-        <p class="measure">It starts with how the work actually runs — who does what, where it lives now, what goes wrong on a bad week. Peter builds a tool to fit that, shows you working software early, and adjusts it against real use. You deal with the same person from the first email to the finished tool.</p>
+        <h2 id="how-heading" class="sheet-head">The development process</h2>
+        <p class="measure">We map the process with your team, build a working version and use your feedback to refine it.</p>
         <ol class="company-build-steps" role="list">
-          <li><span class="step-number">01</span><h3>Show the working day.</h3><p>Who does what, where it lives now, and what goes wrong on a bad week.</p></li>
-          <li><span class="step-number">02</span><h3>See it take shape.</h3><p>Working software early, built around the way your business actually runs.</p></li>
-          <li><span class="step-number">03</span><h3>Make it work for you.</h3><p>Adjust it against real use, with the same person from start to finish.</p></li>
+          <li><span class="step-number">01</span><h3>Map the process</h3><p>Identify the people, systems and steps involved.</p></li>
+          <li><span class="step-number">02</span><h3>Review the prototype</h3><p>Try a working version using examples from your business.</p></li>
+          <li><span class="step-number">03</span><h3>Test and refine</h3><p>Test the software with your team and review their feedback.</p></li>
         </ol>
       </div>
     </section>
@@ -166,7 +165,7 @@
     <section class="section band-contact" aria-labelledby="services-cta-heading">
       <div class="wrap">
         <h2 id="services-cta-heading">Start with an email.</h2>
-        <p class="measure">A few plain words about what's slow, what's on paper and what gets lost is enough to begin with. Peter reads every email himself, and he'll say if he doesn't think it's worth building.</p>
+        <p class="measure">Tell us which process you want to improve and who uses it. We’ll use those details to scope the project.</p>
         <a class="button button-accent ea-button" href="mailto:peter@edwardsapps.co.uk?subject=Custom%20build"><img class="ea-mark" src="/favicon.svg" alt="" width="22" height="22">Email Peter</a>
       </div>
     </section>
@@ -175,12 +174,12 @@
 
   <footer class="site-footer">
     <div class="wrap footer-grid">
-      <div class="footer-brand"><a href="/" aria-label="EdwardsApps home"><img src="/img/logo.png" alt="EdwardsApps" width="437" height="68"></a><p>Practical software.<br>Built from the inside.</p><p class="footer-note">An independent studio by Peter Edwards, part of KAE Ltd.</p></div>
+      <div class="footer-brand"><a href="/" aria-label="EdwardsApps home"><img src="/img/logo.png" alt="EdwardsApps" width="437" height="68"></a><p>Web design and software development.</p><p class="footer-note">An independent studio by Peter Edwards, part of KAE Ltd.</p></div>
       <nav aria-label="Products"><h3>The apps</h3><ul><li><a href="/securibeacon.html">SecuriBeacon</a></li><li><a href="/crewbook.html">CrewBook</a></li><li><a href="/crewqci.html">CrewQCI</a></li><li><a href="/studiobooks.html">Studiobooks</a></li><li><a href="/ourspace.html">OurSpace</a></li><li><a href="/solospace.html">SoloSpace</a></li><li><a href="/almoner.html">Almoner</a></li></ul></nav>
       <nav aria-label="Studio"><h3>The studio</h3><ul><li><a href="/web-design.html">Web design</a></li><li><a href="/services.html" aria-current="page">Custom builds</a></li><li><a href="/about.html">About Peter</a></li><li><a href="/enquiry.html">Start a conversation</a></li><li><a href="https://www.edwardssurfacing.co.uk" rel="noopener">Edwards Surfacing ↗</a></li></ul></nav>
       <nav aria-label="Resources"><h3>Useful things</h3><ul><li><a href="/articles.html">Articles & build notes</a></li><li><a href="/guides.html">User guides</a></li><li><a href="/status.html">Service status</a></li><li><a href="/base44-mfa-guide.html">Base44 MFA guide</a></li><li><a href="mailto:peter@edwardsapps.co.uk">Email Peter ↗</a></li></ul></nav>
     </div>
-    <div class="wrap"><div class="footer-signoff"><p class="fineprint">© 2026 KAE Ltd t/a EdwardsApps. Built with care, for real work.</p><p class="fineprint footer-legal">EdwardsApps is a trading name of KAE Limited, a company registered in England and Wales, company number 05612373. Registered office: C/O Dickinsons, Brandon House, First Floor, 90 The Broadway, Chesham, HP5 1EG. Trading address: 1 Millfield, Greenway Business Park, Winslow Road, Great Horwood, Buckinghamshire, MK17 0NP. VAT registration number GB 874 664 382. Registered with the Information Commissioner’s Office, reference ZA811294.</p><p class="fineprint footer-contact"><a href="mailto:peter@edwardsapps.co.uk">peter@edwardsapps.co.uk</a> · <a href="tel:+441296714445">01296 714445</a></p><p class="fineprint"><a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/cookies.html">Cookies</a> · <a href="#" data-consent-settings>Cookie settings</a></p></div></div>
+    <div class="wrap"><div class="footer-signoff"><p class="fineprint">© 2026 KAE Ltd trading as EdwardsApps.</p><p class="fineprint footer-legal">EdwardsApps is a trading name of KAE Limited, a company registered in England and Wales, company number 05612373. Registered office: C/O Dickinsons, Brandon House, First Floor, 90 The Broadway, Chesham, HP5 1EG. Trading address: 1 Millfield, Greenway Business Park, Winslow Road, Great Horwood, Buckinghamshire, MK17 0NP. VAT registration number GB 874 664 382. Registered with the Information Commissioner’s Office, reference ZA811294.</p><p class="fineprint footer-contact"><a href="mailto:peter@edwardsapps.co.uk">peter@edwardsapps.co.uk</a> · <a href="tel:+441296714445">01296 714445</a></p><p class="fineprint"><a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/cookies.html">Cookies</a> · <a href="#" data-consent-settings>Cookie settings</a></p></div></div>
   </footer>
 
   <script src="/js/main.js?v=6"></script>

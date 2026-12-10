@@ -38,9 +38,9 @@
       var outcomeNote = planner.querySelector('[data-planner-note="outcome"]');
       frictionNote.textContent = friction.length ? friction.map(function (input) {
         return input.closest('label').querySelector('strong').textContent;
-      }).join(' · ') : 'Find the friction.';
-      peopleNote.textContent = people ? people.nextElementSibling.textContent : 'Bring the right people.';
-      outcomeNote.textContent = outcome ? 'A better day, in your own words.' : 'Picture a better day.';
+      }).join(' · ') : 'Current tasks';
+      peopleNote.textContent = people ? people.nextElementSibling.textContent : 'People involved';
+      outcomeNote.textContent = outcome ? 'Outcome added.' : 'Desired outcome';
       frictionNote.classList.toggle('is-written', friction.length > 0);
       peopleNote.classList.toggle('is-written', !!people);
       outcomeNote.classList.toggle('is-written', !!outcome);
@@ -59,7 +59,7 @@
       });
       back.hidden = index === 0;
       count.textContent = 'Step ' + (index + 1) + ' of 3';
-      next.textContent = ['Next: the people', 'Next: a better day', 'Create my brief'][index];
+      next.textContent = ['Next: the people', 'Next: the project goal', 'Create my brief'][index];
       feedback.textContent = '';
       panels.forEach(function (panel) { panel.removeAttribute('aria-describedby'); });
       if (focus) panels[index].querySelector('legend').focus();
@@ -73,7 +73,7 @@
       var lines = ['Hi Peter,', '', 'I\'d like to talk about software for ' + people.value + '.', '', 'What slows us down:'];
       friction.forEach(function (input) { lines.push('• ' + input.value); });
       if (tools) lines.push('', 'The work currently lives in:', tools);
-      if (outcome) lines.push('', 'A good day would look like:', outcome);
+      if (outcome) lines.push('', 'Project goal:', outcome);
       lines.push('', 'I\'d like to discuss what would fit, and agree the scope and price before any work begins.');
       return lines.join('\n');
     }
