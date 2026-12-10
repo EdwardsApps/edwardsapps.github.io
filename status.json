@@ -1,7 +1,7 @@
 {
- "attempted_at": "2026-12-10T10:39:36Z",
+ "attempted_at": "2026-12-10T11:41:15Z",
  "banners": [],
- "checked_at": "2026-12-10T10:39:36Z",
+ "checked_at": "2026-12-10T11:41:15Z",
  "counts": {
   "major": 1,
   "minor": 6,
@@ -11,6 +11,13 @@
  "recent": [
   {
    "ended": "",
+   "level": "minor",
+   "started": "2026-12-10T10:40:41Z",
+   "svc": "zoom",
+   "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client"
+  },
+  {
+   "ended": "2026-12-10T10:49:53Z",
    "level": "minor",
    "started": "2026-12-10T09:32:04Z",
    "svc": "chatgpt",
@@ -421,13 +428,6 @@
    "started": "2026-11-28T07:21:21Z",
    "svc": "cloudflare",
    "title": "Email Delivery Delays"
-  },
-  {
-   "ended": "2026-11-27T15:51:42Z",
-   "level": "minor",
-   "started": "2026-11-27T12:02:17Z",
-   "svc": "onelogin",
-   "title": "GOV.UK One Login - Degraded Text Message"
   }
  ],
  "services": {
@@ -504,18 +504,10 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [
-    {
-     "detail": "Error rates have returned to normal across the affected ChatGPT features and Codex Web. We’re monitoring the services to make sure the recovery holds.",
-     "started": "2026-12-10T09:32:04Z",
-     "title": "Elevated errors with ChatGPT web and Codex Web",
-     "url": "https://status.openai.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "ChatGPT (OpenAI)",
    "notes": [],
-   "since": "2026-12-10T09:32:04Z",
    "source": "official"
   },
   "claude": {
@@ -842,9 +834,9 @@
   "sage": {
    "items": [
     {
-     "detail": "We are investigating a potential issue with the service. An update will be provided within 30 minutes.",
+     "detail": "We have identified that Go Proposal customers globally cannot send any emails to their customers. Customers can create proposals, but the recipients cannot receive them. We are currently investigating.",
      "started": "2026-12-10T10:11:25Z",
-     "title": "GoProposal - Degraded Performance",
+     "title": "GoProposal - Partial Outage",
      "url": "https://stspg.io/d32yggjc3z5q"
     },
     {
@@ -972,7 +964,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "8 smaller notices on their status page that should not affect most people."
+    "6 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1048,10 +1040,18 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We are currently investigating a service degradation affecting users ability to share Google Drive Files in Zoom Client. Our team is actively working to identify the impact and root cause. We will provide an update as soon as more…",
+     "started": "2026-12-10T10:40:41Z",
+     "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
+     "url": "https://stspg.io/qt9645svhttv"
+    }
+   ],
+   "level": "minor",
    "name": "Zoom",
    "notes": [],
+   "since": "2026-12-10T10:40:41Z",
    "source": "official"
   }
  },
@@ -1189,8 +1189,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 5805,
-   "m90": 5805,
+   "m30": 5815,
+   "m90": 5815,
    "n30": 14,
    "n90": 14
   },
@@ -1225,8 +1225,8 @@
    "n90": 5
   },
   "epic": {
-   "m30": 903,
-   "m90": 903,
+   "m30": 965,
+   "m90": 965,
    "n30": 3,
    "n90": 3
   },
@@ -1261,14 +1261,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 31436,
-   "m90": 31436,
+   "m30": 31498,
+   "m90": 31498,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 3643,
-   "m90": 3643,
+   "m30": 3705,
+   "m90": 3705,
    "n30": 1,
    "n90": 1
   },
@@ -1321,8 +1321,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 30022,
-   "m90": 30022,
+   "m30": 30083,
+   "m90": 30083,
    "n30": 2,
    "n90": 2
   },
@@ -1339,8 +1339,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 587,
-   "m90": 587,
+   "m30": 648,
+   "m90": 648,
    "n30": 1,
    "n90": 1
   },
@@ -1369,8 +1369,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 29792,
-   "m90": 29792,
+   "m30": 29853,
+   "m90": 29853,
    "n30": 1,
    "n90": 1
   },
@@ -1381,10 +1381,10 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 3754,
-   "m90": 3754,
-   "n30": 9,
-   "n90": 9
+   "m30": 3814,
+   "m90": 3814,
+   "n30": 10,
+   "n90": 10
   }
  },
  "tracking_since": "2026-11-17T20:55:16Z",

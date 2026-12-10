@@ -771,11 +771,18 @@
    "title": "Our checks can't reach it, so it may be down"
   },
   {
-   "ended": "",
+   "ended": "2026-12-10T10:49:53Z",
    "level": "minor",
    "started": "2026-12-10T09:32:04Z",
    "svc": "chatgpt",
    "title": "Elevated errors with ChatGPT web conversations, Dots chatrooms and ChatGPT Work"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-10T10:40:41Z",
+   "svc": "zoom",
+   "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
