@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-10T07:45:05Z",
+ "attempted_at": "2026-12-10T09:27:34Z",
  "banners": [],
- "checked_at": "2026-12-10T07:45:05Z",
+ "checked_at": "2026-12-10T09:27:34Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
@@ -24,7 +24,7 @@
    "title": "Multiple Services Disruption"
   },
   {
-   "ended": "",
+   "ended": "2026-12-10T07:55:16Z",
    "level": "minor",
    "started": "2026-12-09T21:31:14Z",
    "svc": "zoom",
@@ -958,7 +958,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "6 smaller notices on their status page that should not affect most people."
+    "8 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1034,18 +1034,10 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [
-    {
-     "detail": "The service degradation affecting Number feature changes for a subset of telephone numbers due to an underlying carrier issue in North America has been successfully resolved. Our team will continue to monitor the situation closely and…",
-     "started": "2026-12-09T21:31:14Z",
-     "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
-     "url": "https://stspg.io/dcdbh3ms7rfc"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Zoom",
    "notes": [],
-   "since": "2026-12-09T21:31:14Z",
    "source": "official"
   }
  },
@@ -1219,8 +1211,8 @@
    "n90": 5
   },
   "epic": {
-   "m30": 728,
-   "m90": 728,
+   "m30": 831,
+   "m90": 831,
    "n30": 3,
    "n90": 3
   },
@@ -1255,14 +1247,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 31261,
-   "m90": 31261,
+   "m30": 31364,
+   "m90": 31364,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 3469,
-   "m90": 3469,
+   "m30": 3571,
+   "m90": 3571,
    "n30": 1,
    "n90": 1
   },
@@ -1315,8 +1307,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 29847,
-   "m90": 29847,
+   "m30": 29950,
+   "m90": 29950,
    "n30": 2,
    "n90": 2
   },
@@ -1333,8 +1325,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 412,
-   "m90": 412,
+   "m30": 515,
+   "m90": 515,
    "n30": 1,
    "n90": 1
   },
@@ -1363,8 +1355,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 29617,
-   "m90": 29617,
+   "m30": 29720,
+   "m90": 29720,
    "n30": 1,
    "n90": 1
   },
@@ -1375,8 +1367,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 3743,
-   "m90": 3743,
+   "m30": 3754,
+   "m90": 3754,
    "n30": 9,
    "n90": 9
   }
