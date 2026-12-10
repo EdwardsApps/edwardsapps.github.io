@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-10T12:22:19Z",
+ "attempted_at": "2026-12-10T14:15:19Z",
  "banners": [],
- "checked_at": "2026-12-10T12:22:19Z",
+ "checked_at": "2026-12-10T14:15:19Z",
  "counts": {
   "major": 1,
-  "minor": 7,
-  "ok": 68,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-10T12:32:32Z",
    "level": "minor",
    "started": "2026-12-10T11:41:58Z",
    "svc": "monday",
@@ -755,18 +755,10 @@
    "source": "official"
   },
   "monday": {
-   "items": [
-    {
-     "detail": "We had a brief outage (10 min) that prevented users from loading the monday platform across the US, EU, and AU.",
-     "started": "2026-12-10T11:41:58Z",
-     "title": "Platform Issues",
-     "url": "https://stspg.io/yvd8mv7nc2zv"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "monday.com",
    "notes": [],
-   "since": "2026-12-10T11:41:58Z",
    "source": "official"
   },
   "monzo": {
@@ -842,7 +834,7 @@
   "sage": {
    "items": [
     {
-     "detail": "We have identified that Go Proposal customers globally cannot send any emails to their customers. Customers can create proposals, but the recipients cannot receive them. We are currently investigating.",
+     "detail": "We are continuing to investigate the cause of the issue. We appreciate your patience as we work to resolve this issue.",
      "started": "2026-12-10T10:11:25Z",
      "title": "GoProposal - Partial Outage",
      "url": "https://stspg.io/d32yggjc3z5q"
@@ -972,7 +964,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "6 smaller notices on their status page that should not affect most people."
+    "4 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1050,7 +1042,7 @@
   "zoom": {
    "items": [
     {
-     "detail": "We are currently investigating a service degradation affecting users ability to share Google Drive Files in Zoom Client. Our team is actively working to identify the impact and root cause. We will provide an update as soon as more…",
+     "detail": "We have successfully identified the root cause affecting users ability to share Google Drive Files in Zoom Client. Our team is actively working on a resolution with our Vendor, and we will keep you informed with timely updates as progress…",
      "started": "2026-12-10T10:40:41Z",
      "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
      "url": "https://stspg.io/qt9645svhttv"
@@ -1233,8 +1225,8 @@
    "n90": 5
   },
   "epic": {
-   "m30": 1006,
-   "m90": 1006,
+   "m30": 1119,
+   "m90": 1119,
    "n30": 3,
    "n90": 3
   },
@@ -1269,14 +1261,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 31539,
-   "m90": 31539,
+   "m30": 31652,
+   "m90": 31652,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 3746,
-   "m90": 3746,
+   "m30": 3859,
+   "m90": 3859,
    "n30": 1,
    "n90": 1
   },
@@ -1287,8 +1279,8 @@
    "n90": 2
   },
   "monday": {
-   "m30": 80,
-   "m90": 80,
+   "m30": 90,
+   "m90": 90,
    "n30": 2,
    "n90": 2
   },
@@ -1329,8 +1321,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 30124,
-   "m90": 30124,
+   "m30": 30237,
+   "m90": 30237,
    "n30": 2,
    "n90": 2
   },
@@ -1347,8 +1339,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 689,
-   "m90": 689,
+   "m30": 802,
+   "m90": 802,
    "n30": 1,
    "n90": 1
   },
@@ -1377,8 +1369,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 29894,
-   "m90": 29894,
+   "m30": 30007,
+   "m90": 30007,
    "n30": 1,
    "n90": 1
   },
@@ -1389,8 +1381,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 3855,
-   "m90": 3855,
+   "m30": 3968,
+   "m90": 3968,
    "n30": 10,
    "n90": 10
   }
