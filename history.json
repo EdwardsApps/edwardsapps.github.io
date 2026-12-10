@@ -797,6 +797,20 @@
    "started": "2026-12-10T17:16:56Z",
    "svc": "github",
    "title": "Disruption with some GitHub services"
+  },
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-10T18:02:43Z",
+   "svc": "notion",
+   "title": "File downloads unavailable in Notion MCP"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-10T18:01:50Z",
+   "svc": "github",
+   "title": "Incident with Copilot"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
