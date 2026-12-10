@@ -755,6 +755,13 @@
    "started": "2026-12-09T21:31:14Z",
    "svc": "zoom",
    "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-10T00:52:31Z",
+   "svc": "square",
+   "title": "Multiple Services Disruption"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-10T00:55:13Z",
+ "attempted_at": "2026-12-10T06:12:50Z",
  "banners": [],
- "checked_at": "2026-12-10T00:55:13Z",
+ "checked_at": "2026-12-10T06:12:50Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-10T00:52:31Z",
+   "svc": "square",
+   "title": "Multiple Services Disruption"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-26T16:03:50Z",
    "svc": "cloudflare",
    "title": "Cloudflare Dashboard and Cloudflare API service issues"
-  },
-  {
-   "ended": "2026-11-26T13:56:14Z",
-   "level": "minor",
-   "started": "2026-11-26T13:15:50Z",
-   "svc": "monday",
-   "title": "Degraded performance for 3rd party Apps"
   }
  ],
  "services": {
@@ -890,10 +890,18 @@
    "source": "official"
   },
   "square": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We are experiencing degraded performance with updates to Square Loyalty and Gift Card passes in Apple Wallet. Some passes may show outdated points or gift card balances. Your business operations are our top priority and our Engineering…",
+     "started": "2026-12-10T00:52:31Z",
+     "title": "Multiple Services Disruption",
+     "url": "https://www.issquareup.com"
+    }
+   ],
+   "level": "minor",
    "name": "Square",
    "notes": [],
+   "since": "2026-12-10T00:52:31Z",
    "source": "official"
   },
   "squarespace": {
@@ -950,7 +958,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "6 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1028,9 +1036,9 @@
   "zoom": {
    "items": [
     {
-     "detail": "We have successfully identified the root cause affecting Number feature changes for a subset of telephone numbers due to an underlying carrier issue in North America Our team is actively working with our underlying carrier on a…",
+     "detail": "We continue to work with our underlying vendor on Number feature changes affecting a subset of telephone numbers in North America We will keep you informed with timely updates as progress is made. Thank you for your patience.",
      "started": "2026-12-09T21:31:14Z",
-     "title": "Service Degradation Affecting Number Feature changes for a subset of North American telephone numbers",
+     "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
      "url": "https://stspg.io/dcdbh3ms7rfc"
     }
    ],
@@ -1060,7 +1068,7 @@
   "claude": {},
   "cloudflare": {},
   "companies-house": {
-   "fails": 0
+   "fails": 1
   },
   "creditsafe": {},
   "discord": {},
@@ -1211,8 +1219,8 @@
    "n90": 5
   },
   "epic": {
-   "m30": 319,
-   "m90": 319,
+   "m30": 636,
+   "m90": 636,
    "n30": 3,
    "n90": 3
   },
@@ -1247,14 +1255,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 30852,
-   "m90": 30852,
+   "m30": 31169,
+   "m90": 31169,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 3059,
-   "m90": 3059,
+   "m30": 3376,
+   "m90": 3376,
    "n30": 1,
    "n90": 1
   },
@@ -1307,8 +1315,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 29437,
-   "m90": 29437,
+   "m30": 29755,
+   "m90": 29755,
    "n30": 2,
    "n90": 2
   },
@@ -1321,6 +1329,12 @@
   "slack": {
    "m30": 12,
    "m90": 12,
+   "n30": 1,
+   "n90": 1
+  },
+  "square": {
+   "m30": 320,
+   "m90": 320,
    "n30": 1,
    "n90": 1
   },
@@ -1349,8 +1363,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 29207,
-   "m90": 29207,
+   "m30": 29525,
+   "m90": 29525,
    "n30": 1,
    "n90": 1
   },
@@ -1361,8 +1375,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 3333,
-   "m90": 3333,
+   "m30": 3651,
+   "m90": 3651,
    "n30": 9,
    "n90": 9
   }
