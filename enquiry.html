@@ -158,6 +158,7 @@
           <div class="reply-marker"><span aria-hidden="true">PE</span><div><strong>Peter Edwards</strong><small>The person who builds it. The person who replies.</small></div></div>
           <p class="kicker">The other side of the form</p>
           <h2 id="enquiry-heading" class="sheet-head">What happens next.</h2>
+          <div id="general-next-steps">
           <p>You don't need a feature list or a budget figure — just how the work happens today, and where it sticks.</p>
           <ul class="checklist">
             <li>Peter reads every enquiry himself — there's no sales team and no ticket queue.</li>
@@ -165,6 +166,16 @@
             <li>If one of the apps fits, he'll point you at the free trial. If none of them does, he'll say so.</li>
             <li>Custom builds are competitively priced, with a clear scope and quote agreed before any work begins.</li>
           </ul>
+          </div>
+          <div id="website-next-steps" hidden>
+            <p>Tell Peter who your website is for and what you’d like visitors to do. If you already have a site, include the link.</p>
+            <ul class="checklist">
+              <li>Peter usually replies within one working day. Together you’ll work out which pages you need and whether the site should connect to an app.</li>
+              <li>You’ll receive a written proposal with the scope, timetable and fixed build price. If you’d like ongoing maintenance, you’ll agree the monthly fee upfront.</li>
+              <li>Once you approve the quote, Peter builds a preview for you to review. Your package includes two rounds of revisions before launch.</li>
+              <li>At launch you’ll get a recorded handover and 30 days of help with the features built for you.</li>
+            </ul>
+          </div>
           <p class="reassurance">Rather write it your own way? Email <a href="mailto:peter@edwardsapps.co.uk">peter@edwardsapps.co.uk</a> — the same person reads it.</p>
         </div>
 
@@ -194,6 +205,19 @@
   <script src="/js/main.js?v=6"></script>
   <script src="js/enquiry.js"></script>
   <script src="/js/command-menu.js?v=6" defer></script>
-<script>if (new URLSearchParams(location.search).get("service") === "website") document.getElementById("enq-app").value = "Website design";</script>
+<script>
+  const serviceChoice = document.getElementById('enq-app');
+  if (new URLSearchParams(location.search).get('service') === 'website') {
+    serviceChoice.value = 'Website design';
+  }
+  function updateNextSteps() {
+    const website = serviceChoice.value === 'Website design';
+    document.getElementById('website-next-steps').hidden = !website;
+    document.getElementById('general-next-steps').hidden = website;
+  }
+  serviceChoice.addEventListener('change', updateNextSteps);
+  window.addEventListener('pageshow', updateNextSteps);
+  updateNextSteps();
+</script>
 </body>
 </html>
