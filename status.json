@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-10T06:12:50Z",
+ "attempted_at": "2026-12-10T06:23:06Z",
  "banners": [],
- "checked_at": "2026-12-10T06:12:50Z",
+ "checked_at": "2026-12-10T06:23:06Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 7,
+  "ok": 68,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-10T06:23:06Z",
+   "svc": "companies-house",
+   "title": "Our checks can't reach it, so it may be down"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-27T10:32:16Z",
    "svc": "govnotify",
    "title": "SMS delivery delays"
-  },
-  {
-   "ended": "2026-11-26T18:22:42Z",
-   "level": "major",
-   "started": "2026-11-26T16:03:50Z",
-   "svc": "cloudflare",
-   "title": "Cloudflare Dashboard and Cloudflare API service issues"
   }
  ],
  "services": {
@@ -527,10 +527,18 @@
    "source": "official"
   },
   "companies-house": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "This is our own test, not an official statement.",
+     "started": "",
+     "title": "Our checks can't reach it, so it may be down",
+     "url": ""
+    }
+   ],
+   "level": "minor",
    "name": "Companies House",
    "notes": [],
+   "since": "2026-12-10T06:23:06Z",
    "source": "probe"
   },
   "creditsafe": {
@@ -1068,7 +1076,7 @@
   "claude": {},
   "cloudflare": {},
   "companies-house": {
-   "fails": 1
+   "fails": 2
   },
   "creditsafe": {},
   "discord": {},
@@ -1203,8 +1211,8 @@
   "companies-house": {
    "m30": 10,
    "m90": 10,
-   "n30": 1,
-   "n90": 1
+   "n30": 2,
+   "n90": 2
   },
   "creditsafe": {
    "m30": 9794,
@@ -1219,8 +1227,8 @@
    "n90": 5
   },
   "epic": {
-   "m30": 636,
-   "m90": 636,
+   "m30": 646,
+   "m90": 646,
    "n30": 3,
    "n90": 3
   },
@@ -1255,14 +1263,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 31169,
-   "m90": 31169,
+   "m30": 31179,
+   "m90": 31179,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 3376,
-   "m90": 3376,
+   "m30": 3387,
+   "m90": 3387,
    "n30": 1,
    "n90": 1
   },
@@ -1315,8 +1323,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 29755,
-   "m90": 29755,
+   "m30": 29765,
+   "m90": 29765,
    "n30": 2,
    "n90": 2
   },
@@ -1333,8 +1341,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 320,
-   "m90": 320,
+   "m30": 330,
+   "m90": 330,
    "n30": 1,
    "n90": 1
   },
@@ -1363,8 +1371,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 29525,
-   "m90": 29525,
+   "m30": 29535,
+   "m90": 29535,
    "n30": 1,
    "n90": 1
   },
@@ -1375,8 +1383,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 3651,
-   "m90": 3651,
+   "m30": 3661,
+   "m90": 3661,
    "n30": 9,
    "n90": 9
   }
