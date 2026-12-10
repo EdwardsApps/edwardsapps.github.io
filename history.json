@@ -811,6 +811,13 @@
    "started": "2026-12-10T18:01:50Z",
    "svc": "github",
    "title": "Incident with Copilot"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-10T19:33:28Z",
+   "svc": "whatsapp",
+   "title": "WhatsApp Business Platform: resolved"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
