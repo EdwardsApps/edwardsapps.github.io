@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-10T18:52:27Z",
+ "attempted_at": "2026-12-10T19:23:10Z",
  "banners": [],
- "checked_at": "2026-12-10T18:52:27Z",
+ "checked_at": "2026-12-10T19:23:10Z",
  "counts": {
   "major": 2,
-  "minor": 5,
-  "ok": 69,
+  "minor": 4,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
@@ -17,7 +17,7 @@
    "title": "File downloads unavailable in Notion MCP"
   },
   {
-   "ended": "",
+   "ended": "2026-12-10T19:02:37Z",
    "level": "minor",
    "started": "2026-12-10T18:01:50Z",
    "svc": "github",
@@ -590,18 +590,10 @@
    "source": "official"
   },
   "github": {
-   "items": [
-    {
-     "detail": "Server-side changes for GitHub Copilot are complete, and service metrics are showing signs of recovery. If you’re still seeing issues, fully restart your editor, CLI or Copilot app and try again.",
-     "started": "2026-12-10T18:01:50Z",
-     "title": "Incident with Copilot",
-     "url": "https://stspg.io/1c77lncpsvrs"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "GitHub",
    "notes": [],
-   "since": "2026-12-10T18:01:50Z",
    "source": "official"
   },
   "gocardless": {
@@ -1225,8 +1217,8 @@
    "n90": 3
   },
   "github": {
-   "m30": 1300,
-   "m90": 1300,
+   "m30": 1310,
+   "m90": 1310,
    "n30": 19,
    "n90": 19
   },
@@ -1255,14 +1247,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 31929,
-   "m90": 31929,
+   "m30": 31960,
+   "m90": 31960,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 4136,
-   "m90": 4136,
+   "m30": 4167,
+   "m90": 4167,
    "n30": 1,
    "n90": 1
   },
@@ -1291,8 +1283,8 @@
    "n90": 2
   },
   "notion": {
-   "m30": 514,
-   "m90": 514,
+   "m30": 545,
+   "m90": 545,
    "n30": 3,
    "n90": 3
   },
@@ -1315,8 +1307,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 30515,
-   "m90": 30515,
+   "m30": 30545,
+   "m90": 30545,
    "n30": 2,
    "n90": 2
   },
@@ -1333,8 +1325,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 1079,
-   "m90": 1079,
+   "m30": 1110,
+   "m90": 1110,
    "n30": 1,
    "n90": 1
   },
@@ -1363,8 +1355,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 30285,
-   "m90": 30285,
+   "m30": 30315,
+   "m90": 30315,
    "n30": 1,
    "n90": 1
   },
