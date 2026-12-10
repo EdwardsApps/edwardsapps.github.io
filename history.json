@@ -790,6 +790,13 @@
    "started": "2026-12-10T11:41:58Z",
    "svc": "monday",
    "title": "Platform Issues"
+  },
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-10T17:16:56Z",
+   "svc": "github",
+   "title": "Disruption with some GitHub services"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
