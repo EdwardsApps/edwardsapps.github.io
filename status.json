@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-10T06:23:06Z",
+ "attempted_at": "2026-12-10T07:45:05Z",
  "banners": [],
- "checked_at": "2026-12-10T06:23:06Z",
+ "checked_at": "2026-12-10T07:45:05Z",
  "counts": {
   "major": 1,
-  "minor": 7,
-  "ok": 68,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-10T06:33:22Z",
    "level": "minor",
    "started": "2026-12-10T06:23:06Z",
    "svc": "companies-house",
@@ -527,18 +527,10 @@
    "source": "official"
   },
   "companies-house": {
-   "items": [
-    {
-     "detail": "This is our own test, not an official statement.",
-     "started": "",
-     "title": "Our checks can't reach it, so it may be down",
-     "url": ""
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Companies House",
    "notes": [],
-   "since": "2026-12-10T06:23:06Z",
    "source": "probe"
   },
   "creditsafe": {
@@ -966,7 +958,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "6 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1044,7 +1036,7 @@
   "zoom": {
    "items": [
     {
-     "detail": "We continue to work with our underlying vendor on Number feature changes affecting a subset of telephone numbers in North America We will keep you informed with timely updates as progress is made. Thank you for your patience.",
+     "detail": "The service degradation affecting Number feature changes for a subset of telephone numbers due to an underlying carrier issue in North America has been successfully resolved. Our team will continue to monitor the situation closely and…",
      "started": "2026-12-09T21:31:14Z",
      "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
      "url": "https://stspg.io/dcdbh3ms7rfc"
@@ -1076,7 +1068,7 @@
   "claude": {},
   "cloudflare": {},
   "companies-house": {
-   "fails": 2
+   "fails": 0
   },
   "creditsafe": {},
   "discord": {},
@@ -1209,8 +1201,8 @@
    "n90": 5
   },
   "companies-house": {
-   "m30": 10,
-   "m90": 10,
+   "m30": 20,
+   "m90": 20,
    "n30": 2,
    "n90": 2
   },
@@ -1227,8 +1219,8 @@
    "n90": 5
   },
   "epic": {
-   "m30": 646,
-   "m90": 646,
+   "m30": 728,
+   "m90": 728,
    "n30": 3,
    "n90": 3
   },
@@ -1263,14 +1255,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 31179,
-   "m90": 31179,
+   "m30": 31261,
+   "m90": 31261,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 3387,
-   "m90": 3387,
+   "m30": 3469,
+   "m90": 3469,
    "n30": 1,
    "n90": 1
   },
@@ -1323,8 +1315,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 29765,
-   "m90": 29765,
+   "m30": 29847,
+   "m90": 29847,
    "n30": 2,
    "n90": 2
   },
@@ -1341,8 +1333,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 330,
-   "m90": 330,
+   "m30": 412,
+   "m90": 412,
    "n30": 1,
    "n90": 1
   },
@@ -1371,8 +1363,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 29535,
-   "m90": 29535,
+   "m30": 29617,
+   "m90": 29617,
    "n30": 1,
    "n90": 1
   },
@@ -1383,8 +1375,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 3661,
-   "m90": 3661,
+   "m30": 3743,
+   "m90": 3743,
    "n30": 9,
    "n90": 9
   }
