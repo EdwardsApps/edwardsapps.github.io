@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-10T14:15:19Z",
+ "attempted_at": "2026-12-10T15:16:52Z",
  "banners": [],
- "checked_at": "2026-12-10T14:15:19Z",
+ "checked_at": "2026-12-10T15:16:52Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
@@ -52,7 +52,7 @@
    "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers"
   },
   {
-   "ended": "",
+   "ended": "2026-12-10T14:25:35Z",
    "level": "minor",
    "started": "2026-12-09T20:25:10Z",
    "svc": "epic",
@@ -522,7 +522,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -562,18 +562,10 @@
    "source": "probe"
   },
   "epic": {
-   "items": [
-    {
-     "detail": "We've identified an issue with Sanction appeals, where our portal can return \"Please enter a valid Reference ID\" for a valid reference id. We're looking into a fix.",
-     "started": "2026-12-09T20:25:10Z",
-     "title": "Sanction appeal portal can return \"Please enter a valid Reference ID\" for a valid reference id",
-     "url": "https://stspg.io/56fmc609bfdk"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Epic Games and Fortnite",
    "notes": [],
-   "since": "2026-12-09T20:25:10Z",
    "source": "official"
   },
   "facebook": {
@@ -834,12 +826,6 @@
   "sage": {
    "items": [
     {
-     "detail": "We are continuing to investigate the cause of the issue. We appreciate your patience as we work to resolve this issue.",
-     "started": "2026-12-10T10:11:25Z",
-     "title": "GoProposal - Partial Outage",
-     "url": "https://stspg.io/d32yggjc3z5q"
-    },
-    {
      "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
      "started": "2026-12-09T19:46:15Z",
      "title": "Sage HCM (Criterion) - Partial Outage",
@@ -964,7 +950,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "4 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1042,7 +1028,7 @@
   "zoom": {
    "items": [
     {
-     "detail": "We have successfully identified the root cause affecting users ability to share Google Drive Files in Zoom Client. Our team is actively working on a resolution with our Vendor, and we will keep you informed with timely updates as progress…",
+     "detail": "The issue affecting users ability to share Google Drive Files in Zoom Client has been successfully resolved. Our team will continue to monitor the situation closely and keep you informed of any further developments.",
      "started": "2026-12-10T10:40:41Z",
      "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
      "url": "https://stspg.io/qt9645svhttv"
@@ -1225,8 +1211,8 @@
    "n90": 5
   },
   "epic": {
-   "m30": 1119,
-   "m90": 1119,
+   "m30": 1129,
+   "m90": 1129,
    "n30": 3,
    "n90": 3
   },
@@ -1261,14 +1247,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 31652,
-   "m90": 31652,
+   "m30": 31713,
+   "m90": 31713,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 3859,
-   "m90": 3859,
+   "m30": 3920,
+   "m90": 3920,
    "n30": 1,
    "n90": 1
   },
@@ -1321,8 +1307,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 30237,
-   "m90": 30237,
+   "m30": 30299,
+   "m90": 30299,
    "n30": 2,
    "n90": 2
   },
@@ -1339,8 +1325,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 802,
-   "m90": 802,
+   "m30": 864,
+   "m90": 864,
    "n30": 1,
    "n90": 1
   },
@@ -1369,8 +1355,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 30007,
-   "m90": 30007,
+   "m30": 30069,
+   "m90": 30069,
    "n30": 1,
    "n90": 1
   },
@@ -1381,8 +1367,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 3968,
-   "m90": 3968,
+   "m30": 4030,
+   "m90": 4030,
    "n30": 10,
    "n90": 10
   }
