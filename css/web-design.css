@@ -27,3 +27,5 @@
 @media(max-width:700px){.wd-layout,.wd-examples,.wd-types{grid-template-columns:1fr}.wd-art{aspect-ratio:1.55}.wd-art img{width:68%}}
 @media(max-width:500px){.wd-rates{grid-template-columns:1fr}}
 .hero-home .workbench-heading {grid-column:1;grid-row:2 / 5;font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.08;color:#fff;margin:0 0 1rem}
+.wd-rates ul {padding-inline-start:1.2rem;margin:1rem 0 0;list-style:disc}
+.wd-rates li + li {margin-top:.55rem}
