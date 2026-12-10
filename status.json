@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-10T09:27:34Z",
+ "attempted_at": "2026-12-10T10:39:36Z",
  "banners": [],
- "checked_at": "2026-12-10T09:27:34Z",
+ "checked_at": "2026-12-10T10:39:36Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-10T09:32:04Z",
+   "svc": "chatgpt",
+   "title": "Elevated errors with ChatGPT web conversations, Dots chatrooms and ChatGPT Work"
+  },
   {
    "ended": "2026-12-10T06:33:22Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-27T12:02:17Z",
    "svc": "onelogin",
    "title": "GOV.UK One Login - Degraded Text Message"
-  },
-  {
-   "ended": "2026-11-27T16:32:56Z",
-   "level": "minor",
-   "started": "2026-11-27T10:32:16Z",
-   "svc": "govnotify",
-   "title": "SMS delivery delays"
   }
  ],
  "services": {
@@ -504,10 +504,18 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Error rates have returned to normal across the affected ChatGPT features and Codex Web. We’re monitoring the services to make sure the recovery holds.",
+     "started": "2026-12-10T09:32:04Z",
+     "title": "Elevated errors with ChatGPT web and Codex Web",
+     "url": "https://status.openai.com"
+    }
+   ],
+   "level": "minor",
    "name": "ChatGPT (OpenAI)",
    "notes": [],
+   "since": "2026-12-10T09:32:04Z",
    "source": "official"
   },
   "claude": {
@@ -833,6 +841,12 @@
   },
   "sage": {
    "items": [
+    {
+     "detail": "We are investigating a potential issue with the service. An update will be provided within 30 minutes.",
+     "started": "2026-12-10T10:11:25Z",
+     "title": "GoProposal - Degraded Performance",
+     "url": "https://stspg.io/d32yggjc3z5q"
+    },
     {
      "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
      "started": "2026-12-09T19:46:15Z",
@@ -1175,10 +1189,10 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 5738,
-   "m90": 5738,
-   "n30": 13,
-   "n90": 13
+   "m30": 5805,
+   "m90": 5805,
+   "n30": 14,
+   "n90": 14
   },
   "claude": {
    "m30": 13730,
@@ -1211,8 +1225,8 @@
    "n90": 5
   },
   "epic": {
-   "m30": 831,
-   "m90": 831,
+   "m30": 903,
+   "m90": 903,
    "n30": 3,
    "n90": 3
   },
@@ -1247,14 +1261,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 31364,
-   "m90": 31364,
+   "m30": 31436,
+   "m90": 31436,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 3571,
-   "m90": 3571,
+   "m30": 3643,
+   "m90": 3643,
    "n30": 1,
    "n90": 1
   },
@@ -1307,8 +1321,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 29950,
-   "m90": 29950,
+   "m30": 30022,
+   "m90": 30022,
    "n30": 2,
    "n90": 2
   },
@@ -1325,8 +1339,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 515,
-   "m90": 515,
+   "m30": 587,
+   "m90": 587,
    "n30": 1,
    "n90": 1
   },
@@ -1355,8 +1369,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 29720,
-   "m90": 29720,
+   "m30": 29792,
+   "m90": 29792,
    "n30": 1,
    "n90": 1
   },
