@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-10T15:16:52Z",
+ "attempted_at": "2026-12-10T17:09:45Z",
  "banners": [],
- "checked_at": "2026-12-10T15:16:52Z",
+ "checked_at": "2026-12-10T17:09:45Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 4,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
@@ -17,7 +17,7 @@
    "title": "Platform Issues"
   },
   {
-   "ended": "",
+   "ended": "2026-12-10T15:27:02Z",
    "level": "minor",
    "started": "2026-12-10T10:40:41Z",
    "svc": "zoom",
@@ -522,7 +522,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1026,18 +1026,10 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [
-    {
-     "detail": "The issue affecting users ability to share Google Drive Files in Zoom Client has been successfully resolved. Our team will continue to monitor the situation closely and keep you informed of any further developments.",
-     "started": "2026-12-10T10:40:41Z",
-     "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
-     "url": "https://stspg.io/qt9645svhttv"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Zoom",
    "notes": [],
-   "since": "2026-12-10T10:40:41Z",
    "source": "official"
   }
  },
@@ -1247,14 +1239,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 31713,
-   "m90": 31713,
+   "m30": 31826,
+   "m90": 31826,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 3920,
-   "m90": 3920,
+   "m30": 4033,
+   "m90": 4033,
    "n30": 1,
    "n90": 1
   },
@@ -1307,8 +1299,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 30299,
-   "m90": 30299,
+   "m30": 30412,
+   "m90": 30412,
    "n30": 2,
    "n90": 2
   },
@@ -1325,8 +1317,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 864,
-   "m90": 864,
+   "m30": 977,
+   "m90": 977,
    "n30": 1,
    "n90": 1
   },
@@ -1355,8 +1347,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 30069,
-   "m90": 30069,
+   "m30": 30182,
+   "m90": 30182,
    "n30": 1,
    "n90": 1
   },
@@ -1367,8 +1359,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 4030,
-   "m90": 4030,
+   "m30": 4040,
+   "m90": 4040,
    "n30": 10,
    "n90": 10
   }
