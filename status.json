@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-10T20:24:41Z",
+ "attempted_at": "2026-12-11T00:40:55Z",
  "banners": [],
- "checked_at": "2026-12-10T20:24:41Z",
+ "checked_at": "2026-12-11T00:40:55Z",
  "counts": {
   "major": 2,
-  "minor": 5,
-  "ok": 69,
+  "minor": 4,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
@@ -164,7 +164,7 @@
    "title": "Some users may have issues using Canva Search"
   },
   {
-   "ended": "",
+   "ended": "2026-12-10T20:34:54Z",
    "level": "minor",
    "started": "2026-12-07T21:56:04Z",
    "svc": "hubspot",
@@ -522,7 +522,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -702,20 +702,10 @@
    "source": "official"
   },
   "hubspot": {
-   "items": [
-    {
-     "detail": "",
-     "started": "",
-     "title": "Affected: Marketing Tools, Website and Sales Tools",
-     "url": "https://status.hubspot.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "HubSpot",
-   "notes": [
-    "1 smaller notice on their status page that should not affect most people."
-   ],
-   "since": "2026-12-07T21:56:04Z",
+   "notes": [],
    "source": "official"
   },
   "instagram": {
@@ -892,6 +882,12 @@
   "square": {
    "items": [
     {
+     "detail": "We’re aware of an issue with a third-party partner that is affecting Square Credit Card. The Square Credit Card section of Seller Dashboard is currently unavailable. Impacted sellers will be unable to view Square Credit Card balances…",
+     "started": "2026-12-10T22:50:31Z",
+     "title": "Square Credit Card Disruption",
+     "url": "https://www.issquareup.com"
+    },
+    {
      "detail": "We are experiencing degraded performance with updates to Square Loyalty and Gift Card passes in Apple Wallet. Some passes may show outdated points or gift card balances. Your business operations are our top priority and our Engineering…",
      "started": "2026-12-10T00:52:31Z",
      "title": "Multiple Services Disruption",
@@ -958,7 +954,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "4 smaller notices on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1031,7 +1027,9 @@
    "items": [],
    "level": "ok",
    "name": "Xero",
-   "notes": [],
+   "notes": [
+    "1 smaller notice on their status page that should not affect most people."
+   ],
    "source": "official"
   },
   "youtube": {
@@ -1255,14 +1253,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 32021,
-   "m90": 32021,
+   "m30": 32277,
+   "m90": 32277,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 4228,
-   "m90": 4228,
+   "m30": 4238,
+   "m90": 4238,
    "n30": 1,
    "n90": 1
   },
@@ -1291,8 +1289,8 @@
    "n90": 2
   },
   "notion": {
-   "m30": 606,
-   "m90": 606,
+   "m30": 863,
+   "m90": 863,
    "n30": 3,
    "n90": 3
   },
@@ -1315,8 +1313,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 30607,
-   "m90": 30607,
+   "m30": 30863,
+   "m90": 30863,
    "n30": 2,
    "n90": 2
   },
@@ -1333,8 +1331,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 1172,
-   "m90": 1172,
+   "m30": 1428,
+   "m90": 1428,
    "n30": 1,
    "n90": 1
   },
@@ -1363,14 +1361,14 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 51,
-   "m90": 51,
+   "m30": 307,
+   "m90": 307,
    "n30": 1,
    "n90": 1
   },
   "wise": {
-   "m30": 30377,
-   "m90": 30377,
+   "m30": 30633,
+   "m90": 30633,
    "n30": 1,
    "n90": 1
   },
