@@ -783,6 +783,13 @@
    "started": "2026-12-10T10:40:41Z",
    "svc": "zoom",
    "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-10T11:41:58Z",
+   "svc": "monday",
+   "title": "Platform Issues"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

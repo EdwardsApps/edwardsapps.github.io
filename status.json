@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-10T11:41:15Z",
+ "attempted_at": "2026-12-10T12:22:19Z",
  "banners": [],
- "checked_at": "2026-12-10T11:41:15Z",
+ "checked_at": "2026-12-10T12:22:19Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 7,
+  "ok": 68,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-10T11:41:58Z",
+   "svc": "monday",
+   "title": "Platform Issues"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-11-29T03:22:08Z",
    "svc": "github",
    "title": "Incident with Actions"
-  },
-  {
-   "ended": "2026-11-28T09:25:33Z",
-   "level": "major",
-   "started": "2026-11-28T07:21:21Z",
-   "svc": "cloudflare",
-   "title": "Email Delivery Delays"
   }
  ],
  "services": {
@@ -522,7 +522,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "1 smaller notice on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -755,10 +755,18 @@
    "source": "official"
   },
   "monday": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We had a brief outage (10 min) that prevented users from loading the monday platform across the US, EU, and AU.",
+     "started": "2026-12-10T11:41:58Z",
+     "title": "Platform Issues",
+     "url": "https://stspg.io/yvd8mv7nc2zv"
+    }
+   ],
+   "level": "minor",
    "name": "monday.com",
    "notes": [],
+   "since": "2026-12-10T11:41:58Z",
    "source": "official"
   },
   "monzo": {
@@ -1225,8 +1233,8 @@
    "n90": 5
   },
   "epic": {
-   "m30": 965,
-   "m90": 965,
+   "m30": 1006,
+   "m90": 1006,
    "n30": 3,
    "n90": 3
   },
@@ -1261,14 +1269,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 31498,
-   "m90": 31498,
+   "m30": 31539,
+   "m90": 31539,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 3705,
-   "m90": 3705,
+   "m30": 3746,
+   "m90": 3746,
    "n30": 1,
    "n90": 1
   },
@@ -1279,10 +1287,10 @@
    "n90": 2
   },
   "monday": {
-   "m30": 40,
-   "m90": 40,
-   "n30": 1,
-   "n90": 1
+   "m30": 80,
+   "m90": 80,
+   "n30": 2,
+   "n90": 2
   },
   "monzo": {
    "m30": 20,
@@ -1321,8 +1329,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 30083,
-   "m90": 30083,
+   "m30": 30124,
+   "m90": 30124,
    "n30": 2,
    "n90": 2
   },
@@ -1339,8 +1347,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 648,
-   "m90": 648,
+   "m30": 689,
+   "m90": 689,
    "n30": 1,
    "n90": 1
   },
@@ -1369,8 +1377,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 29853,
-   "m90": 29853,
+   "m30": 29894,
+   "m90": 29894,
    "n30": 1,
    "n90": 1
   },
@@ -1381,8 +1389,8 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 3814,
-   "m90": 3814,
+   "m30": 3855,
+   "m90": 3855,
    "n30": 10,
    "n90": 10
   }
