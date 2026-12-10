@@ -53,14 +53,14 @@
     if (data.app_interest) body += '\r\nAbout: ' + data.app_interest;
     body += '\r\n\r\n' + data.message;
     return 'mailto:peter@edwardsapps.co.uk' +
-      '?subject=' + encodeURIComponent('I need an app') +
+      '?subject=' + encodeURIComponent('EdwardsApps enquiry') +
       '&body=' + encodeURIComponent(body);
   }
 
   function showSuccess(viaEmail) {
     if (viaEmail) {
-      successHead.textContent = 'Thanks — one more step.';
-      successCopy.textContent = 'We couldn’t reach our enquiry service just now, so your email app has opened with the details ready to send. Press send there and it lands in front of Peter as usual.';
+      successHead.textContent = 'Send your enquiry by email';
+      successCopy.textContent = 'The form could not send your enquiry. Select Send in your email app to complete it.';
     }
     form.hidden = true;
     success.hidden = false;
