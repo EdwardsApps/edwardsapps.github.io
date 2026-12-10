@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-10T17:30:17Z",
+ "attempted_at": "2026-12-10T18:00:59Z",
  "banners": [],
- "checked_at": "2026-12-10T17:30:17Z",
+ "checked_at": "2026-12-10T18:00:59Z",
  "counts": {
-  "major": 2,
+  "major": 1,
   "minor": 4,
-  "ok": 70,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-10T17:40:31Z",
    "level": "major",
    "started": "2026-12-10T17:16:56Z",
    "svc": "github",
@@ -590,18 +590,10 @@
    "source": "official"
   },
   "github": {
-   "items": [
-    {
-     "detail": "The degradation affecting Actions, Issues and Pull Requests has been mitigated. We are monitoring to ensure stability.",
-     "started": "2026-12-10T17:16:56Z",
-     "title": "Disruption with some GitHub services",
-     "url": "https://stspg.io/63dlnl09zxzw"
-    }
-   ],
-   "level": "major",
+   "items": [],
+   "level": "ok",
    "name": "GitHub",
    "notes": [],
-   "since": "2026-12-10T17:16:56Z",
    "source": "official"
   },
   "gocardless": {
@@ -834,9 +826,9 @@
   "sage": {
    "items": [
     {
-     "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
+     "detail": "The service remains operational and is performing as expected. Our teams continue investigating the underlying issue and exploring solutions to prevent further disruption. We are closely monitoring the service and will provide further…",
      "started": "2026-12-09T19:46:15Z",
-     "title": "Sage HCM (Criterion) - Partial Outage",
+     "title": "Sage HCM (Criterion) - Operational",
      "url": "https://stspg.io/x4885k7hbvmm"
     },
     {
@@ -1217,8 +1209,8 @@
    "n90": 3
   },
   "github": {
-   "m30": 1240,
-   "m90": 1240,
+   "m30": 1250,
+   "m90": 1250,
    "n30": 18,
    "n90": 18
   },
@@ -1247,14 +1239,14 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 31847,
-   "m90": 31847,
+   "m30": 31877,
+   "m90": 31877,
    "n30": 1,
    "n90": 1
   },
   "hubspot": {
-   "m30": 4054,
-   "m90": 4054,
+   "m30": 4084,
+   "m90": 4084,
    "n30": 1,
    "n90": 1
   },
@@ -1307,8 +1299,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 30432,
-   "m90": 30432,
+   "m30": 30463,
+   "m90": 30463,
    "n30": 2,
    "n90": 2
   },
@@ -1325,8 +1317,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 997,
-   "m90": 997,
+   "m30": 1028,
+   "m90": 1028,
    "n30": 1,
    "n90": 1
   },
@@ -1355,8 +1347,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 30202,
-   "m90": 30202,
+   "m30": 30233,
+   "m90": 30233,
    "n30": 1,
    "n90": 1
   },
