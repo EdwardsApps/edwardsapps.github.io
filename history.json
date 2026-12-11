@@ -825,6 +825,13 @@
    "started": "2026-12-11T00:49:32Z",
    "svc": "claude",
    "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-11T12:19:44Z",
+   "svc": "chatgpt",
+   "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
