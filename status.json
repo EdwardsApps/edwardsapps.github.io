@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-11T01:11:36Z",
+ "attempted_at": "2026-12-11T04:16:09Z",
  "banners": [],
- "checked_at": "2026-12-11T01:11:36Z",
+ "checked_at": "2026-12-11T04:16:09Z",
  "counts": {
   "major": 2,
-  "minor": 5,
-  "ok": 69,
+  "minor": 4,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-11T01:21:52Z",
    "level": "minor",
    "started": "2026-12-11T00:49:32Z",
    "svc": "claude",
@@ -511,18 +511,10 @@
    "source": "official"
   },
   "claude": {
-   "items": [
-    {
-     "detail": "A fix has been deployed for Claude Mythos 5.2 and Claude Fable 5.2 and we are monitoring for recovery.",
-     "started": "2026-12-11T00:49:32Z",
-     "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
-     "url": "https://stspg.io/pdz23zjf7lbg"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Claude (Anthropic)",
    "notes": [],
-   "since": "2026-12-11T00:49:32Z",
    "source": "official"
   },
   "cloudflare": {
@@ -819,7 +811,9 @@
    "items": [],
    "level": "ok",
    "name": "QuickBooks",
-   "notes": [],
+   "notes": [
+    "Planned maintenance under way: Upcoming platform maintenance Thursday, 10 December from 8-10PM PST"
+   ],
    "source": "official"
   },
   "reddit": {
@@ -890,7 +884,7 @@
   "square": {
    "items": [
     {
-     "detail": "We’re aware of an issue with a third-party partner that is affecting Square Credit Card. The Square Credit Card section of Seller Dashboard is currently unavailable. Impacted sellers will be unable to view Square Credit Card balances…",
+     "detail": "We’re aware of an issue with a third-party partner that is affecting Square Credit Card. The Square Credit Card section of Seller Dashboard is currently unavailable, so impacted sellers can’t view their Square Credit Card balances…",
      "started": "2026-12-10T22:50:31Z",
      "title": "Square Credit Card Disruption",
      "url": "https://www.issquareup.com"
@@ -962,7 +956,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1195,8 +1189,8 @@
    "n90": 14
   },
   "claude": {
-   "m30": 13752,
-   "m90": 13752,
+   "m30": 13762,
+   "m90": 13762,
    "n30": 8,
    "n90": 8
   },
@@ -1261,8 +1255,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 32308,
-   "m90": 32308,
+   "m30": 32493,
+   "m90": 32493,
    "n30": 1,
    "n90": 1
   },
@@ -1297,8 +1291,8 @@
    "n90": 2
   },
   "notion": {
-   "m30": 893,
-   "m90": 893,
+   "m30": 1078,
+   "m90": 1078,
    "n30": 3,
    "n90": 3
   },
@@ -1321,8 +1315,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 30894,
-   "m90": 30894,
+   "m30": 31078,
+   "m90": 31078,
    "n30": 2,
    "n90": 2
   },
@@ -1339,8 +1333,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 1459,
-   "m90": 1459,
+   "m30": 1643,
+   "m90": 1643,
    "n30": 1,
    "n90": 1
   },
@@ -1369,14 +1363,14 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 338,
-   "m90": 338,
+   "m30": 522,
+   "m90": 522,
    "n30": 1,
    "n90": 1
   },
   "wise": {
-   "m30": 30664,
-   "m90": 30664,
+   "m30": 30848,
+   "m90": 30848,
    "n30": 1,
    "n90": 1
   },
