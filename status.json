@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-11T12:58:27Z",
+ "attempted_at": "2026-12-11T23:54:22Z",
  "banners": [],
- "checked_at": "2026-12-11T12:58:27Z",
+ "checked_at": "2026-12-11T23:54:22Z",
  "counts": {
   "major": 1,
-  "minor": 4,
-  "ok": 71,
+  "minor": 3,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-11T13:08:40Z",
    "level": "minor",
    "started": "2026-12-11T12:19:44Z",
    "svc": "chatgpt",
@@ -504,18 +504,10 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [
-    {
-     "detail": "We are seeing reduced error rates for ChatGPT conversations on Business, Education and Team plans, as well as ChatGPT Work. The impact was primarily concentrated in Europe. We are continuing to monitor recovery to ensure service stability.",
-     "started": "2026-12-11T12:19:44Z",
-     "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
-     "url": "https://status.openai.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "ChatGPT (OpenAI)",
    "notes": [],
-   "since": "2026-12-11T12:19:44Z",
    "source": "official"
   },
   "claude": {
@@ -824,6 +816,12 @@
   "sage": {
    "items": [
     {
+     "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
+     "started": "2026-12-11T15:37:30Z",
+     "title": "Brightpearl - Degraded Performance",
+     "url": "https://stspg.io/n74179xghq00"
+    },
+    {
      "detail": "The service remains operational and is performing as expected. Our teams continue investigating the underlying issue and exploring solutions to prevent further disruption. We are closely monitoring the service and will provide further…",
      "started": "2026-12-09T19:46:15Z",
      "title": "Sage HCM (Criterion) - Operational",
@@ -882,7 +880,13 @@
   "square": {
    "items": [
     {
-     "detail": "We’re aware of an issue with a third-party partner that is affecting Square Credit Card. The Square Credit Card section of Seller Dashboard is currently unavailable, so impacted sellers can’t view their Square Credit Card balances…",
+     "detail": "We are experiencing degraded performance with Instant Transfers to certain debit cards in Canada. Your business operations are our top priority, and we're working with our partners to resolve this issue. You can use a standard…",
+     "started": "2026-12-11T15:17:06Z",
+     "title": "Instant Transfers Disruption",
+     "url": "https://www.issquareup.com"
+    },
+    {
+     "detail": "We're aware of an issue with a third-party partner that is affecting Square Credit Card. The Square Credit Card section of Seller Dashboard is currently unavailable, so impacted sellers can't view their Square Credit Card balances…",
      "started": "2026-12-10T22:50:31Z",
      "title": "Square Credit Card Disruption",
      "url": "https://www.issquareup.com"
@@ -954,7 +958,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "4 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1171,8 +1175,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 5853,
-   "m90": 5853,
+   "m30": 5863,
+   "m90": 5863,
    "n30": 15,
    "n90": 15
   },
@@ -1243,8 +1247,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 33015,
-   "m90": 33015,
+   "m30": 33671,
+   "m90": 33671,
    "n30": 1,
    "n90": 1
   },
@@ -1303,8 +1307,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 31601,
-   "m90": 31601,
+   "m30": 32257,
+   "m90": 32257,
    "n30": 2,
    "n90": 2
   },
@@ -1321,8 +1325,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 2165,
-   "m90": 2165,
+   "m30": 2821,
+   "m90": 2821,
    "n30": 1,
    "n90": 1
   },
@@ -1357,8 +1361,8 @@
    "n90": 1
   },
   "wise": {
-   "m30": 31371,
-   "m90": 31371,
+   "m30": 32026,
+   "m90": 32026,
    "n30": 1,
    "n90": 1
   },
