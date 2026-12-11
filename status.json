@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-11T10:04:31Z",
+ "attempted_at": "2026-12-11T12:17:33Z",
  "banners": [],
- "checked_at": "2026-12-11T10:04:31Z",
+ "checked_at": "2026-12-11T12:17:33Z",
  "counts": {
   "major": 1,
-  "minor": 4,
-  "ok": 71,
+  "minor": 3,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
@@ -17,7 +17,7 @@
    "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode"
   },
   {
-   "ended": "",
+   "ended": "2026-12-11T10:14:42Z",
    "level": "minor",
    "started": "2026-12-10T19:33:28Z",
    "svc": "whatsapp",
@@ -965,18 +965,10 @@
    "source": "official"
   },
   "whatsapp": {
-   "items": [
-    {
-     "detail": "Affected: Coexistence - Onboarding",
-     "started": "",
-     "title": "WhatsApp Business Platform: resolved",
-     "url": "https://metastatus.com/whatsapp-business-api"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "WhatsApp",
    "notes": [],
-   "since": "2026-12-10T19:33:28Z",
    "source": "mixed"
   },
   "wise": {
@@ -1243,8 +1235,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 32841,
-   "m90": 32841,
+   "m30": 32974,
+   "m90": 32974,
    "n30": 1,
    "n90": 1
   },
@@ -1303,8 +1295,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 31427,
-   "m90": 31427,
+   "m30": 31560,
+   "m90": 31560,
    "n30": 2,
    "n90": 2
   },
@@ -1321,8 +1313,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 1992,
-   "m90": 1992,
+   "m30": 2125,
+   "m90": 2125,
    "n30": 1,
    "n90": 1
   },
@@ -1351,14 +1343,14 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 871,
-   "m90": 871,
+   "m30": 881,
+   "m90": 881,
    "n30": 1,
    "n90": 1
   },
   "wise": {
-   "m30": 31197,
-   "m90": 31197,
+   "m30": 31330,
+   "m90": 31330,
    "n30": 1,
    "n90": 1
   },
