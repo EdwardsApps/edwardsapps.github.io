@@ -818,6 +818,13 @@
    "started": "2026-12-10T19:33:28Z",
    "svc": "whatsapp",
    "title": "WhatsApp Business Platform: resolved"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-11T00:49:32Z",
+   "svc": "claude",
+   "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

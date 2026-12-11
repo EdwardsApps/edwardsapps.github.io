@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-11T00:40:55Z",
+ "attempted_at": "2026-12-11T01:11:36Z",
  "banners": [],
- "checked_at": "2026-12-11T00:40:55Z",
+ "checked_at": "2026-12-11T01:11:36Z",
  "counts": {
   "major": 2,
-  "minor": 4,
-  "ok": 70,
+  "minor": 5,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-11T00:49:32Z",
+   "svc": "claude",
+   "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-01T03:21:23Z",
    "svc": "xero",
    "title": "Global: Xero Partner Hub - customers may be seeing errors and slowness in Partner Hub."
-  },
-  {
-   "ended": "2026-12-02T02:10:26Z",
-   "level": "minor",
-   "started": "2026-12-01T01:39:27Z",
-   "svc": "microsoft365",
-   "title": "Outlook.com: Service degradation"
   }
  ],
  "services": {
@@ -511,10 +511,18 @@
    "source": "official"
   },
   "claude": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "A fix has been deployed for Claude Mythos 5.2 and Claude Fable 5.2 and we are monitoring for recovery.",
+     "started": "2026-12-11T00:49:32Z",
+     "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+     "url": "https://stspg.io/pdz23zjf7lbg"
+    }
+   ],
+   "level": "minor",
    "name": "Claude (Anthropic)",
    "notes": [],
+   "since": "2026-12-11T00:49:32Z",
    "source": "official"
   },
   "cloudflare": {
@@ -522,7 +530,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "1 smaller notice on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1187,10 +1195,10 @@
    "n90": 14
   },
   "claude": {
-   "m30": 13730,
-   "m90": 13730,
-   "n30": 7,
-   "n90": 7
+   "m30": 13752,
+   "m90": 13752,
+   "n30": 8,
+   "n90": 8
   },
   "cloudflare": {
    "m30": 1691,
@@ -1253,8 +1261,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 32277,
-   "m90": 32277,
+   "m30": 32308,
+   "m90": 32308,
    "n30": 1,
    "n90": 1
   },
@@ -1289,8 +1297,8 @@
    "n90": 2
   },
   "notion": {
-   "m30": 863,
-   "m90": 863,
+   "m30": 893,
+   "m90": 893,
    "n30": 3,
    "n90": 3
   },
@@ -1313,8 +1321,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 30863,
-   "m90": 30863,
+   "m30": 30894,
+   "m90": 30894,
    "n30": 2,
    "n90": 2
   },
@@ -1331,8 +1339,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 1428,
-   "m90": 1428,
+   "m30": 1459,
+   "m90": 1459,
    "n30": 1,
    "n90": 1
   },
@@ -1361,14 +1369,14 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 307,
-   "m90": 307,
+   "m30": 338,
+   "m90": 338,
    "n30": 1,
    "n90": 1
   },
   "wise": {
-   "m30": 30633,
-   "m90": 30633,
+   "m30": 30664,
+   "m90": 30664,
    "n30": 1,
    "n90": 1
   },
