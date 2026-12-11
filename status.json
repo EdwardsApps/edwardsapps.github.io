@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-11T04:16:09Z",
+ "attempted_at": "2026-12-11T10:04:31Z",
  "banners": [],
- "checked_at": "2026-12-11T04:16:09Z",
+ "checked_at": "2026-12-11T10:04:31Z",
  "counts": {
-  "major": 2,
+  "major": 1,
   "minor": 4,
-  "ok": 70,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
@@ -24,7 +24,7 @@
    "title": "WhatsApp Business Platform: resolved"
   },
   {
-   "ended": "",
+   "ended": "2026-12-11T04:26:20Z",
    "level": "major",
    "started": "2026-12-10T18:02:43Z",
    "svc": "notion",
@@ -765,18 +765,10 @@
    "source": "official"
   },
   "notion": {
-   "items": [
-    {
-     "detail": "Downloading file attachments through the Notion MCP is temporarily unavailable. Tools and AI assistants connected to Notion through MCP can’t get download links for files, images or other attachments stored in Notion pages. Page icons and…",
-     "started": "2026-12-10T18:02:43Z",
-     "title": "File downloads unavailable in Notion MCP",
-     "url": "https://www.notion-status.com"
-    }
-   ],
-   "level": "major",
+   "items": [],
+   "level": "ok",
    "name": "Notion",
    "notes": [],
-   "since": "2026-12-10T18:02:43Z",
    "source": "official"
   },
   "onelogin": {
@@ -811,9 +803,7 @@
    "items": [],
    "level": "ok",
    "name": "QuickBooks",
-   "notes": [
-    "Planned maintenance under way: Upcoming platform maintenance Thursday, 10 December from 8-10PM PST"
-   ],
+   "notes": [],
    "source": "official"
   },
   "reddit": {
@@ -956,7 +946,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1029,9 +1019,7 @@
    "items": [],
    "level": "ok",
    "name": "Xero",
-   "notes": [
-    "1 smaller notice on their status page that should not affect most people."
-   ],
+   "notes": [],
    "source": "official"
   },
   "youtube": {
@@ -1255,8 +1243,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 32493,
-   "m90": 32493,
+   "m30": 32841,
+   "m90": 32841,
    "n30": 1,
    "n90": 1
   },
@@ -1291,8 +1279,8 @@
    "n90": 2
   },
   "notion": {
-   "m30": 1078,
-   "m90": 1078,
+   "m30": 1088,
+   "m90": 1088,
    "n30": 3,
    "n90": 3
   },
@@ -1315,8 +1303,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 31078,
-   "m90": 31078,
+   "m30": 31427,
+   "m90": 31427,
    "n30": 2,
    "n90": 2
   },
@@ -1333,8 +1321,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 1643,
-   "m90": 1643,
+   "m30": 1992,
+   "m90": 1992,
    "n30": 1,
    "n90": 1
   },
@@ -1363,14 +1351,14 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 522,
-   "m90": 522,
+   "m30": 871,
+   "m90": 871,
    "n30": 1,
    "n90": 1
   },
   "wise": {
-   "m30": 30848,
-   "m90": 30848,
+   "m30": 31197,
+   "m90": 31197,
    "n30": 1,
    "n90": 1
   },
