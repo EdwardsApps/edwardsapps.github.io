@@ -832,6 +832,13 @@
    "started": "2026-12-11T12:19:44Z",
    "svc": "chatgpt",
    "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-12T00:01:00Z",
+   "svc": "zoom",
+   "title": "Service Degradation Affecting Zoom Clinical Notes in United States"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
