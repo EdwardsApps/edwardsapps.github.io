@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-12T00:55:54Z",
+ "attempted_at": "2026-12-12T11:40:17Z",
  "banners": [],
- "checked_at": "2026-12-12T00:55:54Z",
+ "checked_at": "2026-12-12T11:40:17Z",
  "counts": {
   "major": 1,
-  "minor": 4,
-  "ok": 71,
+  "minor": 3,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-12T01:06:07Z",
    "level": "minor",
    "started": "2026-12-12T00:01:00Z",
    "svc": "zoom",
@@ -486,7 +486,9 @@
    "items": [],
    "level": "ok",
    "name": "Box",
-   "notes": [],
+   "notes": [
+    "Planned maintenance under way: Box Forms Scheduled Maintence"
+   ],
    "source": "official"
   },
   "calendly": {
@@ -958,7 +960,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "4 smaller notices on their status page that should not affect most people."
+    "5 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1034,20 +1036,12 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [
-    {
-     "detail": "The service degradation with Zoom Clinical Notes has been successfully resolved. Our team will continue to monitor the situation closely and keep you informed of any further developments.",
-     "started": "2026-12-12T00:01:00Z",
-     "title": "Service Degradation Affecting Zoom Clinical Notes in United States",
-     "url": "https://stspg.io/msv0jnr2p56g"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Zoom",
    "notes": [
-    "Planned maintenance under way: Zoom Support Maintenance: December 11, 2026"
+    "Planned maintenance under way: Network Maintenance in SJC Data Center: December 11, 2026"
    ],
-   "since": "2026-12-12T00:01:00Z",
    "source": "official"
   }
  },
@@ -1257,8 +1251,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 33732,
-   "m90": 33732,
+   "m30": 34377,
+   "m90": 34377,
    "n30": 1,
    "n90": 1
   },
@@ -1317,8 +1311,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 32318,
-   "m90": 32318,
+   "m30": 32962,
+   "m90": 32962,
    "n30": 2,
    "n90": 2
   },
@@ -1335,8 +1329,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 2883,
-   "m90": 2883,
+   "m30": 3527,
+   "m90": 3527,
    "n30": 1,
    "n90": 1
   },
@@ -1371,20 +1365,20 @@
    "n90": 1
   },
   "wise": {
-   "m30": 32088,
-   "m90": 32088,
+   "m30": 32732,
+   "m90": 32732,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 20267,
+   "m30": 20158,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 4094,
-   "m90": 4094,
+   "m30": 4105,
+   "m90": 4105,
    "n30": 11,
    "n90": 11
   }
