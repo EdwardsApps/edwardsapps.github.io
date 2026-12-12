@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-12T11:40:17Z",
+ "attempted_at": "2026-12-12T11:50:31Z",
  "banners": [],
- "checked_at": "2026-12-12T11:40:17Z",
+ "checked_at": "2026-12-12T11:50:31Z",
  "counts": {
-  "major": 1,
+  "major": 2,
   "minor": 3,
-  "ok": 72,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-12T11:47:29Z",
+   "svc": "sumup",
+   "title": "Business account screen page can't be opened"
+  },
   {
    "ended": "2026-12-12T01:06:07Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-01T12:45:29Z",
    "svc": "zoom",
    "title": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China"
-  },
-  {
-   "ended": "2026-12-01T08:12:26Z",
-   "level": "minor",
-   "started": "2026-12-01T07:24:57Z",
-   "svc": "zoom",
-   "title": "Service Degradation Affecting Meeting AI Summary in EU Region"
   }
  ],
  "services": {
@@ -921,10 +921,18 @@
    "source": "probe"
   },
   "sumup": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Some customers are unable to load the Business Account screen in the iOS app. We’re investigating the issue now.",
+     "started": "2026-12-12T11:47:29Z",
+     "title": "Business account screen page can't be opened",
+     "url": "https://status.sumup.com"
+    }
+   ],
+   "level": "major",
    "name": "SumUp",
    "notes": [],
+   "since": "2026-12-12T11:47:29Z",
    "source": "official"
   },
   "telegram": {
@@ -1251,8 +1259,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 34377,
-   "m90": 34377,
+   "m30": 34387,
+   "m90": 34387,
    "n30": 1,
    "n90": 1
   },
@@ -1311,8 +1319,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 32962,
-   "m90": 32962,
+   "m30": 32973,
+   "m90": 32973,
    "n30": 2,
    "n90": 2
   },
@@ -1329,8 +1337,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 3527,
-   "m90": 3527,
+   "m30": 3538,
+   "m90": 3538,
    "n30": 1,
    "n90": 1
   },
@@ -1341,10 +1349,10 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 539,
-   "m90": 539,
-   "n30": 4,
-   "n90": 4
+   "m30": 542,
+   "m90": 542,
+   "n30": 5,
+   "n90": 5
   },
   "trello": {
    "m30": 284,
@@ -1365,13 +1373,13 @@
    "n90": 1
   },
   "wise": {
-   "m30": 32732,
-   "m90": 32732,
+   "m30": 32743,
+   "m90": 32743,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 20158,
+   "m30": 20148,
    "m90": 20267,
    "n30": 3,
    "n90": 3

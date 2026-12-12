@@ -839,6 +839,13 @@
    "started": "2026-12-12T00:01:00Z",
    "svc": "zoom",
    "title": "Service Degradation Affecting Zoom Clinical Notes in United States"
+  },
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-12T11:47:29Z",
+   "svc": "sumup",
+   "title": "Business account screen page can't be opened"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
