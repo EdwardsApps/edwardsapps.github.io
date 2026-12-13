@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-13T21:36:27Z",
+ "attempted_at": "2026-12-14T04:25:41Z",
  "banners": [],
- "checked_at": "2026-12-13T21:36:27Z",
+ "checked_at": "2026-12-14T04:25:41Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-13T21:43:07Z",
+   "svc": "chatgpt",
+   "title": "Elevated error rates in ChatGPT, Codex"
+  },
   {
    "ended": "2026-12-13T21:06:16Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-01T18:47:17Z",
    "svc": "github",
    "title": "Intermittent Issues with Release Downloads"
-  },
-  {
-   "ended": "2026-12-01T19:09:41Z",
-   "level": "minor",
-   "started": "2026-12-01T18:08:38Z",
-   "svc": "chatgpt",
-   "title": "Degarded performance with Dots and Chat"
   }
  ],
  "services": {
@@ -464,7 +464,7 @@
   "azure": {
    "items": [
     {
-     "detail": "What happened Starting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in storage resources becoming unavailable and causing…",
+     "detail": "Current Status Over 99.99% of impacted VMs reported as recovered. Azure Database for PostgreSQL and MySQL have recovered, while Cosmos DB has recovered from the underlying storage impact. SQL DB is also nearing recovery from…",
      "started": "2026-12-13T18:00:00Z",
      "title": "Azure Storage experiencing issues across multiple regions",
      "url": "https://azure.status.microsoft/en-gb/status/"
@@ -493,7 +493,7 @@
   "box": {
    "items": [
     {
-     "detail": "Box for Microsoft Office continues to face degraded performance, while remediation is in process. We will provide more information as soon as it is available.",
+     "detail": "Remediation steps have been implemented for the Box for Microsoft Office desktop integration, and we are seeing improvement. We are continuing to monitor the service closely and will provide another update as soon as more information…",
      "started": "2026-12-13T17:49:29Z",
      "title": "[Medium] Issues with Box for Office",
      "url": "https://stspg.io/g5bs1jm2bwls"
@@ -521,10 +521,18 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+     "started": "2026-12-13T21:43:07Z",
+     "title": "Elevated error rates in ChatGPT, Codex",
+     "url": "https://status.openai.com"
+    }
+   ],
+   "level": "minor",
    "name": "ChatGPT (OpenAI)",
    "notes": [],
+   "since": "2026-12-13T21:43:07Z",
    "source": "official"
   },
   "claude": {
@@ -899,15 +907,15 @@
   "square": {
    "items": [
     {
-     "detail": "We are experiencing degraded performance with Instant Transfers to certain debit cards in Canada. Your business operations are our top priority, and we're working with our partners to resolve this issue. You can use a standard…",
-     "started": "2026-12-11T15:17:06Z",
-     "title": "Instant Transfers Disruption",
+     "detail": "We’re continuing to work with our third-party partner on an issue affecting Square Credit Card. Card purchases continue to process as normal. Impacted sellers can now view their recent Square Credit Card transactions and payments in…",
+     "started": "2026-12-10T22:50:31Z",
+     "title": "Square Credit Card Disruption",
      "url": "https://www.issquareup.com"
     },
     {
-     "detail": "We're aware of an issue with a third-party partner that is affecting Square Credit Card. The Square Credit Card section of Seller Dashboard is currently unavailable, so impacted sellers can't view their Square Credit Card balances…",
-     "started": "2026-12-10T22:50:31Z",
-     "title": "Square Credit Card Disruption",
+     "detail": "We are experiencing degraded performance with Instant Transfers to certain debit cards in Canada. Your business operations are our top priority, and we're working with our partners to resolve this issue. You can use a standard…",
+     "started": "2026-12-11T15:17:06Z",
+     "title": "Instant Transfers Disruption",
      "url": "https://www.issquareup.com"
     },
     {
@@ -1182,14 +1190,14 @@
    "n90": 1
   },
   "azure": {
-   "m30": 158,
-   "m90": 158,
+   "m30": 568,
+   "m90": 568,
    "n30": 1,
    "n90": 1
   },
   "box": {
-   "m30": 284,
-   "m90": 284,
+   "m30": 694,
+   "m90": 694,
    "n30": 2,
    "n90": 2
   },
@@ -1200,10 +1208,10 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 5863,
-   "m90": 5863,
-   "n30": 15,
-   "n90": 15
+   "m30": 6265,
+   "m90": 6265,
+   "n30": 16,
+   "n90": 16
   },
   "claude": {
    "m30": 13762,
@@ -1272,8 +1280,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 36413,
-   "m90": 36413,
+   "m30": 36822,
+   "m90": 36822,
    "n30": 1,
    "n90": 1
   },
@@ -1332,8 +1340,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 34999,
-   "m90": 34999,
+   "m30": 35408,
+   "m90": 35408,
    "n30": 2,
    "n90": 2
   },
@@ -1350,8 +1358,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 5563,
-   "m90": 5563,
+   "m30": 5973,
+   "m90": 5973,
    "n30": 1,
    "n90": 1
   },
@@ -1386,13 +1394,13 @@
    "n90": 1
   },
   "wise": {
-   "m30": 34769,
-   "m90": 34769,
+   "m30": 35178,
+   "m90": 35178,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 18122,
+   "m30": 17713,
    "m90": 20267,
    "n30": 3,
    "n90": 3

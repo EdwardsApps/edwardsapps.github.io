@@ -867,6 +867,13 @@
    "started": "2026-12-13T19:13:26Z",
    "svc": "github",
    "title": "Incident with Webhooks"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-13T21:43:07Z",
+   "svc": "chatgpt",
+   "title": "Elevated error rates in ChatGPT, Codex"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
