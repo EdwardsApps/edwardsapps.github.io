@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-13T20:54:09Z",
+ "attempted_at": "2026-12-13T21:36:27Z",
  "banners": [],
- "checked_at": "2026-12-13T20:54:09Z",
+ "checked_at": "2026-12-13T21:36:27Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-13T21:06:16Z",
    "level": "minor",
    "started": "2026-12-13T19:13:26Z",
    "svc": "github",
@@ -464,7 +464,7 @@
   "azure": {
    "items": [
     {
-     "detail": "Azure Storage Service Disruption Across Multiple Regions What happened Starting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting…",
+     "detail": "What happened Starting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in storage resources becoming unavailable and causing…",
      "started": "2026-12-13T18:00:00Z",
      "title": "Azure Storage experiencing issues across multiple regions",
      "url": "https://azure.status.microsoft/en-gb/status/"
@@ -609,18 +609,10 @@
    "source": "official"
   },
   "github": {
-   "items": [
-    {
-     "detail": "We have performed a system failover which has mitigated the degradation affecting Webhooks, and are monitoring for any residual impact or regressions.",
-     "started": "2026-12-13T19:13:26Z",
-     "title": "Incident with Webhooks",
-     "url": "https://stspg.io/33nzwkgs8tkx"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "GitHub",
    "notes": [],
-   "since": "2026-12-13T19:13:26Z",
    "source": "official"
   },
   "gocardless": {
@@ -1190,14 +1182,14 @@
    "n90": 1
   },
   "azure": {
-   "m30": 116,
-   "m90": 116,
+   "m30": 158,
+   "m90": 158,
    "n30": 1,
    "n90": 1
   },
   "box": {
-   "m30": 242,
-   "m90": 242,
+   "m30": 284,
+   "m90": 284,
    "n30": 2,
    "n90": 2
   },
@@ -1250,8 +1242,8 @@
    "n90": 3
   },
   "github": {
-   "m30": 1410,
-   "m90": 1410,
+   "m30": 1422,
+   "m90": 1422,
    "n30": 20,
    "n90": 20
   },
@@ -1280,8 +1272,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 36371,
-   "m90": 36371,
+   "m30": 36413,
+   "m90": 36413,
    "n30": 1,
    "n90": 1
   },
@@ -1340,8 +1332,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 34956,
-   "m90": 34956,
+   "m30": 34999,
+   "m90": 34999,
    "n30": 2,
    "n90": 2
   },
@@ -1358,8 +1350,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 5521,
-   "m90": 5521,
+   "m30": 5563,
+   "m90": 5563,
    "n30": 1,
    "n90": 1
   },
@@ -1394,13 +1386,13 @@
    "n90": 1
   },
   "wise": {
-   "m30": 34726,
-   "m90": 34726,
+   "m30": 34769,
+   "m90": 34769,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 18164,
+   "m30": 18122,
    "m90": 20267,
    "n30": 3,
    "n90": 3
