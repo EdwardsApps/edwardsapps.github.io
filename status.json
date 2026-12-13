@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-13T17:40:01Z",
+ "attempted_at": "2026-12-13T18:51:52Z",
  "banners": [],
- "checked_at": "2026-12-13T17:40:01Z",
+ "checked_at": "2026-12-13T18:51:52Z",
  "counts": {
   "major": 1,
-  "minor": 3,
-  "ok": 72,
+  "minor": 4,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-13T17:49:29Z",
+   "svc": "box",
+   "title": "[Medium] Issues with Box for Office"
+  },
   {
    "ended": "2026-12-12T14:54:41Z",
    "level": "major",
@@ -421,13 +428,6 @@
    "started": "2026-12-01T14:43:33Z",
    "svc": "chatgpt",
    "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption"
-  },
-  {
-   "ended": "2026-12-03T01:06:15Z",
-   "level": "minor",
-   "started": "2026-12-01T12:45:29Z",
-   "svc": "zoom",
-   "title": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China"
   }
  ],
  "services": {
@@ -483,10 +483,19 @@
    "source": "probe"
   },
   "box": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Box continues remediation efforts to restore full functionality to Box for Microsoft Office integrations, including for desktop, iOS, and Android. Box for Microsoft Office for web remains unaffected. We are in touch with the Microsoft…",
+     "started": "2026-12-13T17:49:29Z",
+     "title": "[Medium] Issues with Box for Office",
+     "url": "https://stspg.io/g5bs1jm2bwls"
+    }
+   ],
+   "level": "minor",
+   "link": "Microsoft",
    "name": "Box",
    "notes": [],
+   "since": "2026-12-13T17:49:29Z",
    "source": "official"
   },
   "calendly": {
@@ -1165,10 +1174,10 @@
    "n90": 1
   },
   "box": {
-   "m30": 58,
-   "m90": 58,
-   "n30": 1,
-   "n90": 1
+   "m30": 120,
+   "m90": 120,
+   "n30": 2,
+   "n90": 2
   },
   "canva": {
    "m30": 33,
@@ -1249,8 +1258,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 36176,
-   "m90": 36176,
+   "m30": 36248,
+   "m90": 36248,
    "n30": 1,
    "n90": 1
   },
@@ -1309,8 +1318,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 34762,
-   "m90": 34762,
+   "m30": 34834,
+   "m90": 34834,
    "n30": 2,
    "n90": 2
   },
@@ -1327,8 +1336,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 5327,
-   "m90": 5327,
+   "m30": 5399,
+   "m90": 5399,
    "n30": 1,
    "n90": 1
   },
@@ -1363,13 +1372,13 @@
    "n90": 1
   },
   "wise": {
-   "m30": 34532,
-   "m90": 34532,
+   "m30": 34604,
+   "m90": 34604,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 18358,
+   "m30": 18287,
    "m90": 20267,
    "n30": 3,
    "n90": 3
