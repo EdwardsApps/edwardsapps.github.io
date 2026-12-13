@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-13T19:12:02Z",
+ "attempted_at": "2026-12-13T20:54:09Z",
  "banners": [],
- "checked_at": "2026-12-13T19:12:02Z",
+ "checked_at": "2026-12-13T20:54:09Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-13T19:13:26Z",
+   "svc": "github",
+   "title": "Incident with Webhooks"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-01T18:08:38Z",
    "svc": "chatgpt",
    "title": "Degarded performance with Dots and Chat"
-  },
-  {
-   "ended": "2026-12-01T17:06:33Z",
-   "level": "minor",
-   "started": "2026-12-01T16:18:02Z",
-   "svc": "github",
-   "title": "Temporary degradation of Copilot Connectors (Preview)"
   }
  ],
  "services": {
@@ -464,7 +464,7 @@
   "azure": {
    "items": [
     {
-     "detail": "We're aware of reports of customers experiencing issues accessing the Azure Storage that we're actively investigating. More information will be provided as it is known.",
+     "detail": "Azure Storage Service Disruption Across Multiple Regions What happened Starting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting…",
      "started": "2026-12-13T18:00:00Z",
      "title": "Azure Storage experiencing issues across multiple regions",
      "url": "https://azure.status.microsoft/en-gb/status/"
@@ -493,7 +493,7 @@
   "box": {
    "items": [
     {
-     "detail": "Box continues remediation efforts to restore full functionality to Box for Microsoft Office integrations, including for desktop, iOS, and Android. Box for Microsoft Office for web remains unaffected. We are in touch with the Microsoft…",
+     "detail": "Box for Microsoft Office continues to face degraded performance, while remediation is in process. We will provide more information as soon as it is available.",
      "started": "2026-12-13T17:49:29Z",
      "title": "[Medium] Issues with Box for Office",
      "url": "https://stspg.io/g5bs1jm2bwls"
@@ -609,10 +609,18 @@
    "source": "official"
   },
   "github": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We have performed a system failover which has mitigated the degradation affecting Webhooks, and are monitoring for any residual impact or regressions.",
+     "started": "2026-12-13T19:13:26Z",
+     "title": "Incident with Webhooks",
+     "url": "https://stspg.io/33nzwkgs8tkx"
+    }
+   ],
+   "level": "minor",
    "name": "GitHub",
    "notes": [],
+   "since": "2026-12-13T19:13:26Z",
    "source": "official"
   },
   "gocardless": {
@@ -977,7 +985,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "4 smaller notices on their status page that should not affect most people."
+    "5 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1182,14 +1190,14 @@
    "n90": 1
   },
   "azure": {
-   "m30": 14,
-   "m90": 14,
+   "m30": 116,
+   "m90": 116,
    "n30": 1,
    "n90": 1
   },
   "box": {
-   "m30": 140,
-   "m90": 140,
+   "m30": 242,
+   "m90": 242,
    "n30": 2,
    "n90": 2
   },
@@ -1242,10 +1250,10 @@
    "n90": 3
   },
   "github": {
-   "m30": 1310,
-   "m90": 1310,
-   "n30": 19,
-   "n90": 19
+   "m30": 1410,
+   "m90": 1410,
+   "n30": 20,
+   "n90": 20
   },
   "gocardless": {
    "m30": 196,
@@ -1272,8 +1280,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 36268,
-   "m90": 36268,
+   "m30": 36371,
+   "m90": 36371,
    "n30": 1,
    "n90": 1
   },
@@ -1332,8 +1340,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 34854,
-   "m90": 34854,
+   "m30": 34956,
+   "m90": 34956,
    "n30": 2,
    "n90": 2
   },
@@ -1350,8 +1358,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 5419,
-   "m90": 5419,
+   "m30": 5521,
+   "m90": 5521,
    "n30": 1,
    "n90": 1
   },
@@ -1386,13 +1394,13 @@
    "n90": 1
   },
   "wise": {
-   "m30": 34624,
-   "m90": 34624,
+   "m30": 34726,
+   "m90": 34726,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 18266,
+   "m30": 18164,
    "m90": 20267,
    "n30": 3,
    "n90": 3
