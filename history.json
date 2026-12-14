@@ -951,6 +951,13 @@
    "started": "2026-12-14T15:40:19Z",
    "svc": "godaddy",
    "title": "Support Services Degraded"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-14T23:26:17Z",
+   "svc": "chatgpt",
+   "title": "Delays opening and sharing files in ChatGPT"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
