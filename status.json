@@ -1,17 +1,11 @@
 {
- "attempted_at": "2026-12-14T17:23:28Z",
- "banners": [
-  {
-   "kind": "mass",
-   "svc": "",
-   "text": "12 services are reporting problems at once. When that happens the cause is usually one shared provider behind them rather than each service separately."
-  }
- ],
- "checked_at": "2026-12-14T17:23:28Z",
+ "attempted_at": "2026-12-14T17:33:44Z",
+ "banners": [],
+ "checked_at": "2026-12-14T17:33:44Z",
  "counts": {
   "major": 1,
-  "minor": 11,
-  "ok": 64,
+  "minor": 9,
+  "ok": 66,
   "unknown": 0
  },
  "recent": [
@@ -37,7 +31,7 @@
    "title": "Microsoft 365 for business: Service degradation"
   },
   {
-   "ended": "",
+   "ended": "2026-12-14T17:33:44Z",
    "level": "minor",
    "started": "2026-12-14T14:33:56Z",
    "svc": "azure",
@@ -93,7 +87,7 @@
    "title": "WhatsApp Business Platform: high disruptions"
   },
   {
-   "ended": "",
+   "ended": "2026-12-14T17:33:44Z",
    "level": "minor",
    "started": "2026-12-13T21:43:07Z",
    "svc": "chatgpt",
@@ -468,18 +462,10 @@
    "source": "official"
   },
   "azure": {
-   "items": [
-    {
-     "detail": "We are observing signs of recovery for the issue affecting Azure DNS, with improvements in DNS resolution success rates. Some customers may continue to experience intermittent DNS resolution failures and connectivity issues with dependent…",
-     "started": "2026-12-14T15:46:22Z",
-     "title": "Active- Azure DNS",
-     "url": "https://azure.status.microsoft/en-gb/status/"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Microsoft Azure",
    "notes": [],
-   "since": "2026-12-14T14:33:56Z",
    "source": "official"
   },
   "base44": {
@@ -518,18 +504,10 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [
-    {
-     "detail": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-     "started": "2026-12-13T21:43:07Z",
-     "title": "Elevated error rates in ChatGPT, Codex",
-     "url": "https://status.openai.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "ChatGPT (OpenAI)",
    "notes": [],
-   "since": "2026-12-13T21:43:07Z",
    "source": "official"
   },
   "claude": {
@@ -1233,8 +1211,8 @@
    "n90": 1
   },
   "azure": {
-   "m30": 747,
-   "m90": 747,
+   "m30": 757,
+   "m90": 757,
    "n30": 2,
    "n90": 2
   },
@@ -1257,8 +1235,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 7043,
-   "m90": 7043,
+   "m30": 7053,
+   "m90": 7053,
    "n30": 16,
    "n90": 16
   },
@@ -1287,8 +1265,8 @@
    "n90": 3
   },
   "discord": {
-   "m30": 152,
-   "m90": 152,
+   "m30": 162,
+   "m90": 162,
    "n30": 3,
    "n90": 3
   },
@@ -1317,8 +1295,8 @@
    "n90": 1
   },
   "godaddy": {
-   "m30": 266,
-   "m90": 266,
+   "m30": 276,
+   "m90": 276,
    "n30": 4,
    "n90": 4
   },
@@ -1335,8 +1313,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 37600,
-   "m90": 37600,
+   "m30": 37610,
+   "m90": 37610,
    "n30": 1,
    "n90": 1
   },
@@ -1347,8 +1325,8 @@
    "n90": 1
   },
   "microsoft365": {
-   "m30": 4579,
-   "m90": 4579,
+   "m30": 4589,
+   "m90": 4589,
    "n30": 3,
    "n90": 3
   },
@@ -1371,8 +1349,8 @@
    "n90": 2
   },
   "notion": {
-   "m30": 1545,
-   "m90": 1545,
+   "m30": 1555,
+   "m90": 1555,
    "n30": 4,
    "n90": 4
   },
@@ -1395,8 +1373,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 36186,
-   "m90": 36186,
+   "m30": 36196,
+   "m90": 36196,
    "n30": 2,
    "n90": 2
   },
@@ -1413,8 +1391,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 6750,
-   "m90": 6750,
+   "m30": 6761,
+   "m90": 6761,
    "n30": 1,
    "n90": 1
   },
@@ -1443,26 +1421,26 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 1597,
-   "m90": 1597,
+   "m30": 1607,
+   "m90": 1607,
    "n30": 2,
    "n90": 2
   },
   "wise": {
-   "m30": 35956,
-   "m90": 35956,
+   "m30": 35966,
+   "m90": 35966,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 16935,
+   "m30": 16925,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 4632,
-   "m90": 4632,
+   "m30": 4642,
+   "m90": 4642,
    "n30": 13,
    "n90": 13
   }

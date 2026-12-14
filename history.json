@@ -869,7 +869,7 @@
    "title": "Incident with Webhooks"
   },
   {
-   "ended": "",
+   "ended": "2026-12-14T17:33:44Z",
    "level": "minor",
    "started": "2026-12-13T21:43:07Z",
    "svc": "chatgpt",
@@ -925,7 +925,7 @@
    "title": "Affected: Tax Calculation Service"
   },
   {
-   "ended": "",
+   "ended": "2026-12-14T17:33:44Z",
    "level": "minor",
    "started": "2026-12-14T14:33:56Z",
    "svc": "azure",
