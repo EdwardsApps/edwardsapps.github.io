@@ -946,7 +946,7 @@
    "title": "Affected: Tax Calculation Service"
   },
   {
-   "ended": "",
+   "ended": "2026-12-14T20:06:52Z",
    "level": "minor",
    "started": "2026-12-14T15:40:19Z",
    "svc": "godaddy",

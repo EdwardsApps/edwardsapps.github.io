@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-14T19:57:17Z",
+ "attempted_at": "2026-12-14T20:58:30Z",
  "banners": [],
- "checked_at": "2026-12-14T19:57:17Z",
+ "checked_at": "2026-12-14T20:58:30Z",
  "counts": {
   "major": 1,
-  "minor": 8,
-  "ok": 67,
+  "minor": 7,
+  "ok": 68,
   "unknown": 0
  },
  "recent": [
@@ -17,7 +17,7 @@
    "title": "Affected: Tax Calculation Service"
   },
   {
-   "ended": "",
+   "ended": "2026-12-14T20:06:52Z",
    "level": "minor",
    "started": "2026-12-14T15:40:19Z",
    "svc": "godaddy",
@@ -612,18 +612,10 @@
    "source": "official"
   },
   "godaddy": {
-   "items": [
-    {
-     "detail": "Phone and messaging support is currently degraded. We are working to resolve this as soon as possible. Thank you for your patience.",
-     "started": "2026-12-14T15:40:19Z",
-     "title": "Support Services Degraded",
-     "url": "https://stspg.io/tgg1tgw5dxnv"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "GoDaddy",
    "notes": [],
-   "since": "2026-12-14T15:40:19Z",
    "source": "official"
   },
   "google-cloud": {
@@ -970,7 +962,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "5 smaller notices on their status page that should not affect most people."
+    "6 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1245,8 +1237,8 @@
    "n90": 3
   },
   "discord": {
-   "m30": 306,
-   "m90": 306,
+   "m30": 367,
+   "m90": 367,
    "n30": 3,
    "n90": 3
   },
@@ -1275,8 +1267,8 @@
    "n90": 1
   },
   "godaddy": {
-   "m30": 419,
-   "m90": 419,
+   "m30": 429,
+   "m90": 429,
    "n30": 4,
    "n90": 4
   },
@@ -1293,8 +1285,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 37754,
-   "m90": 37754,
+   "m30": 37815,
+   "m90": 37815,
    "n30": 1,
    "n90": 1
   },
@@ -1329,8 +1321,8 @@
    "n90": 2
   },
   "notion": {
-   "m30": 1699,
-   "m90": 1699,
+   "m30": 1760,
+   "m90": 1760,
    "n30": 4,
    "n90": 4
   },
@@ -1353,8 +1345,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 36339,
-   "m90": 36339,
+   "m30": 36401,
+   "m90": 36401,
    "n30": 2,
    "n90": 2
   },
@@ -1371,8 +1363,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 6904,
-   "m90": 6904,
+   "m30": 6965,
+   "m90": 6965,
    "n30": 1,
    "n90": 1
   },
@@ -1401,26 +1393,26 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 1751,
-   "m90": 1751,
+   "m30": 1812,
+   "m90": 1812,
    "n30": 2,
    "n90": 2
   },
   "wise": {
-   "m30": 36109,
-   "m90": 36109,
+   "m30": 36171,
+   "m90": 36171,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 16781,
+   "m30": 16720,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 4786,
-   "m90": 4786,
+   "m30": 4847,
+   "m90": 4847,
    "n30": 13,
    "n90": 13
   }
