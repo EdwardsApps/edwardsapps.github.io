@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-14T04:46:13Z",
+ "attempted_at": "2026-12-14T05:16:51Z",
  "banners": [],
- "checked_at": "2026-12-14T04:46:13Z",
+ "checked_at": "2026-12-14T05:16:51Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 4,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
@@ -31,7 +31,7 @@
    "title": "Azure Storage experiencing issues across multiple regions"
   },
   {
-   "ended": "",
+   "ended": "2026-12-14T04:56:26Z",
    "level": "minor",
    "started": "2026-12-13T17:49:29Z",
    "svc": "box",
@@ -483,19 +483,10 @@
    "source": "probe"
   },
   "box": {
-   "items": [
-    {
-     "detail": "Remediation steps have been implemented for the Box for Microsoft Office desktop integration, and we are seeing improvement. We are continuing to monitor the service closely and will provide another update as soon as more information…",
-     "started": "2026-12-13T17:49:29Z",
-     "title": "[Medium] Issues with Box for Office",
-     "url": "https://stspg.io/g5bs1jm2bwls"
-    }
-   ],
-   "level": "minor",
-   "link": "Microsoft",
+   "items": [],
+   "level": "ok",
    "name": "Box",
    "notes": [],
-   "since": "2026-12-13T17:49:29Z",
    "source": "official"
   },
   "calendly": {
@@ -1188,8 +1179,8 @@
    "n90": 1
   },
   "box": {
-   "m30": 714,
-   "m90": 714,
+   "m30": 724,
+   "m90": 724,
    "n30": 2,
    "n90": 2
   },
@@ -1200,8 +1191,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 6286,
-   "m90": 6286,
+   "m30": 6316,
+   "m90": 6316,
    "n30": 16,
    "n90": 16
   },
@@ -1272,8 +1263,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 36843,
-   "m90": 36843,
+   "m30": 36873,
+   "m90": 36873,
    "n30": 1,
    "n90": 1
   },
@@ -1332,8 +1323,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 35428,
-   "m90": 35428,
+   "m30": 35459,
+   "m90": 35459,
    "n30": 2,
    "n90": 2
   },
@@ -1350,8 +1341,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 5993,
-   "m90": 5993,
+   "m30": 6024,
+   "m90": 6024,
    "n30": 1,
    "n90": 1
   },
@@ -1386,13 +1377,13 @@
    "n90": 1
   },
   "wise": {
-   "m30": 35198,
-   "m90": 35198,
+   "m30": 35229,
+   "m90": 35229,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 17692,
+   "m30": 17662,
    "m90": 20267,
    "n30": 3,
    "n90": 3
