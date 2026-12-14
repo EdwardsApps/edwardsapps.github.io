@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-14T20:58:30Z",
+ "attempted_at": "2026-12-14T23:21:46Z",
  "banners": [],
- "checked_at": "2026-12-14T20:58:30Z",
+ "checked_at": "2026-12-14T23:21:46Z",
  "counts": {
   "major": 1,
-  "minor": 7,
-  "ok": 68,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-14T21:08:44Z",
    "level": "minor",
    "started": "2026-12-14T15:41:04Z",
    "svc": "discord",
@@ -541,18 +541,10 @@
    "source": "official"
   },
   "discord": {
-   "items": [
-    {
-     "detail": "",
-     "started": "",
-     "title": "Affected: Tax Calculation Service",
-     "url": "https://discordstatus.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Discord",
    "notes": [],
-   "since": "2026-12-14T15:41:04Z",
    "source": "official"
   },
   "dropbox": {
@@ -742,7 +734,8 @@
    "level": "ok",
    "name": "Microsoft 365",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "monday": {
    "items": [],
@@ -890,15 +883,15 @@
   "square": {
    "items": [
     {
-     "detail": "We're continuing to work on an issue where some Square Loyalty and Gift Card passes in Apple Wallet may show outdated points or gift card balances. Points and gift card balances remain accurate in Square and will be applied correctly at…",
-     "started": "2026-12-10T00:52:31Z",
-     "title": "Multiple Services Disruption",
+     "detail": "We’re continuing to work with our third-party partner on an issue affecting Square Credit Card. Card purchases continue to process as normal. Last night, we restored the ability for sellers to view their balances and recent Square Credit…",
+     "started": "2026-12-10T22:50:31Z",
+     "title": "Square Credit Card Disruption",
      "url": "https://www.issquareup.com"
     },
     {
-     "detail": "We’re continuing to work with our third-party partner on an issue affecting Square Credit Card. Card purchases continue to process as normal. Impacted sellers can now view their recent Square Credit Card transactions and payments in…",
-     "started": "2026-12-10T22:50:31Z",
-     "title": "Square Credit Card Disruption",
+     "detail": "We're continuing to work on an issue where some Square Loyalty and Gift Card passes in Apple Wallet may show outdated points or gift card balances. Points and gift card balances remain accurate in Square and will be applied correctly at…",
+     "started": "2026-12-10T00:52:31Z",
+     "title": "Multiple Services Disruption",
      "url": "https://www.issquareup.com"
     }
    ],
@@ -1116,7 +1109,10 @@
   "messenger": {
    "fails": 0
   },
-  "microsoft365": {},
+  "microsoft365": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "monday": {},
   "monzo": {},
   "netflix": {
@@ -1237,8 +1233,8 @@
    "n90": 3
   },
   "discord": {
-   "m30": 367,
-   "m90": 367,
+   "m30": 377,
+   "m90": 377,
    "n30": 3,
    "n90": 3
   },
@@ -1285,8 +1281,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 37815,
-   "m90": 37815,
+   "m30": 37958,
+   "m90": 37958,
    "n30": 1,
    "n90": 1
   },
@@ -1321,8 +1317,8 @@
    "n90": 2
   },
   "notion": {
-   "m30": 1760,
-   "m90": 1760,
+   "m30": 1903,
+   "m90": 1903,
    "n30": 4,
    "n90": 4
   },
@@ -1345,8 +1341,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 36401,
-   "m90": 36401,
+   "m30": 36544,
+   "m90": 36544,
    "n30": 2,
    "n90": 2
   },
@@ -1363,8 +1359,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 6965,
-   "m90": 6965,
+   "m30": 7109,
+   "m90": 7109,
    "n30": 1,
    "n90": 1
   },
@@ -1393,26 +1389,26 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 1812,
-   "m90": 1812,
+   "m30": 1955,
+   "m90": 1955,
    "n30": 2,
    "n90": 2
   },
   "wise": {
-   "m30": 36171,
-   "m90": 36171,
+   "m30": 36314,
+   "m90": 36314,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 16720,
+   "m30": 16577,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 4847,
-   "m90": 4847,
+   "m30": 4990,
+   "m90": 4990,
    "n30": 13,
    "n90": 13
   }
