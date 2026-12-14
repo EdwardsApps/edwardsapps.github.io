@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-14T17:33:44Z",
+ "attempted_at": "2026-12-14T19:57:17Z",
  "banners": [],
- "checked_at": "2026-12-14T17:33:44Z",
+ "checked_at": "2026-12-14T19:57:17Z",
  "counts": {
   "major": 1,
-  "minor": 9,
-  "ok": 66,
+  "minor": 8,
+  "ok": 67,
   "unknown": 0
  },
  "recent": [
@@ -24,7 +24,7 @@
    "title": "Support Services Degraded"
   },
   {
-   "ended": "",
+   "ended": "2026-12-14T17:43:59Z",
    "level": "minor",
    "started": "2026-12-14T15:00:01Z",
    "svc": "microsoft365",
@@ -614,12 +614,6 @@
   "godaddy": {
    "items": [
     {
-     "detail": "We are currently investigating an issue affecting the SSL Dashboard. We are working to resolve this as quickly as possible. Thank you for your patience.",
-     "started": "2026-12-14T15:53:48Z",
-     "title": "SSL Dashboard Degraded",
-     "url": "https://stspg.io/hcm1w5p3vf2q"
-    },
-    {
      "detail": "Phone and messaging support is currently degraded. We are working to resolve this as soon as possible. Thank you for your patience.",
      "started": "2026-12-14T15:40:19Z",
      "title": "Support Services Degraded",
@@ -752,18 +746,10 @@
    "source": "mixed"
   },
   "microsoft365": {
-   "items": [
-    {
-     "detail": "Some users may be unable to access multiple Microsoft 365 services",
-     "started": "",
-     "title": "Microsoft 365 for business: Service degradation",
-     "url": "https://status.cloud.microsoft/"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Microsoft 365",
    "notes": [],
-   "since": "2026-12-14T15:00:01Z",
    "source": "official"
   },
   "monday": {
@@ -912,21 +898,15 @@
   "square": {
    "items": [
     {
+     "detail": "We're continuing to work on an issue where some Square Loyalty and Gift Card passes in Apple Wallet may show outdated points or gift card balances. Points and gift card balances remain accurate in Square and will be applied correctly at…",
+     "started": "2026-12-10T00:52:31Z",
+     "title": "Multiple Services Disruption",
+     "url": "https://www.issquareup.com"
+    },
+    {
      "detail": "We’re continuing to work with our third-party partner on an issue affecting Square Credit Card. Card purchases continue to process as normal. Impacted sellers can now view their recent Square Credit Card transactions and payments in…",
      "started": "2026-12-10T22:50:31Z",
      "title": "Square Credit Card Disruption",
-     "url": "https://www.issquareup.com"
-    },
-    {
-     "detail": "We are experiencing degraded performance with Instant Transfers to certain debit cards in Canada. Your business operations are our top priority, and we're working with our partners to resolve this issue. You can use a standard…",
-     "started": "2026-12-11T15:17:06Z",
-     "title": "Instant Transfers Disruption",
-     "url": "https://www.issquareup.com"
-    },
-    {
-     "detail": "We are experiencing degraded performance with updates to Square Loyalty and Gift Card passes in Apple Wallet. Some passes may show outdated points or gift card balances. Your business operations are our top priority and our Engineering…",
-     "started": "2026-12-10T00:52:31Z",
-     "title": "Multiple Services Disruption",
      "url": "https://www.issquareup.com"
     }
    ],
@@ -990,7 +970,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "6 smaller notices on their status page that should not affect most people."
+    "5 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1265,8 +1245,8 @@
    "n90": 3
   },
   "discord": {
-   "m30": 162,
-   "m90": 162,
+   "m30": 306,
+   "m90": 306,
    "n30": 3,
    "n90": 3
   },
@@ -1295,8 +1275,8 @@
    "n90": 1
   },
   "godaddy": {
-   "m30": 276,
-   "m90": 276,
+   "m30": 419,
+   "m90": 419,
    "n30": 4,
    "n90": 4
   },
@@ -1313,8 +1293,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 37610,
-   "m90": 37610,
+   "m30": 37754,
+   "m90": 37754,
    "n30": 1,
    "n90": 1
   },
@@ -1325,8 +1305,8 @@
    "n90": 1
   },
   "microsoft365": {
-   "m30": 4589,
-   "m90": 4589,
+   "m30": 4599,
+   "m90": 4599,
    "n30": 3,
    "n90": 3
   },
@@ -1349,8 +1329,8 @@
    "n90": 2
   },
   "notion": {
-   "m30": 1555,
-   "m90": 1555,
+   "m30": 1699,
+   "m90": 1699,
    "n30": 4,
    "n90": 4
   },
@@ -1373,8 +1353,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 36196,
-   "m90": 36196,
+   "m30": 36339,
+   "m90": 36339,
    "n30": 2,
    "n90": 2
   },
@@ -1391,8 +1371,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 6761,
-   "m90": 6761,
+   "m30": 6904,
+   "m90": 6904,
    "n30": 1,
    "n90": 1
   },
@@ -1421,26 +1401,26 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 1607,
-   "m90": 1607,
+   "m30": 1751,
+   "m90": 1751,
    "n30": 2,
    "n90": 2
   },
   "wise": {
-   "m30": 35966,
-   "m90": 35966,
+   "m30": 36109,
+   "m90": 36109,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 16925,
+   "m30": 16781,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 4642,
-   "m90": 4642,
+   "m30": 4786,
+   "m90": 4786,
    "n30": 13,
    "n90": 13
   }
