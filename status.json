@@ -1,14 +1,34 @@
 {
- "attempted_at": "2026-12-14T15:30:51Z",
- "banners": [],
- "checked_at": "2026-12-14T15:30:51Z",
+ "attempted_at": "2026-12-14T17:23:28Z",
+ "banners": [
+  {
+   "kind": "mass",
+   "svc": "",
+   "text": "12 services are reporting problems at once. When that happens the cause is usually one shared provider behind them rather than each service separately."
+  }
+ ],
+ "checked_at": "2026-12-14T17:23:28Z",
  "counts": {
   "major": 1,
-  "minor": 9,
-  "ok": 66,
+  "minor": 11,
+  "ok": 64,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-14T15:41:04Z",
+   "svc": "discord",
+   "title": "Affected: Tax Calculation Service"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-14T15:40:19Z",
+   "svc": "godaddy",
+   "title": "Support Services Degraded"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -414,20 +434,6 @@
    "started": "2026-12-02T16:26:01Z",
    "svc": "github",
    "title": "Incident with Webhooks and Actions"
-  },
-  {
-   "ended": "2026-12-03T01:16:30Z",
-   "level": "minor",
-   "started": "2026-12-02T16:22:09Z",
-   "svc": "onepassword",
-   "title": "Elevated latency and timeouts on Events API"
-  },
-  {
-   "ended": "2026-12-02T12:56:49Z",
-   "level": "minor",
-   "started": "2026-12-02T12:37:44Z",
-   "svc": "github",
-   "title": "Disruption with some GitHub services"
   }
  ],
  "services": {
@@ -464,8 +470,8 @@
   "azure": {
    "items": [
     {
-     "detail": "We are investigating an issue affecting Azure DNS. Customers may experience intermittent Domain Name System (DNS) resolution failures, which can cause connectivity issues for dependent services. Further updates will be shared as they…",
-     "started": "2026-12-14T14:33:56Z",
+     "detail": "We are observing signs of recovery for the issue affecting Azure DNS, with improvements in DNS resolution success rates. Some customers may continue to experience intermittent DNS resolution failures and connectivity issues with dependent…",
+     "started": "2026-12-14T15:46:22Z",
      "title": "Active- Azure DNS",
      "url": "https://azure.status.microsoft/en-gb/status/"
     }
@@ -557,10 +563,18 @@
    "source": "official"
   },
   "discord": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "",
+     "started": "",
+     "title": "Affected: Tax Calculation Service",
+     "url": "https://discordstatus.com"
+    }
+   ],
+   "level": "minor",
    "name": "Discord",
    "notes": [],
+   "since": "2026-12-14T15:41:04Z",
    "source": "official"
   },
   "dropbox": {
@@ -620,10 +634,24 @@
    "source": "official"
   },
   "godaddy": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We are currently investigating an issue affecting the SSL Dashboard. We are working to resolve this as quickly as possible. Thank you for your patience.",
+     "started": "2026-12-14T15:53:48Z",
+     "title": "SSL Dashboard Degraded",
+     "url": "https://stspg.io/hcm1w5p3vf2q"
+    },
+    {
+     "detail": "Phone and messaging support is currently degraded. We are working to resolve this as soon as possible. Thank you for your patience.",
+     "started": "2026-12-14T15:40:19Z",
+     "title": "Support Services Degraded",
+     "url": "https://stspg.io/tgg1tgw5dxnv"
+    }
+   ],
+   "level": "minor",
    "name": "GoDaddy",
    "notes": [],
+   "since": "2026-12-14T15:40:19Z",
    "source": "official"
   },
   "google-cloud": {
@@ -848,7 +876,7 @@
   "sage": {
    "items": [
     {
-     "detail": "We have identified that customers in the UK are intermittently unable to save invoices in SBC Accounting UK and Sage Sole Trader. Customers are being presented with a “mmm…….something went wrong” error message. All other product…",
+     "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
      "started": "2026-12-14T14:02:03Z",
      "title": "Sage Business Cloud Accounting (UKI) - Degraded Performance",
      "url": "https://stspg.io/9cg39vq04l98"
@@ -858,12 +886,6 @@
      "started": "2026-12-09T19:46:15Z",
      "title": "Sage HCM (Criterion) - Operational",
      "url": "https://stspg.io/x4885k7hbvmm"
-    },
-    {
-     "detail": "We have identified an issue preventing a small subset of customers in the UK from accessing Sage 50 accounts. Customers are presented with “SBDDesktop not responding” error message when attempting to log in. We are currently investigating.",
-     "started": "2026-12-07T12:30:25Z",
-     "title": "Sage 50 Accounts - Partial Outage",
-     "url": "https://stspg.io/wb4xhxtzj05y"
     },
     {
      "detail": "We have identified an issue preventing a subset of customers in the UK from submitting VAT returns to HMRC through Sage 50 Accounts. At the HMRC login screen, affected users are receiving an \"Unhandled exception error. Value cannot be…",
@@ -990,7 +1012,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "4 smaller notices on their status page that should not affect most people."
+    "6 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1211,8 +1233,8 @@
    "n90": 1
   },
   "azure": {
-   "m30": 634,
-   "m90": 634,
+   "m30": 747,
+   "m90": 747,
    "n30": 2,
    "n90": 2
   },
@@ -1235,8 +1257,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 6930,
-   "m90": 6930,
+   "m30": 7043,
+   "m90": 7043,
    "n30": 16,
    "n90": 16
   },
@@ -1265,10 +1287,10 @@
    "n90": 3
   },
   "discord": {
-   "m30": 50,
-   "m90": 50,
-   "n30": 2,
-   "n90": 2
+   "m30": 152,
+   "m90": 152,
+   "n30": 3,
+   "n90": 3
   },
   "dropbox": {
    "m30": 513,
@@ -1295,10 +1317,10 @@
    "n90": 1
   },
   "godaddy": {
-   "m30": 163,
-   "m90": 163,
-   "n30": 3,
-   "n90": 3
+   "m30": 266,
+   "m90": 266,
+   "n30": 4,
+   "n90": 4
   },
   "govnotify": {
    "m30": 664,
@@ -1313,8 +1335,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 37487,
-   "m90": 37487,
+   "m30": 37600,
+   "m90": 37600,
    "n30": 1,
    "n90": 1
   },
@@ -1325,8 +1347,8 @@
    "n90": 1
   },
   "microsoft365": {
-   "m30": 4466,
-   "m90": 4466,
+   "m30": 4579,
+   "m90": 4579,
    "n30": 3,
    "n90": 3
   },
@@ -1349,8 +1371,8 @@
    "n90": 2
   },
   "notion": {
-   "m30": 1432,
-   "m90": 1432,
+   "m30": 1545,
+   "m90": 1545,
    "n30": 4,
    "n90": 4
   },
@@ -1373,8 +1395,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 36073,
-   "m90": 36073,
+   "m30": 36186,
+   "m90": 36186,
    "n30": 2,
    "n90": 2
   },
@@ -1391,8 +1413,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 6638,
-   "m90": 6638,
+   "m30": 6750,
+   "m90": 6750,
    "n30": 1,
    "n90": 1
   },
@@ -1421,26 +1443,26 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 1484,
-   "m90": 1484,
+   "m30": 1597,
+   "m90": 1597,
    "n30": 2,
    "n90": 2
   },
   "wise": {
-   "m30": 35843,
-   "m90": 35843,
+   "m30": 35956,
+   "m90": 35956,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 17048,
+   "m30": 16935,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 4520,
-   "m90": 4520,
+   "m30": 4632,
+   "m90": 4632,
    "n30": 13,
    "n90": 13
   }

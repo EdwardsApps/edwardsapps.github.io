@@ -937,6 +937,20 @@
    "started": "2026-12-14T15:00:01Z",
    "svc": "microsoft365",
    "title": "Microsoft 365 for business: Service degradation"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-14T15:41:04Z",
+   "svc": "discord",
+   "title": "Affected: Tax Calculation Service"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-14T15:40:19Z",
+   "svc": "godaddy",
+   "title": "Support Services Degraded"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
