@@ -1,14 +1,27 @@
 {
- "attempted_at": "2026-12-14T06:28:20Z",
- "banners": [],
- "checked_at": "2026-12-14T06:28:20Z",
+ "attempted_at": "2026-12-14T07:19:35Z",
+ "banners": [
+  {
+   "kind": "link",
+   "svc": "whatsapp",
+   "text": "Zoom and Base44 all say their problem involves Meta. That points to Meta, not to them or to you. Meta is reporting problems of its own."
+  }
+ ],
+ "checked_at": "2026-12-14T07:19:35Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 7,
+  "ok": 68,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-14T06:36:57Z",
+   "svc": "base44",
+   "title": "WhatsApp messaging disruption"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +434,6 @@
    "started": "2026-12-01T23:54:28Z",
    "svc": "cloudflare",
    "title": "Elevated errors for R2 uploads in Eastern North America"
-  },
-  {
-   "ended": "2026-12-02T01:19:03Z",
-   "level": "minor",
-   "started": "2026-12-01T22:02:51Z",
-   "svc": "gocardless",
-   "title": "BECS NZ Payouts Delayed - December 2, 2026"
   }
  ],
  "services": {
@@ -469,10 +475,19 @@
    "source": "official"
   },
   "base44": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "WhatsApp messaging is mostly working again, but some messages, including in groups, may still fail or arrive late while Meta works on the outage. We are continuing to monitor.",
+     "started": "2026-12-14T06:36:57Z",
+     "title": "WhatsApp messaging disruption",
+     "url": "https://status.base44.com/incidents/90de668b-2cab-40dd-a89e-945a05cd952f"
+    }
+   ],
+   "level": "minor",
+   "link": "Meta",
    "name": "Base44",
    "notes": [],
+   "since": "2026-12-14T06:36:57Z",
    "source": "official"
   },
   "bbc-iplayer": {
@@ -559,9 +574,7 @@
    "items": [],
    "level": "ok",
    "name": "Dropbox",
-   "notes": [
-    "1 smaller notice on their status page that should not affect most people."
-   ],
+   "notes": [],
    "source": "official"
   },
   "ebay": {
@@ -968,7 +981,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "5 smaller notices on their status page that should not affect most people."
+    "4 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -991,7 +1004,7 @@
     {
      "detail": "Affected: Cloud API, Cloud API - Calling, Marketing Messages API for WhatsApp, Direct Send API, Coexistence - Messaging and 2 more",
      "started": "",
-     "title": "WhatsApp Business Platform: high disruptions",
+     "title": "WhatsApp Business Platform: resolved",
      "url": "https://metastatus.com/whatsapp-business-api"
     }
    ],
@@ -1054,7 +1067,7 @@
   "zoom": {
    "items": [
     {
-     "detail": "We are currently investigating a service degradation with WhatsApp Integration. Our team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available. We appreciate…",
+     "detail": "We have successfully identified the root cause affecting WhatsApp Integration. Our teams are actively working on a resolution, and we will keep you informed with timely updates as progress is made. Thank you for your patience.",
      "started": "2026-12-14T06:10:18Z",
      "title": "Partial Outage Affecting WhatsApp Integration",
      "url": "https://stspg.io/pwb8y3v54gsk"
@@ -1195,6 +1208,12 @@
    "n30": 1,
    "n90": 1
   },
+  "base44": {
+   "m30": 42,
+   "m90": 42,
+   "n30": 1,
+   "n90": 1
+  },
   "box": {
    "m30": 724,
    "m90": 724,
@@ -1208,8 +1227,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 6388,
-   "m90": 6388,
+   "m30": 6439,
+   "m90": 6439,
    "n30": 16,
    "n90": 16
   },
@@ -1280,8 +1299,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 36945,
-   "m90": 36945,
+   "m30": 36996,
+   "m90": 36996,
    "n30": 1,
    "n90": 1
   },
@@ -1340,8 +1359,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 35530,
-   "m90": 35530,
+   "m30": 35582,
+   "m90": 35582,
    "n30": 2,
    "n90": 2
   },
@@ -1358,8 +1377,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 6095,
-   "m90": 6095,
+   "m30": 6147,
+   "m90": 6147,
    "n30": 1,
    "n90": 1
   },
@@ -1388,26 +1407,26 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 942,
-   "m90": 942,
+   "m30": 993,
+   "m90": 993,
    "n30": 2,
    "n90": 2
   },
   "wise": {
-   "m30": 35300,
-   "m90": 35300,
+   "m30": 35352,
+   "m90": 35352,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 17590,
+   "m30": 17539,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 4123,
-   "m90": 4123,
+   "m30": 4174,
+   "m90": 4174,
    "n30": 12,
    "n90": 12
   }

@@ -888,6 +888,13 @@
    "started": "2026-12-14T06:10:18Z",
    "svc": "zoom",
    "title": "Partial Outage Affecting WhatsApp Integration"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-14T06:36:57Z",
+   "svc": "base44",
+   "title": "WhatsApp messaging disruption"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
