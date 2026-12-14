@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-14T06:07:57Z",
+ "attempted_at": "2026-12-14T06:28:20Z",
  "banners": [],
- "checked_at": "2026-12-14T06:07:57Z",
+ "checked_at": "2026-12-14T06:28:20Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-14T06:10:18Z",
+   "svc": "zoom",
+   "title": "Partial Outage Affecting WhatsApp Integration"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-01T22:02:51Z",
    "svc": "gocardless",
    "title": "BECS NZ Payouts Delayed - December 2, 2026"
-  },
-  {
-   "ended": "2026-12-01T23:16:00Z",
-   "level": "minor",
-   "started": "2026-12-01T21:27:08Z",
-   "svc": "github",
-   "title": "Increased latency for GitHub notifications"
   }
  ],
  "services": {
@@ -1052,10 +1052,19 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We are currently investigating a service degradation with WhatsApp Integration. Our team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available. We appreciate…",
+     "started": "2026-12-14T06:10:18Z",
+     "title": "Partial Outage Affecting WhatsApp Integration",
+     "url": "https://stspg.io/pwb8y3v54gsk"
+    }
+   ],
+   "level": "minor",
+   "link": "Meta",
    "name": "Zoom",
    "notes": [],
+   "since": "2026-12-14T06:10:18Z",
    "source": "official"
   }
  },
@@ -1199,8 +1208,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 6367,
-   "m90": 6367,
+   "m30": 6388,
+   "m90": 6388,
    "n30": 16,
    "n90": 16
   },
@@ -1271,8 +1280,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 36924,
-   "m90": 36924,
+   "m30": 36945,
+   "m90": 36945,
    "n30": 1,
    "n90": 1
   },
@@ -1331,8 +1340,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 35510,
-   "m90": 35510,
+   "m30": 35530,
+   "m90": 35530,
    "n30": 2,
    "n90": 2
   },
@@ -1349,8 +1358,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 6075,
-   "m90": 6075,
+   "m30": 6095,
+   "m90": 6095,
    "n30": 1,
    "n90": 1
   },
@@ -1379,28 +1388,28 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 921,
-   "m90": 921,
+   "m30": 942,
+   "m90": 942,
    "n30": 2,
    "n90": 2
   },
   "wise": {
-   "m30": 35280,
-   "m90": 35280,
+   "m30": 35300,
+   "m90": 35300,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 17610,
+   "m30": 17590,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 4105,
-   "m90": 4105,
-   "n30": 11,
-   "n90": 11
+   "m30": 4123,
+   "m90": 4123,
+   "n30": 12,
+   "n90": 12
   }
  },
  "tracking_since": "2026-11-17T20:55:16Z",

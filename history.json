@@ -881,6 +881,13 @@
    "started": "2026-12-14T05:27:10Z",
    "svc": "whatsapp",
    "title": "WhatsApp Business Platform: high disruptions"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-14T06:10:18Z",
+   "svc": "zoom",
+   "title": "Partial Outage Affecting WhatsApp Integration"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
