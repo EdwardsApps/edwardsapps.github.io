@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-14T14:49:52Z",
+ "attempted_at": "2026-12-14T15:30:51Z",
  "banners": [],
- "checked_at": "2026-12-14T14:49:52Z",
+ "checked_at": "2026-12-14T15:30:51Z",
  "counts": {
   "major": 1,
-  "minor": 8,
-  "ok": 67,
+  "minor": 9,
+  "ok": 66,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-14T15:00:01Z",
+   "svc": "microsoft365",
+   "title": "Microsoft 365 for business: Service degradation"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-02T12:37:44Z",
    "svc": "github",
    "title": "Disruption with some GitHub services"
-  },
-  {
-   "ended": "2026-12-02T14:08:42Z",
-   "level": "minor",
-   "started": "2026-12-02T09:03:53Z",
-   "svc": "govnotify",
-   "title": "Slow text message delivery"
   }
  ],
  "services": {
@@ -746,10 +746,18 @@
    "source": "mixed"
   },
   "microsoft365": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Some users may be unable to access multiple Microsoft 365 services",
+     "started": "",
+     "title": "Microsoft 365 for business: Service degradation",
+     "url": "https://status.cloud.microsoft/"
+    }
+   ],
+   "level": "minor",
    "name": "Microsoft 365",
    "notes": [],
+   "since": "2026-12-14T15:00:01Z",
    "source": "official"
   },
   "monday": {
@@ -1203,8 +1211,8 @@
    "n90": 1
   },
   "azure": {
-   "m30": 593,
-   "m90": 593,
+   "m30": 634,
+   "m90": 634,
    "n30": 2,
    "n90": 2
   },
@@ -1227,8 +1235,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 6889,
-   "m90": 6889,
+   "m30": 6930,
+   "m90": 6930,
    "n30": 16,
    "n90": 16
   },
@@ -1305,8 +1313,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 37446,
-   "m90": 37446,
+   "m30": 37487,
+   "m90": 37487,
    "n30": 1,
    "n90": 1
   },
@@ -1317,10 +1325,10 @@
    "n90": 1
   },
   "microsoft365": {
-   "m30": 4436,
-   "m90": 4436,
-   "n30": 2,
-   "n90": 2
+   "m30": 4466,
+   "m90": 4466,
+   "n30": 3,
+   "n90": 3
   },
   "monday": {
    "m30": 90,
@@ -1341,8 +1349,8 @@
    "n90": 2
   },
   "notion": {
-   "m30": 1391,
-   "m90": 1391,
+   "m30": 1432,
+   "m90": 1432,
    "n30": 4,
    "n90": 4
   },
@@ -1365,8 +1373,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 36032,
-   "m90": 36032,
+   "m30": 36073,
+   "m90": 36073,
    "n30": 2,
    "n90": 2
   },
@@ -1383,8 +1391,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 6597,
-   "m90": 6597,
+   "m30": 6638,
+   "m90": 6638,
    "n30": 1,
    "n90": 1
   },
@@ -1413,26 +1421,26 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 1443,
-   "m90": 1443,
+   "m30": 1484,
+   "m90": 1484,
    "n30": 2,
    "n90": 2
   },
   "wise": {
-   "m30": 35802,
-   "m90": 35802,
+   "m30": 35843,
+   "m90": 35843,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 17089,
+   "m30": 17048,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 4479,
-   "m90": 4479,
+   "m30": 4520,
+   "m90": 4520,
    "n30": 13,
    "n90": 13
   }
