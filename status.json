@@ -1,22 +1,16 @@
 {
- "attempted_at": "2026-12-14T07:19:35Z",
- "banners": [
-  {
-   "kind": "link",
-   "svc": "whatsapp",
-   "text": "Zoom and Base44 all say their problem involves Meta. That points to Meta, not to them or to you. Meta is reporting problems of its own."
-  }
- ],
- "checked_at": "2026-12-14T07:19:35Z",
+ "attempted_at": "2026-12-14T07:40:06Z",
+ "banners": [],
+ "checked_at": "2026-12-14T07:40:06Z",
  "counts": {
   "major": 1,
-  "minor": 7,
-  "ok": 68,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-14T07:29:50Z",
    "level": "minor",
    "started": "2026-12-14T06:36:57Z",
    "svc": "base44",
@@ -475,19 +469,10 @@
    "source": "official"
   },
   "base44": {
-   "items": [
-    {
-     "detail": "WhatsApp messaging is mostly working again, but some messages, including in groups, may still fail or arrive late while Meta works on the outage. We are continuing to monitor.",
-     "started": "2026-12-14T06:36:57Z",
-     "title": "WhatsApp messaging disruption",
-     "url": "https://status.base44.com/incidents/90de668b-2cab-40dd-a89e-945a05cd952f"
-    }
-   ],
-   "level": "minor",
-   "link": "Meta",
+   "items": [],
+   "level": "ok",
    "name": "Base44",
    "notes": [],
-   "since": "2026-12-14T06:36:57Z",
    "source": "official"
   },
   "bbc-iplayer": {
@@ -1067,7 +1052,7 @@
   "zoom": {
    "items": [
     {
-     "detail": "We have successfully identified the root cause affecting WhatsApp Integration. Our teams are actively working on a resolution, and we will keep you informed with timely updates as progress is made. Thank you for your patience.",
+     "detail": "The service degradation affecting WhatsApp Integration has been successfully resolved. Our team will continue to monitor the situation closely and keep you informed of any further developments.",
      "started": "2026-12-14T06:10:18Z",
      "title": "Partial Outage Affecting WhatsApp Integration",
      "url": "https://stspg.io/pwb8y3v54gsk"
@@ -1209,8 +1194,8 @@
    "n90": 1
   },
   "base44": {
-   "m30": 42,
-   "m90": 42,
+   "m30": 52,
+   "m90": 52,
    "n30": 1,
    "n90": 1
   },
@@ -1227,8 +1212,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 6439,
-   "m90": 6439,
+   "m30": 6459,
+   "m90": 6459,
    "n30": 16,
    "n90": 16
   },
@@ -1299,8 +1284,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 36996,
-   "m90": 36996,
+   "m30": 37016,
+   "m90": 37016,
    "n30": 1,
    "n90": 1
   },
@@ -1359,8 +1344,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 35582,
-   "m90": 35582,
+   "m30": 35602,
+   "m90": 35602,
    "n30": 2,
    "n90": 2
   },
@@ -1377,8 +1362,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 6147,
-   "m90": 6147,
+   "m30": 6167,
+   "m90": 6167,
    "n30": 1,
    "n90": 1
   },
@@ -1407,26 +1392,26 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 993,
-   "m90": 993,
+   "m30": 1013,
+   "m90": 1013,
    "n30": 2,
    "n90": 2
   },
   "wise": {
-   "m30": 35352,
-   "m90": 35352,
+   "m30": 35372,
+   "m90": 35372,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 17539,
+   "m30": 17518,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 4174,
-   "m90": 4174,
+   "m30": 4194,
+   "m90": 4194,
    "n30": 12,
    "n90": 12
   }
