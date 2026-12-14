@@ -923,6 +923,13 @@
    "started": "2026-12-14T13:48:23Z",
    "svc": "discord",
    "title": "Affected: Tax Calculation Service"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-14T14:33:56Z",
+   "svc": "azure",
+   "title": "Active- Azure DNS"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
