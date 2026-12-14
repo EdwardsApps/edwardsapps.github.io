@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-14T10:34:05Z",
+ "attempted_at": "2026-12-14T10:54:33Z",
  "banners": [],
- "checked_at": "2026-12-14T10:34:05Z",
+ "checked_at": "2026-12-14T10:54:33Z",
  "counts": {
   "major": 1,
-  "minor": 7,
-  "ok": 68,
+  "minor": 8,
+  "ok": 67,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-14T10:44:27Z",
+   "svc": "discord",
+   "title": "Affected: Tax Calculation Service"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-02T08:21:00Z",
    "svc": "notion",
    "title": "Database views may fail to load"
-  },
-  {
-   "ended": "2026-12-02T05:14:57Z",
-   "level": "minor",
-   "started": "2026-12-02T03:56:57Z",
-   "svc": "claude",
-   "title": "Degraded performance on claude.ai and platform.claude.com"
   }
  ],
  "services": {
@@ -549,10 +549,18 @@
    "source": "official"
   },
   "discord": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "",
+     "started": "",
+     "title": "Affected: Tax Calculation Service",
+     "url": "https://discordstatus.com"
+    }
+   ],
+   "level": "minor",
    "name": "Discord",
    "notes": [],
+   "since": "2026-12-14T10:44:27Z",
    "source": "official"
   },
   "dropbox": {
@@ -1054,6 +1062,12 @@
   "zoom": {
    "items": [
     {
+     "detail": "We are currently investigating a service degradation affecting Zoom billing & payments pages. Our team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available. We…",
+     "started": "2026-12-14T10:39:26Z",
+     "title": "Service Degradation Affecting Zoom billing & payments pages.",
+     "url": "https://stspg.io/zsvtzkmr1575"
+    },
+    {
      "detail": "We have successfully identified the root cause affecting Zoom Phone Outbound calls for users with phone numbers that have a specific prefix in Shanghai, China. Our team is actively working with our underlying carrier on a resolution, and…",
      "started": "2026-12-14T10:14:51Z",
      "title": "Service Degradation Affecting Zoom Phone Outbound Calls in China Region",
@@ -1213,8 +1227,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 6633,
-   "m90": 6633,
+   "m30": 6654,
+   "m90": 6654,
    "n30": 16,
    "n90": 16
   },
@@ -1241,6 +1255,12 @@
    "m90": 9794,
    "n30": 3,
    "n90": 3
+  },
+  "discord": {
+   "m30": 10,
+   "m90": 10,
+   "n30": 1,
+   "n90": 1
   },
   "dropbox": {
    "m30": 513,
@@ -1285,8 +1305,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 37190,
-   "m90": 37190,
+   "m30": 37211,
+   "m90": 37211,
    "n30": 1,
    "n90": 1
   },
@@ -1321,8 +1341,8 @@
    "n90": 2
   },
   "notion": {
-   "m30": 1136,
-   "m90": 1136,
+   "m30": 1156,
+   "m90": 1156,
    "n30": 4,
    "n90": 4
   },
@@ -1345,8 +1365,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 35776,
-   "m90": 35776,
+   "m30": 35797,
+   "m90": 35797,
    "n30": 2,
    "n90": 2
   },
@@ -1363,8 +1383,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 6341,
-   "m90": 6341,
+   "m30": 6362,
+   "m90": 6362,
    "n30": 1,
    "n90": 1
   },
@@ -1393,26 +1413,26 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 1187,
-   "m90": 1187,
+   "m30": 1208,
+   "m90": 1208,
    "n30": 2,
    "n90": 2
   },
   "wise": {
-   "m30": 35546,
-   "m90": 35546,
+   "m30": 35567,
+   "m90": 35567,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 17344,
+   "m30": 17324,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 4223,
-   "m90": 4223,
+   "m30": 4243,
+   "m90": 4243,
    "n30": 13,
    "n90": 13
   }
