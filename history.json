@@ -902,6 +902,13 @@
    "started": "2026-12-14T10:14:51Z",
    "svc": "zoom",
    "title": "Service Degradation Affecting Zoom Phone Outbound Calls in China Region"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-14T09:46:01Z",
+   "svc": "notion",
+   "title": "Search errors for some users"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-14T10:23:54Z",
+ "attempted_at": "2026-12-14T10:34:05Z",
  "banners": [],
- "checked_at": "2026-12-14T10:23:54Z",
+ "checked_at": "2026-12-14T10:34:05Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 7,
+  "ok": 68,
   "unknown": 0
  },
  "recent": [
@@ -15,6 +15,13 @@
    "started": "2026-12-14T10:14:51Z",
    "svc": "zoom",
    "title": "Service Degradation Affecting Zoom Phone Outbound Calls in China Region"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-14T09:46:01Z",
+   "svc": "notion",
+   "title": "Search errors for some users"
   },
   {
    "ended": "2026-12-14T07:29:50Z",
@@ -421,13 +428,6 @@
    "started": "2026-12-02T03:56:57Z",
    "svc": "claude",
    "title": "Degraded performance on claude.ai and platform.claude.com"
-  },
-  {
-   "ended": "2026-12-02T01:39:37Z",
-   "level": "minor",
-   "started": "2026-12-02T00:23:04Z",
-   "svc": "chatgpt",
-   "title": "Elevated errors with ChatGPT conversations"
   }
  ],
  "services": {
@@ -773,12 +773,18 @@
    "source": "official"
   },
   "notion": {
-   "items": [],
-   "level": "ok",
-   "name": "Notion",
-   "notes": [
-    "1 smaller notice on their status page that should not affect most people."
+   "items": [
+    {
+     "detail": "Search is now operating normally. We are continuing to monitor to ensure stability.",
+     "started": "2026-12-14T09:46:01Z",
+     "title": "Search errors for some users",
+     "url": "https://www.notion-status.com"
+    }
    ],
+   "level": "minor",
+   "name": "Notion",
+   "notes": [],
+   "since": "2026-12-14T09:46:01Z",
    "source": "official"
   },
   "onelogin": {
@@ -825,12 +831,6 @@
   },
   "sage": {
    "items": [
-    {
-     "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
-     "started": "2026-12-11T15:37:30Z",
-     "title": "Brightpearl - Degraded Performance",
-     "url": "https://stspg.io/n74179xghq00"
-    },
     {
      "detail": "The service remains operational and is performing as expected. Our teams continue investigating the underlying issue and exploring solutions to prevent further disruption. We are closely monitoring the service and will provide further…",
      "started": "2026-12-09T19:46:15Z",
@@ -1054,7 +1054,7 @@
   "zoom": {
    "items": [
     {
-     "detail": "We are currently investigating a service degradation affecting Zoom Phone Outbound calls for users with phone numbers that have a specific prefix in Shanghai, China. Our team is actively working with our underlying carrier on a…",
+     "detail": "We have successfully identified the root cause affecting Zoom Phone Outbound calls for users with phone numbers that have a specific prefix in Shanghai, China. Our team is actively working with our underlying carrier on a resolution, and…",
      "started": "2026-12-14T10:14:51Z",
      "title": "Service Degradation Affecting Zoom Phone Outbound Calls in China Region",
      "url": "https://stspg.io/1r2s3401c8z8"
@@ -1213,8 +1213,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 6623,
-   "m90": 6623,
+   "m30": 6633,
+   "m90": 6633,
    "n30": 16,
    "n90": 16
   },
@@ -1285,8 +1285,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 37180,
-   "m90": 37180,
+   "m30": 37190,
+   "m90": 37190,
    "n30": 1,
    "n90": 1
   },
@@ -1321,10 +1321,10 @@
    "n90": 2
   },
   "notion": {
-   "m30": 1088,
-   "m90": 1088,
-   "n30": 3,
-   "n90": 3
+   "m30": 1136,
+   "m90": 1136,
+   "n30": 4,
+   "n90": 4
   },
   "onelogin": {
    "m30": 229,
@@ -1345,8 +1345,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 35766,
-   "m90": 35766,
+   "m30": 35776,
+   "m90": 35776,
    "n30": 2,
    "n90": 2
   },
@@ -1363,8 +1363,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 6331,
-   "m90": 6331,
+   "m30": 6341,
+   "m90": 6341,
    "n30": 1,
    "n90": 1
   },
@@ -1393,26 +1393,26 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 1177,
-   "m90": 1177,
+   "m30": 1187,
+   "m90": 1187,
    "n30": 2,
    "n90": 2
   },
   "wise": {
-   "m30": 35536,
-   "m90": 35536,
+   "m30": 35546,
+   "m90": 35546,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 17354,
+   "m30": 17344,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 4213,
-   "m90": 4213,
+   "m30": 4223,
+   "m90": 4223,
    "n30": 13,
    "n90": 13
   }
