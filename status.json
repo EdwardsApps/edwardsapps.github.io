@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-14T07:40:06Z",
+ "attempted_at": "2026-12-14T10:13:43Z",
  "banners": [],
- "checked_at": "2026-12-14T07:40:06Z",
+ "checked_at": "2026-12-14T10:13:43Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
@@ -17,7 +17,7 @@
    "title": "WhatsApp messaging disruption"
   },
   {
-   "ended": "",
+   "ended": "2026-12-14T07:50:16Z",
    "level": "minor",
    "started": "2026-12-14T06:10:18Z",
    "svc": "zoom",
@@ -776,7 +776,9 @@
    "items": [],
    "level": "ok",
    "name": "Notion",
-   "notes": [],
+   "notes": [
+    "1 smaller notice on their status page that should not affect most people."
+   ],
    "source": "official"
   },
   "onelogin": {
@@ -966,7 +968,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "4 smaller notices on their status page that should not affect most people."
+    "5 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1050,19 +1052,10 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [
-    {
-     "detail": "The service degradation affecting WhatsApp Integration has been successfully resolved. Our team will continue to monitor the situation closely and keep you informed of any further developments.",
-     "started": "2026-12-14T06:10:18Z",
-     "title": "Partial Outage Affecting WhatsApp Integration",
-     "url": "https://stspg.io/pwb8y3v54gsk"
-    }
-   ],
-   "level": "minor",
-   "link": "Meta",
+   "items": [],
+   "level": "ok",
    "name": "Zoom",
    "notes": [],
-   "since": "2026-12-14T06:10:18Z",
    "source": "official"
   }
  },
@@ -1212,8 +1205,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 6459,
-   "m90": 6459,
+   "m30": 6613,
+   "m90": 6613,
    "n30": 16,
    "n90": 16
   },
@@ -1284,8 +1277,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 37016,
-   "m90": 37016,
+   "m30": 37170,
+   "m90": 37170,
    "n30": 1,
    "n90": 1
   },
@@ -1344,8 +1337,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 35602,
-   "m90": 35602,
+   "m30": 35756,
+   "m90": 35756,
    "n30": 2,
    "n90": 2
   },
@@ -1362,8 +1355,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 6167,
-   "m90": 6167,
+   "m30": 6321,
+   "m90": 6321,
    "n30": 1,
    "n90": 1
   },
@@ -1392,26 +1385,26 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 1013,
-   "m90": 1013,
+   "m30": 1167,
+   "m90": 1167,
    "n30": 2,
    "n90": 2
   },
   "wise": {
-   "m30": 35372,
-   "m90": 35372,
+   "m30": 35526,
+   "m90": 35526,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 17518,
+   "m30": 17365,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 4194,
-   "m90": 4194,
+   "m30": 4204,
+   "m90": 4204,
    "n30": 12,
    "n90": 12
   }
