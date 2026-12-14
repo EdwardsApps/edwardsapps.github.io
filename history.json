@@ -874,6 +874,13 @@
    "started": "2026-12-13T21:43:07Z",
    "svc": "chatgpt",
    "title": "Elevated error rates in ChatGPT, Codex"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-14T05:27:10Z",
+   "svc": "whatsapp",
+   "title": "WhatsApp Business Platform: high disruptions"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
