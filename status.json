@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-14T04:25:41Z",
+ "attempted_at": "2026-12-14T04:46:13Z",
  "banners": [],
- "checked_at": "2026-12-14T04:25:41Z",
+ "checked_at": "2026-12-14T04:46:13Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
@@ -24,7 +24,7 @@
    "title": "Incident with Webhooks"
   },
   {
-   "ended": "",
+   "ended": "2026-12-14T04:35:55Z",
    "level": "minor",
    "started": "2026-12-13T18:57:30Z",
    "svc": "azure",
@@ -462,18 +462,10 @@
    "source": "official"
   },
   "azure": {
-   "items": [
-    {
-     "detail": "Current Status Over 99.99% of impacted VMs reported as recovered. Azure Database for PostgreSQL and MySQL have recovered, while Cosmos DB has recovered from the underlying storage impact. SQL DB is also nearing recovery from…",
-     "started": "2026-12-13T18:00:00Z",
-     "title": "Azure Storage experiencing issues across multiple regions",
-     "url": "https://azure.status.microsoft/en-gb/status/"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Microsoft Azure",
    "notes": [],
-   "since": "2026-12-13T18:57:30Z",
    "source": "official"
   },
   "base44": {
@@ -1190,14 +1182,14 @@
    "n90": 1
   },
   "azure": {
-   "m30": 568,
-   "m90": 568,
+   "m30": 578,
+   "m90": 578,
    "n30": 1,
    "n90": 1
   },
   "box": {
-   "m30": 694,
-   "m90": 694,
+   "m30": 714,
+   "m90": 714,
    "n30": 2,
    "n90": 2
   },
@@ -1208,8 +1200,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 6265,
-   "m90": 6265,
+   "m30": 6286,
+   "m90": 6286,
    "n30": 16,
    "n90": 16
   },
@@ -1280,8 +1272,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 36822,
-   "m90": 36822,
+   "m30": 36843,
+   "m90": 36843,
    "n30": 1,
    "n90": 1
   },
@@ -1340,8 +1332,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 35408,
-   "m90": 35408,
+   "m30": 35428,
+   "m90": 35428,
    "n30": 2,
    "n90": 2
   },
@@ -1358,8 +1350,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 5973,
-   "m90": 5973,
+   "m30": 5993,
+   "m90": 5993,
    "n30": 1,
    "n90": 1
   },
@@ -1394,13 +1386,13 @@
    "n90": 1
   },
   "wise": {
-   "m30": 35178,
-   "m90": 35178,
+   "m30": 35198,
+   "m90": 35198,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 17713,
+   "m30": 17692,
    "m90": 20267,
    "n30": 3,
    "n90": 3
