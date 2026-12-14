@@ -895,6 +895,13 @@
    "started": "2026-12-14T06:36:57Z",
    "svc": "base44",
    "title": "WhatsApp messaging disruption"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-14T10:14:51Z",
+   "svc": "zoom",
+   "title": "Service Degradation Affecting Zoom Phone Outbound Calls in China Region"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
