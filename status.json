@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-14T13:38:04Z",
+ "attempted_at": "2026-12-14T14:06:19Z",
  "banners": [],
- "checked_at": "2026-12-14T13:38:04Z",
+ "checked_at": "2026-12-14T14:06:19Z",
  "counts": {
   "major": 1,
-  "minor": 7,
-  "ok": 68,
+  "minor": 8,
+  "ok": 67,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-14T13:48:23Z",
+   "svc": "discord",
+   "title": "Affected: Tax Calculation Service"
+  },
   {
    "ended": "2026-12-14T11:04:47Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-02T08:39:54Z",
    "svc": "asana",
    "title": "Affected: Mobile"
-  },
-  {
-   "ended": "2026-12-02T10:22:36Z",
-   "level": "minor",
-   "started": "2026-12-02T08:21:00Z",
-   "svc": "notion",
-   "title": "Database views may fail to load"
   }
  ],
  "services": {
@@ -549,10 +549,18 @@
    "source": "official"
   },
   "discord": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "",
+     "started": "",
+     "title": "Affected: Tax Calculation Service",
+     "url": "https://discordstatus.com"
+    }
+   ],
+   "level": "minor",
    "name": "Discord",
    "notes": [],
+   "since": "2026-12-14T13:48:23Z",
    "source": "official"
   },
   "dropbox": {
@@ -831,6 +839,12 @@
   },
   "sage": {
    "items": [
+    {
+     "detail": "We are investigating a potential issue with the service. An update will be provided within 30 minutes.",
+     "started": "2026-12-14T14:02:03Z",
+     "title": "Sage Business Cloud Accounting (UKI) - Degraded Performance",
+     "url": "https://stspg.io/9cg39vq04l98"
+    },
     {
      "detail": "The service remains operational and is performing as expected. Our teams continue investigating the underlying issue and exploring solutions to prevent further disruption. We are closely monitoring the service and will provide further…",
      "started": "2026-12-09T19:46:15Z",
@@ -1213,8 +1227,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 6817,
-   "m90": 6817,
+   "m30": 6846,
+   "m90": 6846,
    "n30": 16,
    "n90": 16
   },
@@ -1243,10 +1257,10 @@
    "n90": 3
   },
   "discord": {
-   "m30": 20,
-   "m90": 20,
-   "n30": 1,
-   "n90": 1
+   "m30": 37,
+   "m90": 37,
+   "n30": 2,
+   "n90": 2
   },
   "dropbox": {
    "m30": 513,
@@ -1291,8 +1305,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 37374,
-   "m90": 37374,
+   "m30": 37403,
+   "m90": 37403,
    "n30": 1,
    "n90": 1
   },
@@ -1327,8 +1341,8 @@
    "n90": 2
   },
   "notion": {
-   "m30": 1320,
-   "m90": 1320,
+   "m30": 1348,
+   "m90": 1348,
    "n30": 4,
    "n90": 4
   },
@@ -1351,8 +1365,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 35960,
-   "m90": 35960,
+   "m30": 35988,
+   "m90": 35988,
    "n30": 2,
    "n90": 2
   },
@@ -1369,8 +1383,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 6525,
-   "m90": 6525,
+   "m30": 6553,
+   "m90": 6553,
    "n30": 1,
    "n90": 1
   },
@@ -1399,26 +1413,26 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 1371,
-   "m90": 1371,
+   "m30": 1400,
+   "m90": 1400,
    "n30": 2,
    "n90": 2
   },
   "wise": {
-   "m30": 35730,
-   "m90": 35730,
+   "m30": 35758,
+   "m90": 35758,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 17160,
+   "m30": 17132,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 4407,
-   "m90": 4407,
+   "m30": 4435,
+   "m90": 4435,
    "n30": 13,
    "n90": 13
   }

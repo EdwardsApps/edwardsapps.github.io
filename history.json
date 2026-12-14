@@ -916,6 +916,13 @@
    "started": "2026-12-14T10:44:27Z",
    "svc": "discord",
    "title": "Affected: Tax Calculation Service"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-14T13:48:23Z",
+   "svc": "discord",
+   "title": "Affected: Tax Calculation Service"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
