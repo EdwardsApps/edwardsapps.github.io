@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-15T19:29:53Z",
+ "attempted_at": "2026-12-16T00:06:10Z",
  "banners": [],
- "checked_at": "2026-12-15T19:29:53Z",
+ "checked_at": "2026-12-16T00:06:10Z",
  "counts": {
-  "major": 2,
+  "major": 1,
   "minor": 5,
-  "ok": 69,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
@@ -17,7 +17,7 @@
    "title": "A Subset of users experiencing Issues with Inbound Calls for Zoom Contact Center in US region"
   },
   {
-   "ended": "",
+   "ended": "2026-12-15T19:39:58Z",
    "level": "major",
    "started": "2026-12-15T17:20:04Z",
    "svc": "vercel",
@@ -506,6 +506,12 @@
   "chatgpt": {
    "items": [
     {
+     "detail": "We are aware of an issue that may prevent ChatGPT from loading instructions for some private plugin skills, even when they appear installed. We have identified the root cause and are rolling out a fix. We will provide another update as…",
+     "started": "2026-12-15T20:25:28Z",
+     "title": "Some private plugin skills may not load in ChatGPT",
+     "url": "https://status.openai.com"
+    },
+    {
      "detail": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
      "started": "2026-12-14T23:26:17Z",
      "title": "Delays opening and sharing files in ChatGPT",
@@ -530,7 +536,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "1 smaller notice on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -834,12 +840,6 @@
      "started": "2026-12-02T14:50:11Z",
      "title": "Sage 50 Accounts - Partial Outage",
      "url": "https://stspg.io/s347qk0n3587"
-    },
-    {
-     "detail": "The service remains operational and is performing as expected. Our teams continue investigating the underlying issue and exploring solutions to prevent further disruption. We are closely monitoring the service and will provide further…",
-     "started": "2026-12-09T19:46:15Z",
-     "title": "Sage HCM (Criterion) - Operational",
-     "url": "https://stspg.io/x4885k7hbvmm"
     }
    ],
    "level": "major",
@@ -882,7 +882,7 @@
   "square": {
    "items": [
     {
-     "detail": "We’re continuing to work with our third-party partner on an issue affecting Square Credit Card. Card purchases continue to process as normal. Last night, we restored the ability for sellers to view their balances and recent Square Credit…",
+     "detail": "We’re continuing to work with our third-party partner on an issue affecting Square Credit Card. Card purchases continue to process as normal. Sellers can view their balances and recent Square Credit Card transactions in Dashboard, and can…",
      "started": "2026-12-10T22:50:31Z",
      "title": "Square Credit Card Disruption",
      "url": "https://www.issquareup.com"
@@ -954,7 +954,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "6 smaller notices on their status page that should not affect most people."
+    "5 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -966,18 +966,10 @@
    "source": "official"
   },
   "vercel": {
-   "items": [
-    {
-     "detail": "Notifications have recovered and new notifications are continuing to be sent out. We are continuing to investigate the status of notifications that were attempted during the impact period and will provide another update shortly.",
-     "started": "2026-12-15T17:20:04Z",
-     "title": "Errors sending notifications",
-     "url": "https://stspg.io/zmk08z76blrl"
-    }
-   ],
-   "level": "major",
+   "items": [],
+   "level": "ok",
    "name": "Vercel",
    "notes": [],
-   "since": "2026-12-15T17:20:04Z",
    "source": "official"
   },
   "whatsapp": {
@@ -1040,13 +1032,14 @@
   "zoom": {
    "items": [
     {
-     "detail": "We have successfully identified the root cause affecting a subset of Windows client users with inbound calls. Users can switch to Chrome web client as a work around as we continue to work towards a permanent fix. Our team is actively…",
-     "started": "2026-12-15T17:48:05Z",
+     "detail": "We have identified the root cause of an issue affecting a subset of Windows client users receiving inbound calls. These customers may be impacted by the recent Microsoft Edge update (version 159). As a workaround, users can switch to the…",
+     "started": "2026-12-15T18:26:27Z",
      "title": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
      "url": "https://stspg.io/4tpr1q19vhv8"
     }
    ],
    "level": "minor",
+   "link": "Microsoft",
    "name": "Zoom",
    "notes": [],
    "since": "2026-12-15T17:48:05Z",
@@ -1199,8 +1192,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 8256,
-   "m90": 8256,
+   "m30": 8532,
+   "m90": 8532,
    "n30": 17,
    "n90": 17
   },
@@ -1277,8 +1270,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 39166,
-   "m90": 39166,
+   "m30": 39443,
+   "m90": 39443,
    "n30": 1,
    "n90": 1
   },
@@ -1337,8 +1330,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 37752,
-   "m90": 37752,
+   "m30": 38028,
+   "m90": 38028,
    "n30": 2,
    "n90": 2
   },
@@ -1355,8 +1348,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 8317,
-   "m90": 8317,
+   "m30": 8593,
+   "m90": 8593,
    "n30": 1,
    "n90": 1
   },
@@ -1379,8 +1372,8 @@
    "n90": 1
   },
   "vercel": {
-   "m30": 319,
-   "m90": 319,
+   "m30": 329,
+   "m90": 329,
    "n30": 2,
    "n90": 2
   },
@@ -1391,20 +1384,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 37522,
-   "m90": 37522,
+   "m30": 37798,
+   "m90": 37798,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 15369,
+   "m30": 15092,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 5245,
-   "m90": 5245,
+   "m30": 5522,
+   "m90": 5522,
    "n30": 14,
    "n90": 14
   }
