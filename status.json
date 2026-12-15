@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-15T02:36:01Z",
+ "attempted_at": "2026-12-15T07:12:11Z",
  "banners": [],
- "checked_at": "2026-12-15T02:36:01Z",
+ "checked_at": "2026-12-15T07:12:11Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
@@ -66,7 +66,7 @@
    "title": "Service Degradation Affecting Zoom Phone Outbound Calls in China Region"
   },
   {
-   "ended": "",
+   "ended": "2026-12-15T02:46:18Z",
    "level": "minor",
    "started": "2026-12-14T09:46:01Z",
    "svc": "notion",
@@ -773,18 +773,10 @@
    "source": "official"
   },
   "notion": {
-   "items": [
-    {
-     "detail": "Search is now operating normally. We are continuing to monitor to ensure stability.",
-     "started": "2026-12-14T09:46:01Z",
-     "title": "Search errors for some users",
-     "url": "https://www.notion-status.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Notion",
    "notes": [],
-   "since": "2026-12-14T09:46:01Z",
    "source": "official"
   },
   "onelogin": {
@@ -962,7 +954,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "5 smaller notices on their status page that should not affect most people."
+    "6 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -983,7 +975,7 @@
   "whatsapp": {
    "items": [
     {
-     "detail": "Affected: Cloud API, Cloud API - Calling, Marketing Messages API for WhatsApp, Direct Send API, Coexistence - Messaging and 2 more",
+     "detail": "Affected: Marketing Messages API for WhatsApp and Meta Business Agent Platform",
      "started": "",
      "title": "WhatsApp Business Platform: resolved",
      "url": "https://metastatus.com/whatsapp-business-api"
@@ -1199,8 +1191,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 7242,
-   "m90": 7242,
+   "m30": 7518,
+   "m90": 7518,
    "n30": 17,
    "n90": 17
   },
@@ -1277,8 +1269,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 38152,
-   "m90": 38152,
+   "m30": 38429,
+   "m90": 38429,
    "n30": 1,
    "n90": 1
   },
@@ -1313,8 +1305,8 @@
    "n90": 2
   },
   "notion": {
-   "m30": 2098,
-   "m90": 2098,
+   "m30": 2108,
+   "m90": 2108,
    "n30": 4,
    "n90": 4
   },
@@ -1337,8 +1329,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 36738,
-   "m90": 36738,
+   "m30": 37014,
+   "m90": 37014,
    "n30": 2,
    "n90": 2
   },
@@ -1355,8 +1347,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 7303,
-   "m90": 7303,
+   "m30": 7579,
+   "m90": 7579,
    "n30": 1,
    "n90": 1
   },
@@ -1385,19 +1377,19 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 2149,
-   "m90": 2149,
+   "m30": 2426,
+   "m90": 2426,
    "n30": 2,
    "n90": 2
   },
   "wise": {
-   "m30": 36508,
-   "m90": 36508,
+   "m30": 36784,
+   "m90": 36784,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 16382,
+   "m30": 16106,
    "m90": 20267,
    "n30": 3,
    "n90": 3
