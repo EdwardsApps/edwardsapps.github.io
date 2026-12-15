@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-15T01:44:58Z",
+ "attempted_at": "2026-12-15T02:36:01Z",
  "banners": [],
- "checked_at": "2026-12-15T01:44:58Z",
+ "checked_at": "2026-12-15T02:36:01Z",
  "counts": {
   "major": 1,
-  "minor": 7,
-  "ok": 68,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
@@ -59,7 +59,7 @@
    "title": "Affected: Tax Calculation Service"
   },
   {
-   "ended": "",
+   "ended": "2026-12-15T01:55:08Z",
    "level": "minor",
    "started": "2026-12-14T10:14:51Z",
    "svc": "zoom",
@@ -1046,18 +1046,10 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [
-    {
-     "detail": "The issue affecting Zoom billing & payments pages has been resolved. Our team will continue to monitor the situation closely and keep you informed of any further developments.",
-     "started": "2026-12-14T10:39:26Z",
-     "title": "Service Degradation Affecting Zoom billing & payments pages.",
-     "url": "https://stspg.io/zsvtzkmr1575"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Zoom",
    "notes": [],
-   "since": "2026-12-14T10:14:51Z",
    "source": "official"
   }
  },
@@ -1207,8 +1199,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 7191,
-   "m90": 7191,
+   "m30": 7242,
+   "m90": 7242,
    "n30": 17,
    "n90": 17
   },
@@ -1285,8 +1277,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 38101,
-   "m90": 38101,
+   "m30": 38152,
+   "m90": 38152,
    "n30": 1,
    "n90": 1
   },
@@ -1321,8 +1313,8 @@
    "n90": 2
   },
   "notion": {
-   "m30": 2046,
-   "m90": 2046,
+   "m30": 2098,
+   "m90": 2098,
    "n30": 4,
    "n90": 4
   },
@@ -1345,8 +1337,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 36687,
-   "m90": 36687,
+   "m30": 36738,
+   "m90": 36738,
    "n30": 2,
    "n90": 2
   },
@@ -1363,8 +1355,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 7252,
-   "m90": 7252,
+   "m30": 7303,
+   "m90": 7303,
    "n30": 1,
    "n90": 1
   },
@@ -1393,26 +1385,26 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 2098,
-   "m90": 2098,
+   "m30": 2149,
+   "m90": 2149,
    "n30": 2,
    "n90": 2
   },
   "wise": {
-   "m30": 36457,
-   "m90": 36457,
+   "m30": 36508,
+   "m90": 36508,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 16433,
+   "m30": 16382,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 5134,
-   "m90": 5134,
+   "m30": 5144,
+   "m90": 5144,
    "n30": 13,
    "n90": 13
   }
