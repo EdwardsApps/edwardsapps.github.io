@@ -972,6 +972,13 @@
    "started": "2026-12-15T17:20:04Z",
    "svc": "vercel",
    "title": "Errors sending notifications"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-15T17:48:05Z",
+   "svc": "zoom",
+   "title": "A Subset of users experiencing Issues with Inbound Calls for Zoom Contact Center in US region"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

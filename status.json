@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-15T17:47:31Z",
+ "attempted_at": "2026-12-15T19:29:53Z",
  "banners": [],
- "checked_at": "2026-12-15T17:47:31Z",
+ "checked_at": "2026-12-15T19:29:53Z",
  "counts": {
   "major": 2,
-  "minor": 4,
-  "ok": 70,
+  "minor": 5,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-15T17:48:05Z",
+   "svc": "zoom",
+   "title": "A Subset of users experiencing Issues with Inbound Calls for Zoom Contact Center in US region"
+  },
   {
    "ended": "",
    "level": "major",
@@ -421,13 +428,6 @@
    "started": "2026-12-03T11:29:40Z",
    "svc": "github",
    "title": "Disruption with some GitHub services"
-  },
-  {
-   "ended": "2026-12-03T12:03:12Z",
-   "level": "major",
-   "started": "2026-12-03T11:08:56Z",
-   "svc": "dropbox",
-   "title": "Replay is not working as expected for some users"
   }
  ],
  "services": {
@@ -824,12 +824,6 @@
   "sage": {
    "items": [
     {
-     "detail": "We are investigating a potential issue with the service. An update will be provided within 30 minutes.",
-     "started": "2026-12-15T17:37:48Z",
-     "title": "Brightpearl - Partial Outage",
-     "url": "https://stspg.io/2gcf3j12nqcs"
-    },
-    {
      "detail": "We have identified that customer in South Africa that use ABSA Bank are experiencing intermittent delays when receiving their latest bank transactions and can experience intermittent issues when onboarding and reauthenticated…",
      "started": "2026-12-15T11:31:22Z",
      "title": "Banking Service - Partial Outage",
@@ -974,7 +968,7 @@
   "vercel": {
    "items": [
     {
-     "detail": "We have identified an issue causing notifications to fail to send. This began at approximately 16:28 UTC and affects all notifications. Some customers may also see errors when they set up multi-factor authentication (MFA), generate new…",
+     "detail": "Notifications have recovered and new notifications are continuing to be sent out. We are continuing to investigate the status of notifications that were attempted during the impact period and will provide another update shortly.",
      "started": "2026-12-15T17:20:04Z",
      "title": "Errors sending notifications",
      "url": "https://stspg.io/zmk08z76blrl"
@@ -1044,10 +1038,18 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We have successfully identified the root cause affecting a subset of Windows client users with inbound calls. Users can switch to Chrome web client as a work around as we continue to work towards a permanent fix. Our team is actively…",
+     "started": "2026-12-15T17:48:05Z",
+     "title": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
+     "url": "https://stspg.io/4tpr1q19vhv8"
+    }
+   ],
+   "level": "minor",
    "name": "Zoom",
    "notes": [],
+   "since": "2026-12-15T17:48:05Z",
    "source": "official"
   }
  },
@@ -1197,8 +1199,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 8154,
-   "m90": 8154,
+   "m30": 8256,
+   "m90": 8256,
    "n30": 17,
    "n90": 17
   },
@@ -1275,8 +1277,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 39064,
-   "m90": 39064,
+   "m30": 39166,
+   "m90": 39166,
    "n30": 1,
    "n90": 1
   },
@@ -1335,8 +1337,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 37650,
-   "m90": 37650,
+   "m30": 37752,
+   "m90": 37752,
    "n30": 2,
    "n90": 2
   },
@@ -1353,8 +1355,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 8215,
-   "m90": 8215,
+   "m30": 8317,
+   "m90": 8317,
    "n30": 1,
    "n90": 1
   },
@@ -1377,8 +1379,8 @@
    "n90": 1
   },
   "vercel": {
-   "m30": 217,
-   "m90": 217,
+   "m30": 319,
+   "m90": 319,
    "n30": 2,
    "n90": 2
   },
@@ -1389,22 +1391,22 @@
    "n90": 2
   },
   "wise": {
-   "m30": 37420,
-   "m90": 37420,
+   "m30": 37522,
+   "m90": 37522,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 15471,
+   "m30": 15369,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 5144,
-   "m90": 5144,
-   "n30": 13,
-   "n90": 13
+   "m30": 5245,
+   "m90": 5245,
+   "n30": 14,
+   "n90": 14
   }
  },
  "tracking_since": "2026-11-17T20:55:16Z",
