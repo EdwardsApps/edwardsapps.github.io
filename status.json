@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-15T07:12:11Z",
+ "attempted_at": "2026-12-15T07:42:49Z",
  "banners": [],
- "checked_at": "2026-12-15T07:12:11Z",
+ "checked_at": "2026-12-15T07:42:49Z",
  "counts": {
-  "major": 1,
-  "minor": 5,
+  "major": 2,
+  "minor": 4,
   "ok": 70,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-15T07:15:11Z",
+   "svc": "box",
+   "title": "[Critical] Issue with Zip Downloads"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -87,7 +94,7 @@
    "title": "Partial Outage Affecting WhatsApp Integration"
   },
   {
-   "ended": "",
+   "ended": "2026-12-15T07:22:23Z",
    "level": "minor",
    "started": "2026-12-14T05:27:10Z",
    "svc": "whatsapp",
@@ -421,13 +428,6 @@
    "started": "2026-12-03T02:17:58Z",
    "svc": "companies-house",
    "title": "Our checks can't reach it, so it may be down"
-  },
-  {
-   "ended": "2026-12-02T23:13:18Z",
-   "level": "minor",
-   "started": "2026-12-02T22:24:24Z",
-   "svc": "github",
-   "title": "Disruption with some GitHub services"
   }
  ],
  "services": {
@@ -483,10 +483,18 @@
    "source": "probe"
   },
   "box": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Our team has taken steps to remediate this issue and is seeing improvement for ZIP downloads service. We are continuing to monitor for any additional impact.",
+     "started": "2026-12-15T07:15:11Z",
+     "title": "[Critical] Issue with Zip Downloads",
+     "url": "https://stspg.io/ry7gwkjhgj47"
+    }
+   ],
+   "level": "major",
    "name": "Box",
    "notes": [],
+   "since": "2026-12-15T07:15:11Z",
    "source": "official"
   },
   "calendly": {
@@ -973,18 +981,10 @@
    "source": "official"
   },
   "whatsapp": {
-   "items": [
-    {
-     "detail": "Affected: Marketing Messages API for WhatsApp and Meta Business Agent Platform",
-     "started": "",
-     "title": "WhatsApp Business Platform: resolved",
-     "url": "https://metastatus.com/whatsapp-business-api"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "WhatsApp",
    "notes": [],
-   "since": "2026-12-14T05:27:10Z",
    "source": "mixed"
   },
   "wise": {
@@ -1179,10 +1179,10 @@
    "n90": 1
   },
   "box": {
-   "m30": 724,
-   "m90": 724,
-   "n30": 2,
-   "n90": 2
+   "m30": 751,
+   "m90": 751,
+   "n30": 3,
+   "n90": 3
   },
   "canva": {
    "m30": 33,
@@ -1191,8 +1191,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 7518,
-   "m90": 7518,
+   "m30": 7549,
+   "m90": 7549,
    "n30": 17,
    "n90": 17
   },
@@ -1269,8 +1269,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 38429,
-   "m90": 38429,
+   "m30": 38459,
+   "m90": 38459,
    "n30": 1,
    "n90": 1
   },
@@ -1329,8 +1329,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 37014,
-   "m90": 37014,
+   "m30": 37045,
+   "m90": 37045,
    "n30": 2,
    "n90": 2
   },
@@ -1347,8 +1347,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 7579,
-   "m90": 7579,
+   "m30": 7610,
+   "m90": 7610,
    "n30": 1,
    "n90": 1
   },
@@ -1377,19 +1377,19 @@
    "n90": 1
   },
   "whatsapp": {
-   "m30": 2426,
-   "m90": 2426,
+   "m30": 2436,
+   "m90": 2436,
    "n30": 2,
    "n90": 2
   },
   "wise": {
-   "m30": 36784,
-   "m90": 36784,
+   "m30": 36815,
+   "m90": 36815,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 16106,
+   "m30": 16076,
    "m90": 20267,
    "n30": 3,
    "n90": 3

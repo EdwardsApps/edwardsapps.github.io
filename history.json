@@ -876,7 +876,7 @@
    "title": "Elevated error rates in ChatGPT, Codex"
   },
   {
-   "ended": "",
+   "ended": "2026-12-15T07:22:23Z",
    "level": "minor",
    "started": "2026-12-14T05:27:10Z",
    "svc": "whatsapp",
@@ -958,6 +958,13 @@
    "started": "2026-12-14T23:26:17Z",
    "svc": "chatgpt",
    "title": "Delays opening and sharing files in ChatGPT"
+  },
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-15T07:15:11Z",
+   "svc": "box",
+   "title": "[Critical] Issue with Zip Downloads"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
