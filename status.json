@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-15T07:42:49Z",
+ "attempted_at": "2026-12-15T17:16:40Z",
  "banners": [],
- "checked_at": "2026-12-15T07:42:49Z",
+ "checked_at": "2026-12-15T17:16:40Z",
  "counts": {
-  "major": 2,
+  "major": 1,
   "minor": 4,
-  "ok": 70,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-15T07:53:10Z",
    "level": "major",
    "started": "2026-12-15T07:15:11Z",
    "svc": "box",
@@ -483,18 +483,10 @@
    "source": "probe"
   },
   "box": {
-   "items": [
-    {
-     "detail": "Our team has taken steps to remediate this issue and is seeing improvement for ZIP downloads service. We are continuing to monitor for any additional impact.",
-     "started": "2026-12-15T07:15:11Z",
-     "title": "[Critical] Issue with Zip Downloads",
-     "url": "https://stspg.io/ry7gwkjhgj47"
-    }
-   ],
-   "level": "major",
+   "items": [],
+   "level": "ok",
    "name": "Box",
    "notes": [],
-   "since": "2026-12-15T07:15:11Z",
    "source": "official"
   },
   "calendly": {
@@ -538,7 +530,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "1 smaller notice on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -690,7 +682,7 @@
    "level": "ok",
    "name": "HMRC: Making Tax Digital for Income Tax",
    "notes": [
-    "Planned downtime: Friday 11 December 2026 5pm to 1pm Tuesday 15 December 2026."
+    "Planned downtime: Tuesday 15 December 1.30pm to 5pm Wednesday 16 December 2026."
    ],
    "source": "official"
   },
@@ -832,22 +824,22 @@
   "sage": {
    "items": [
     {
-     "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
-     "started": "2026-12-14T14:02:03Z",
-     "title": "Sage Business Cloud Accounting (UKI) - Degraded Performance",
-     "url": "https://stspg.io/9cg39vq04l98"
-    },
-    {
-     "detail": "The service remains operational and is performing as expected. Our teams continue investigating the underlying issue and exploring solutions to prevent further disruption. We are closely monitoring the service and will provide further…",
-     "started": "2026-12-09T19:46:15Z",
-     "title": "Sage HCM (Criterion) - Operational",
-     "url": "https://stspg.io/x4885k7hbvmm"
+     "detail": "We have identified that customer in South Africa that use ABSA Bank are experiencing intermittent delays when receiving their latest bank transactions and can experience intermittent issues when onboarding and reauthenticated…",
+     "started": "2026-12-15T11:31:22Z",
+     "title": "Banking Service - Partial Outage",
+     "url": "https://stspg.io/xjc5qwyy3dv2"
     },
     {
      "detail": "We have identified an issue preventing a subset of customers in the UK from submitting VAT returns to HMRC through Sage 50 Accounts. At the HMRC login screen, affected users are receiving an \"Unhandled exception error. Value cannot be…",
      "started": "2026-12-02T14:50:11Z",
      "title": "Sage 50 Accounts - Partial Outage",
      "url": "https://stspg.io/s347qk0n3587"
+    },
+    {
+     "detail": "The service remains operational and is performing as expected. Our teams continue investigating the underlying issue and exploring solutions to prevent further disruption. We are closely monitoring the service and will provide further…",
+     "started": "2026-12-09T19:46:15Z",
+     "title": "Sage HCM (Criterion) - Operational",
+     "url": "https://stspg.io/x4885k7hbvmm"
     }
    ],
    "level": "major",
@@ -1179,8 +1171,8 @@
    "n90": 1
   },
   "box": {
-   "m30": 751,
-   "m90": 751,
+   "m30": 761,
+   "m90": 761,
    "n30": 3,
    "n90": 3
   },
@@ -1191,8 +1183,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 7549,
-   "m90": 7549,
+   "m30": 8123,
+   "m90": 8123,
    "n30": 17,
    "n90": 17
   },
@@ -1269,8 +1261,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 38459,
-   "m90": 38459,
+   "m30": 39033,
+   "m90": 39033,
    "n30": 1,
    "n90": 1
   },
@@ -1329,8 +1321,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 37045,
-   "m90": 37045,
+   "m30": 37619,
+   "m90": 37619,
    "n30": 2,
    "n90": 2
   },
@@ -1347,8 +1339,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 7610,
-   "m90": 7610,
+   "m30": 8184,
+   "m90": 8184,
    "n30": 1,
    "n90": 1
   },
@@ -1383,13 +1375,13 @@
    "n90": 2
   },
   "wise": {
-   "m30": 36815,
-   "m90": 36815,
+   "m30": 37389,
+   "m90": 37389,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 16076,
+   "m30": 15502,
    "m90": 20267,
    "n30": 3,
    "n90": 3
