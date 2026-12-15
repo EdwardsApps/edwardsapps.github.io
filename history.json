@@ -965,6 +965,13 @@
    "started": "2026-12-15T07:15:11Z",
    "svc": "box",
    "title": "[Critical] Issue with Zip Downloads"
+  },
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-15T17:20:04Z",
+   "svc": "vercel",
+   "title": "Errors sending notifications"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
