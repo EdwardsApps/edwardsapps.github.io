@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-16T14:57:17Z",
+ "attempted_at": "2026-12-16T15:07:29Z",
  "banners": [],
- "checked_at": "2026-12-16T14:57:17Z",
+ "checked_at": "2026-12-16T15:07:29Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 6,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-16T15:02:31Z",
+   "svc": "asana",
+   "title": "Partial APP and API outage"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-04T22:46:18Z",
    "svc": "chatgpt",
    "title": "Elevated error rates in the Agents API"
-  },
-  {
-   "ended": "2026-12-04T17:38:40Z",
-   "level": "major",
-   "started": "2026-12-04T16:30:07Z",
-   "svc": "sumup",
-   "title": "POS fiscal reporting disruption in Italy"
   }
  ],
  "services": {
@@ -446,10 +446,18 @@
    "source": "official"
   },
   "asana": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "There is a partial outage affecting the App and API components for some customers in our US region. Our team has identified the source of the outage and is currently working on mitigating and resolving the issues.",
+     "started": "2026-12-16T15:02:31Z",
+     "title": "Partial APP and API outage",
+     "url": "https://stspg.io/gjxtf76bzncb"
+    }
+   ],
+   "level": "minor",
    "name": "Asana",
    "notes": [],
+   "since": "2026-12-16T15:02:31Z",
    "source": "official"
   },
   "aws": {
@@ -1154,10 +1162,10 @@
    "n90": 4
   },
   "asana": {
-   "m30": 61,
-   "m90": 61,
-   "n30": 3,
-   "n90": 3
+   "m30": 65,
+   "m90": 65,
+   "n30": 4,
+   "n90": 4
   },
   "azure": {
    "m30": 757,
@@ -1262,8 +1270,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 40334,
-   "m90": 40334,
+   "m30": 40344,
+   "m90": 40344,
    "n30": 1,
    "n90": 1
   },
@@ -1280,8 +1288,8 @@
    "n90": 3
   },
   "monday": {
-   "m30": 95,
-   "m90": 95,
+   "m30": 105,
+   "m90": 105,
    "n30": 3,
    "n90": 3
   },
@@ -1328,8 +1336,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 38824,
-   "m90": 38919,
+   "m30": 38825,
+   "m90": 38930,
    "n30": 2,
    "n90": 2
   },
@@ -1346,8 +1354,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 9484,
-   "m90": 9484,
+   "m30": 9494,
+   "m90": 9494,
    "n30": 1,
    "n90": 1
   },
@@ -1382,20 +1390,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 38689,
-   "m90": 38689,
+   "m30": 38700,
+   "m90": 38700,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 14201,
+   "m30": 14191,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 6413,
-   "m90": 6413,
+   "m30": 6423,
+   "m90": 6423,
    "n30": 14,
    "n90": 14
   }
