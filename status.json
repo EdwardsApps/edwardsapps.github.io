@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-16T00:57:09Z",
+ "attempted_at": "2026-12-16T06:55:19Z",
  "banners": [],
- "checked_at": "2026-12-16T00:57:09Z",
+ "checked_at": "2026-12-16T06:55:19Z",
  "counts": {
-  "major": 2,
+  "major": 1,
   "minor": 5,
-  "ok": 69,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-16T01:07:25Z",
    "level": "major",
    "started": "2026-12-16T00:57:09Z",
    "svc": "asana",
@@ -446,18 +446,10 @@
    "source": "official"
   },
   "asana": {
-   "items": [
-    {
-     "detail": "",
-     "started": "",
-     "title": "Affected: App",
-     "url": "https://status.asana.com"
-    }
-   ],
-   "level": "major",
+   "items": [],
+   "level": "ok",
    "name": "Asana",
    "notes": [],
-   "since": "2026-12-16T00:57:09Z",
    "source": "official"
   },
   "aws": {
@@ -514,15 +506,9 @@
   "chatgpt": {
    "items": [
     {
-     "detail": "We are aware of an issue that may prevent ChatGPT from loading instructions for some private plugin skills, even when they appear installed. We have identified the root cause and are rolling out a fix. We will provide another update as…",
+     "detail": "We’ve started rolling out a fix. Some users may still have trouble loading private plugin skills while the rollout continues. We’ll share another update as the rollout progresses.",
      "started": "2026-12-15T20:25:28Z",
      "title": "Some private plugin skills may not load in ChatGPT",
-     "url": "https://status.openai.com"
-    },
-    {
-     "detail": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-     "started": "2026-12-14T23:26:17Z",
-     "title": "Delays opening and sharing files in ChatGPT",
      "url": "https://status.openai.com"
     }
    ],
@@ -1170,8 +1156,8 @@
    "n90": 4
   },
   "asana": {
-   "m30": 51,
-   "m90": 51,
+   "m30": 61,
+   "m90": 61,
    "n30": 3,
    "n90": 3
   },
@@ -1200,8 +1186,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 8583,
-   "m90": 8583,
+   "m30": 8942,
+   "m90": 8942,
    "n30": 17,
    "n90": 17
   },
@@ -1278,8 +1264,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 39494,
-   "m90": 39494,
+   "m30": 39852,
+   "m90": 39852,
    "n30": 1,
    "n90": 1
   },
@@ -1338,8 +1324,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 38079,
-   "m90": 38079,
+   "m30": 38437,
+   "m90": 38437,
    "n30": 2,
    "n90": 2
   },
@@ -1356,8 +1342,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 8644,
-   "m90": 8644,
+   "m30": 9002,
+   "m90": 9002,
    "n30": 1,
    "n90": 1
   },
@@ -1392,20 +1378,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 37849,
-   "m90": 37849,
+   "m30": 38207,
+   "m90": 38207,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 15041,
+   "m30": 14683,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 5573,
-   "m90": 5573,
+   "m30": 5931,
+   "m90": 5931,
    "n30": 14,
    "n90": 14
   }
