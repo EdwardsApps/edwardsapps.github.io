@@ -1021,6 +1021,13 @@
    "started": "2026-12-16T18:19:43Z",
    "svc": "box",
    "title": "[Critical] Issue with Microsoft Online Powerpoint"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-16T21:05:45Z",
+   "svc": "github",
+   "title": "Disruption with some GitHub services due to Docker outage"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
