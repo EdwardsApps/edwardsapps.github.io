@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-16T07:05:30Z",
+ "attempted_at": "2026-12-16T07:25:55Z",
  "banners": [],
- "checked_at": "2026-12-16T07:05:30Z",
+ "checked_at": "2026-12-16T07:25:55Z",
  "counts": {
   "major": 1,
-  "minor": 4,
-  "ok": 71,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-16T07:05:29Z",
+   "svc": "paypal",
+   "title": "Impact to REST APIs, Online Checkout, PayPal"
+  },
   {
    "ended": "2026-12-16T01:07:25Z",
    "level": "major",
@@ -421,13 +428,6 @@
    "started": "2026-12-04T09:00:54Z",
    "svc": "zoom",
    "title": "Service Degradation Affecting Zoom Billing and Payments Web Pages."
-  },
-  {
-   "ended": "2026-12-04T02:36:15Z",
-   "level": "minor",
-   "started": "2026-12-04T01:00:28Z",
-   "svc": "github",
-   "title": "Incident with Actions"
   }
  ],
  "services": {
@@ -786,10 +786,18 @@
    "source": "official"
   },
   "paypal": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Initial Notification: We are currently experiencing Degraded Performance for a few of the merchants affecting REST APIs, Online Checkout, PayPal, specifically for credit-funded payments US. Our team is working on resolving the issue and…",
+     "started": "2026-12-16T07:05:29Z",
+     "title": "Impact to REST APIs, Online Checkout, PayPal",
+     "url": "https://www.paypal-status.com/history/eventdetails/111005"
+    }
+   ],
+   "level": "minor",
    "name": "PayPal",
    "notes": [],
+   "since": "2026-12-16T07:05:29Z",
    "source": "official"
   },
   "playstation": {
@@ -1256,8 +1264,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 39862,
-   "m90": 39862,
+   "m30": 39882,
+   "m90": 39882,
    "n30": 1,
    "n90": 1
   },
@@ -1309,6 +1317,12 @@
    "n30": 1,
    "n90": 1
   },
+  "paypal": {
+   "m30": 20,
+   "m90": 20,
+   "n30": 1,
+   "n90": 1
+  },
   "playstation": {
    "m30": 61,
    "m90": 61,
@@ -1316,8 +1330,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 38448,
-   "m90": 38448,
+   "m30": 38468,
+   "m90": 38468,
    "n30": 2,
    "n90": 2
   },
@@ -1334,8 +1348,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 9012,
-   "m90": 9012,
+   "m30": 9033,
+   "m90": 9033,
    "n30": 1,
    "n90": 1
   },
@@ -1370,20 +1384,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 38218,
-   "m90": 38218,
+   "m30": 38238,
+   "m90": 38238,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 14673,
+   "m30": 14652,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 5941,
-   "m90": 5941,
+   "m30": 5961,
+   "m90": 5961,
    "n30": 14,
    "n90": 14
   }
