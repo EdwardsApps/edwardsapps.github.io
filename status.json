@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-16T07:25:55Z",
+ "attempted_at": "2026-12-16T14:47:02Z",
  "banners": [],
- "checked_at": "2026-12-16T07:25:55Z",
+ "checked_at": "2026-12-16T14:47:02Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 4,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-16T07:36:09Z",
    "level": "minor",
    "started": "2026-12-16T07:05:29Z",
    "svc": "paypal",
@@ -673,9 +673,7 @@
    "items": [],
    "level": "ok",
    "name": "HMRC: Making Tax Digital for Income Tax",
-   "notes": [
-    "Planned downtime: Tuesday 15 December 1.30pm to 5pm Wednesday 16 December 2026."
-   ],
+   "notes": [],
    "source": "official"
   },
   "hmrc-paye": {
@@ -786,18 +784,10 @@
    "source": "official"
   },
   "paypal": {
-   "items": [
-    {
-     "detail": "Initial Notification: We are currently experiencing Degraded Performance for a few of the merchants affecting REST APIs, Online Checkout, PayPal, specifically for credit-funded payments US. Our team is working on resolving the issue and…",
-     "started": "2026-12-16T07:05:29Z",
-     "title": "Impact to REST APIs, Online Checkout, PayPal",
-     "url": "https://www.paypal-status.com/history/eventdetails/111005"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "PayPal",
    "notes": [],
-   "since": "2026-12-16T07:05:29Z",
    "source": "official"
   },
   "playstation": {
@@ -948,7 +938,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "5 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1264,8 +1254,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 39882,
-   "m90": 39882,
+   "m30": 40323,
+   "m90": 40323,
    "n30": 1,
    "n90": 1
   },
@@ -1318,8 +1308,8 @@
    "n90": 1
   },
   "paypal": {
-   "m30": 20,
-   "m90": 20,
+   "m30": 30,
+   "m90": 30,
    "n30": 1,
    "n90": 1
   },
@@ -1330,8 +1320,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 38468,
-   "m90": 38468,
+   "m30": 38824,
+   "m90": 38909,
    "n30": 2,
    "n90": 2
   },
@@ -1348,8 +1338,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 9033,
-   "m90": 9033,
+   "m30": 9474,
+   "m90": 9474,
    "n30": 1,
    "n90": 1
   },
@@ -1384,20 +1374,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 38238,
-   "m90": 38238,
+   "m30": 38679,
+   "m90": 38679,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 14652,
+   "m30": 14211,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 5961,
-   "m90": 5961,
+   "m30": 6402,
+   "m90": 6402,
    "n30": 14,
    "n90": 14
   }

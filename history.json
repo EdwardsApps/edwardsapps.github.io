@@ -995,7 +995,7 @@
    "title": "Affected: App"
   },
   {
-   "ended": "",
+   "ended": "2026-12-16T07:36:09Z",
    "level": "minor",
    "started": "2026-12-16T07:05:29Z",
    "svc": "paypal",
