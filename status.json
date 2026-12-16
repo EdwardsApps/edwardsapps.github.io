@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-16T17:20:28Z",
+ "attempted_at": "2026-12-16T18:11:58Z",
  "banners": [],
- "checked_at": "2026-12-16T17:20:28Z",
+ "checked_at": "2026-12-16T18:11:58Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 4,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
@@ -17,7 +17,7 @@
    "title": "Partial APP and API outage"
   },
   {
-   "ended": "",
+   "ended": "2026-12-16T17:30:53Z",
    "level": "minor",
    "started": "2026-12-16T14:51:31Z",
    "svc": "monday",
@@ -522,7 +522,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -735,18 +735,10 @@
    "source": "official"
   },
   "monday": {
-   "items": [
-    {
-     "detail": "A fix has been implemented, and we're monitoring the results to ensure stability.",
-     "started": "2026-12-16T14:51:31Z",
-     "title": "Investigating issues with item updates",
-     "url": "https://stspg.io/7n2rvrz4v2by"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "monday.com",
    "notes": [],
-   "since": "2026-12-16T14:51:31Z",
    "source": "official"
   },
   "monzo": {
@@ -1192,7 +1184,7 @@
    "n90": 17
   },
   "claude": {
-   "m30": 13632,
+   "m30": 13580,
    "m90": 13762,
    "n30": 8,
    "n90": 8
@@ -1264,8 +1256,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 40477,
-   "m90": 40477,
+   "m30": 40528,
+   "m90": 40528,
    "n30": 1,
    "n90": 1
   },
@@ -1282,8 +1274,8 @@
    "n90": 3
   },
   "monday": {
-   "m30": 238,
-   "m90": 238,
+   "m30": 249,
+   "m90": 249,
    "n30": 3,
    "n90": 3
   },
@@ -1330,8 +1322,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 38825,
-   "m90": 39063,
+   "m30": 38824,
+   "m90": 39114,
    "n30": 2,
    "n90": 2
   },
@@ -1348,8 +1340,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 9627,
-   "m90": 9627,
+   "m30": 9679,
+   "m90": 9679,
    "n30": 1,
    "n90": 1
   },
@@ -1384,20 +1376,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 38833,
-   "m90": 38833,
+   "m30": 38884,
+   "m90": 38884,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 14058,
+   "m30": 14006,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 6556,
-   "m90": 6556,
+   "m30": 6607,
+   "m90": 6607,
    "n30": 14,
    "n90": 14
   }
