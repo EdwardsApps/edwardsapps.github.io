@@ -953,7 +953,7 @@
    "title": "Support Services Degraded"
   },
   {
-   "ended": "",
+   "ended": "2026-12-16T07:05:30Z",
    "level": "minor",
    "started": "2026-12-14T23:26:17Z",
    "svc": "chatgpt",
