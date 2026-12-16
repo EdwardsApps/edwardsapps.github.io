@@ -129,6 +129,7 @@
             <li><a href="#credit-check">Credit checks</a></li>
             <li><a href="#costings">Costings (P&amp;L)</a></li>
             <li><a href="#reports">Reports</a></li>
+            <li><a href="#report-ons-survey">ONS Construction Survey</a></li>
           </ul>
         </div>
         <div class="toc-group">
@@ -888,7 +889,7 @@
       </section>
       <section id="reports" aria-labelledby="reports-h">
         <h2 id="reports-h">Reports<a class="anchor-link" href="#reports" aria-label="Link to this section">#</a></h2>
-        <p>The Reports page is the catalogue of everything the app will total, filter, print and export for you. Open it from the <span class="ui">Reports</span> tile on the <a href="#qci-area">QCI Overview</a>, or from <span class="ui">Insights</span> via <span class="ui">Reports &amp; exports</span> at the top right. The cards are grouped: <strong>People</strong> holds the <a href="#absence-cost">Absence &amp; Cost</a> report, <strong>Money</strong> holds Contract Profitability and Invoices Not Received, and <strong>Sales &amp; Credit</strong> holds Aged Debtors, the Retention Register and Chasing Effectiveness — the three documented in the <a href="crewqci-guide.html#reports">CrewQCI guide</a>, which behave identically here.</p>
+        <p>The Reports page is the catalogue of everything the app will total, filter, print and export for you. Open it from the <span class="ui">Reports</span> tile on the <a href="#qci-area">QCI Overview</a>, or from <span class="ui">Insights</span> via <span class="ui">Reports &amp; exports</span> at the top right. The cards are grouped: <strong>People</strong> holds the <a href="#absence-cost">Absence &amp; Cost</a> report, <strong>Money</strong> holds Contract Profitability, Invoices Not Received, the <a href="#report-ons-survey">ONS Construction Survey</a> and Purchase Invoices, and <strong>Sales &amp; Credit</strong> holds Aged Debtors, the Retention Register and Chasing Effectiveness — the three documented in the <a href="crewqci-guide.html#reports">CrewQCI guide</a>, which behave identically here.</p>
         <p>Every report works the same way: filters across the top, key figures, a chart, a sortable table, and <span class="ui">PDF</span> / <span class="ui">Excel</span> / <span class="ui">CSV</span> downloads that match exactly what is on screen. Each carries a collapsible <span class="ui">How these figures are calculated</span> panel, and those same plain-English assumptions print on the PDF and in the Excel <em>Basis</em> sheet — so a figure can go to your accountant with its rules attached. Filters live in the web address, so a report can be bookmarked or its link shared. Reports are admin-level.</p>
         <p>Reports covering a span of time share one <span class="ui">Period</span> picker: <span class="ui">Month</span>, <span class="ui">Last month</span>, <span class="ui">Last 3 months</span>, <span class="ui">Last 6 months</span>, <span class="ui">Last 12 months</span>, <span class="ui">Financial year to date</span>, <span class="ui">Full financial year</span>, <span class="ui">Last financial year</span>, <span class="ui">Calendar year to date</span>, <span class="ui">Calendar year</span> and <span class="ui">Custom range</span>. <span class="step-detail">Financial years run April to March. The <span class="ui">Year</span> box reaches ten years back and one year forward.</span></p>
 
@@ -914,11 +915,43 @@
         <div class="callout callout-warn"><strong>Read the basis before you quote it</strong>Three things make this report different from the ones next to it. The amounts are <strong>ex VAT</strong> and they are the <strong>ordered</strong> or quoted cost, not an invoiced one — no invoice has arrived, so every figure is what you expect to be charged rather than what you have been. It is a <strong>position as at today</strong>, not a period report: run it tomorrow and the figures differ. And although it sits close to the purchase accrual, it is <strong>not</strong> the frozen snapshot the <a href="#accruals">Costings page takes at month end</a>. For a month-end reconciliation use the snapshot, not this.</div>
         <p><strong>How far back it reaches</strong> is set once, by <span class="ui">Chase purchases from</span> under <span class="path">Admin → Lists &amp; Options</span>: job dates before it are ignored. Set it to the day you started entering purchases in the app, so work migrated from your old system isn't chased for invoices that were settled years ago. Left blank, everything is counted however old, and the report says so.</p>
 
+        <h3 id="report-ons-survey">ONS Construction Survey<a class="anchor-link" href="#report-ons-survey" aria-label="Link to this section">#</a></h3>
+        <p>The figures for the Office for National Statistics' Monthly Business Survey for Construction and Allied Trades (survey 228), set out in the order the online form asks for them. If your company has been picked for the survey, open this with the form beside it and copy the figures across. CrewBook doesn't send the return for you. New to the survey? Start with <a href="ons-construction-survey.html">the plain guide to what it asks for</a>.</p>
+        <ol class="step-list">
+          <li>Open <span class="ui">Reports</span> from the sales Overview and choose <span class="ui">ONS Construction Survey</span> under <strong>Money</strong>. It opens on <span class="ui">Last month</span>; change <span class="ui">Period</span> if your letter asks for something else.</li>
+          <li>Read any warnings first. They name the jobs that need a look before you rely on the figures.</li>
+          <li>With <span class="ui">Show</span> on <span class="ui">Survey figures</span>, copy the <span class="ui">Value of work</span> column into the form: the total for question 1, then housing, infrastructure and other work line by line.</li>
+          <li>Download the <span class="ui">PDF</span> or <span class="ui">Excel</span> copy and keep it with the return.</li>
+        </ol>
+        <figure class="guide-shot">
+          <a class="shot-link" href="img/shots/crewbook-ons-survey.webp"><img class="feature-shot" src="img/shots/crewbook-ons-survey.webp" width="2100" height="1366" loading="lazy" alt="The ONS Construction Survey report: headline figures for value of work, housing, infrastructure and other work, then every survey line with its value, sales, subcontractors and number of jobs"></a>
+          <figcaption>Survey figures for last month, laid out like the form.</figcaption>
+        </figure>
+        <p><strong>What is counted.</strong> Value of work is your sales for the period, excluding VAT, less the cost of subcontractors. Materials, labour, plant, overheads and profit are left in. Both halves are the same figures the <a href="#costings">Costings</a> page uses, so the return ties back to your own accounts. Work is counted in the period it is invoiced or applied for, not the day it was done, unless a revenue adjustment on Costings moves it.</p>
+        <p><strong>Which line a job goes on.</strong> Set <span class="ui">Show</span> to <span class="ui">Job by job</span> to see every contract with its line and how it was placed. CrewBook goes by the words in the contract's <span class="ui">Sector</span>:</p>
+        <div class="guide-table-scroll">
+          <table class="guide-table">
+            <thead><tr><th scope="col">Words in the sector</th><th scope="col">Where the job goes</th></tr></thead>
+            <tbody>
+              <tr><td>Residential, housing, domestic</td><td>Housing work</td></tr>
+              <tr><td>Infrastructure, highway</td><td>Infrastructure</td></tr>
+              <tr><td>Commercial, industrial</td><td>Other work, private sector</td></tr>
+              <tr><td>Public, council, local authority, housing association</td><td>The public sector lines</td></tr>
+              <tr><td>New</td><td>The "new" line. Without it, the job goes on the repair and maintenance (R&amp;M) line.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>To put a job somewhere else, open its contract on the <span class="ui">Contracts</span> page and choose the <span class="ui">ONS survey line</span>. That choice always wins over the sector. A road, public sector housing or a new industrial building will usually need it, unless you have a sector named for them.</p>
+
         <h3 id="reports-bk-fix">If something's not right<a class="anchor-link" href="#reports-bk-fix" aria-label="Link to this section">#</a></h3>
         <div class="ts-list">
           <details class="ts-item" id="ts-rep-bk-chase-from">
             <summary>"Every purchase line in the app is counted, however old."</summary>
             <div class="ts-body"><p class="ts-cause"><span class="ui">Chase purchases from</span> is blank, so Invoices Not Received is reaching back to your very first record — including anything migrated from a previous system, which nobody is waiting on an invoice for.</p><p>Set it under <span class="path">Admin → Lists &amp; Options</span> to the date you began entering purchases here, and the permanent backlog disappears.</p></div>
+          </details>
+          <details class="ts-item" id="ts-rep-bk-ons-unplaced">
+            <summary>The ONS survey's three sections don't add up to the total</summary>
+            <div class="ts-body"><p class="ts-cause">One or more jobs have a sector CrewBook can't read, so their money is in the total but on none of the lines. The warning lists the job numbers and what they are worth.</p><p>Open each contract and set its <span class="ui">Sector</span>, or choose an <span class="ui">ONS survey line</span>, then run the report again.</p></div>
           </details>
           <details class="ts-item" id="ts-rep-bk-blank-profit">
             <summary>A contract shows sales but its Profit is blank</summary>
@@ -1230,6 +1263,7 @@
         <h3>Reports</h3>
         <ul>
           <li><a href="#ts-rep-bk-chase-from">"Every purchase line in the app is counted, however old."</a></li>
+          <li><a href="#ts-rep-bk-ons-unplaced">The ONS survey's three sections don't add up to the total</a></li>
           <li><a href="#ts-rep-bk-blank-profit">A contract shows sales but its Profit is blank</a></li>
           <li><a href="#ts-rep-bk-no-overheads">"No plant depreciation is set on the Costings page for …"</a></li>
           <li><a href="#ts-rep-bk-haulage-blank">Plant-haulage rows export with no Supplier Ref</a></li>
