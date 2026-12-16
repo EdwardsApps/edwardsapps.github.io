@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-16T21:48:12Z",
+ "attempted_at": "2026-12-17T06:00:56Z",
  "banners": [],
- "checked_at": "2026-12-16T21:48:12Z",
+ "checked_at": "2026-12-17T06:00:56Z",
  "counts": {
   "major": 2,
-  "minor": 5,
-  "ok": 69,
+  "minor": 4,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-16T21:58:24Z",
    "level": "minor",
    "started": "2026-12-16T21:05:45Z",
    "svc": "github",
@@ -485,7 +485,7 @@
   "box": {
    "items": [
     {
-     "detail": "We are continuing to work on a fix for this issue.",
+     "detail": "Steps have been taken to remediate the issue with Microsoft Powerpoint Online, and we are observing significant improvement. We are continuing to monitor the service closely for any additional impact and will provide further updates as…",
      "started": "2026-12-16T18:19:43Z",
      "title": "[Critical] Issue with Microsoft Online Powerpoint",
      "url": "https://stspg.io/tc4rmlwp1092"
@@ -599,18 +599,10 @@
    "source": "official"
   },
   "github": {
-   "items": [
-    {
-     "detail": "The degradation has been mitigated. We are monitoring to ensure stability.",
-     "started": "2026-12-16T21:05:45Z",
-     "title": "Disruption with some GitHub services due to Docker outage",
-     "url": "https://stspg.io/hg6l0hwynzn8"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "GitHub",
    "notes": [],
-   "since": "2026-12-16T21:05:45Z",
    "source": "official"
   },
   "gocardless": {
@@ -883,7 +875,7 @@
   "square": {
    "items": [
     {
-     "detail": "We’re continuing to work with our third-party partner on an issue affecting Square Credit Card. Card purchases continue to process as normal. Sellers can view their balances and recent Square Credit Card transactions in Dashboard, and can…",
+     "detail": "We're continuing to work with our third-party partner on an issue affecting Square Credit Card. Card purchases continue to process as normal. Sellers can now make payments against the Square Credit Card balance from an external bank…",
      "started": "2026-12-10T22:50:31Z",
      "title": "Square Credit Card Disruption",
      "url": "https://www.issquareup.com"
@@ -1182,8 +1174,8 @@
    "n90": 1
   },
   "box": {
-   "m30": 969,
-   "m90": 969,
+   "m30": 1462,
+   "m90": 1462,
    "n30": 4,
    "n90": 4
   },
@@ -1200,7 +1192,7 @@
    "n90": 17
   },
   "claude": {
-   "m30": 13364,
+   "m30": 12871,
    "m90": 13762,
    "n30": 8,
    "n90": 8
@@ -1242,8 +1234,8 @@
    "n90": 3
   },
   "github": {
-   "m30": 1464,
-   "m90": 1464,
+   "m30": 1474,
+   "m90": 1474,
    "n30": 21,
    "n90": 21
   },
@@ -1272,8 +1264,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 40745,
-   "m90": 40745,
+   "m30": 41237,
+   "m90": 41237,
    "n30": 1,
    "n90": 1
   },
@@ -1339,7 +1331,7 @@
   },
   "sage": {
    "m30": 38824,
-   "m90": 39330,
+   "m90": 39823,
    "n30": 2,
    "n90": 2
   },
@@ -1356,8 +1348,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 9895,
-   "m90": 9895,
+   "m30": 10388,
+   "m90": 10388,
    "n30": 1,
    "n90": 1
   },
@@ -1392,20 +1384,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 39100,
-   "m90": 39100,
+   "m30": 39593,
+   "m90": 39593,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 13790,
+   "m30": 13297,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 6824,
-   "m90": 6824,
+   "m30": 7316,
+   "m90": 7316,
    "n30": 14,
    "n90": 14
   }
