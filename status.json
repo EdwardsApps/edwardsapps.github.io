@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-16T18:11:58Z",
+ "attempted_at": "2026-12-16T20:56:56Z",
  "banners": [],
- "checked_at": "2026-12-16T18:11:58Z",
+ "checked_at": "2026-12-16T20:56:56Z",
  "counts": {
-  "major": 1,
+  "major": 2,
   "minor": 4,
-  "ok": 71,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-16T18:19:43Z",
+   "svc": "box",
+   "title": "[Critical] Issue with Microsoft Online Powerpoint"
+  },
   {
    "ended": "2026-12-16T15:17:40Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-05T16:27:19Z",
    "svc": "epic",
    "title": "Fortnite Login & Matchmaking Issues"
-  },
-  {
-   "ended": "2026-12-05T19:22:57Z",
-   "level": "minor",
-   "started": "2026-12-04T22:46:18Z",
-   "svc": "chatgpt",
-   "title": "Elevated error rates in the Agents API"
   }
  ],
  "services": {
@@ -483,10 +483,19 @@
    "source": "probe"
   },
   "box": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We are continuing to work on a fix for this issue.",
+     "started": "2026-12-16T18:19:43Z",
+     "title": "[Critical] Issue with Microsoft Online Powerpoint",
+     "url": "https://stspg.io/tc4rmlwp1092"
+    }
+   ],
+   "level": "major",
+   "link": "Microsoft",
    "name": "Box",
    "notes": [],
+   "since": "2026-12-16T18:19:43Z",
    "source": "official"
   },
   "calendly": {
@@ -522,7 +531,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "1 smaller notice on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -917,7 +926,7 @@
    "level": "ok",
    "name": "Tide",
    "notes": [
-    "1 smaller notice on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1018,14 +1027,13 @@
   "zoom": {
    "items": [
     {
-     "detail": "We have identified the root cause of an issue affecting a subset of Windows client users receiving inbound calls. These customers may be impacted by the recent Microsoft Edge update (version 159). As a workaround, users can switch to the…",
-     "started": "2026-12-15T18:26:27Z",
+     "detail": "We are continuing to work on a fix for this issue.",
+     "started": "2026-12-15T17:48:06Z",
      "title": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
      "url": "https://stspg.io/4tpr1q19vhv8"
     }
    ],
    "level": "minor",
-   "link": "Microsoft",
    "name": "Zoom",
    "notes": [],
    "since": "2026-12-15T17:48:05Z",
@@ -1166,10 +1174,10 @@
    "n90": 1
   },
   "box": {
-   "m30": 761,
-   "m90": 761,
-   "n30": 3,
-   "n90": 3
+   "m30": 918,
+   "m90": 918,
+   "n30": 4,
+   "n90": 4
   },
   "canva": {
    "m30": 33,
@@ -1184,7 +1192,7 @@
    "n90": 17
   },
   "claude": {
-   "m30": 13580,
+   "m30": 13415,
    "m90": 13762,
    "n30": 8,
    "n90": 8
@@ -1256,8 +1264,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 40528,
-   "m90": 40528,
+   "m30": 40693,
+   "m90": 40693,
    "n30": 1,
    "n90": 1
   },
@@ -1323,7 +1331,7 @@
   },
   "sage": {
    "m30": 38824,
-   "m90": 39114,
+   "m90": 39279,
    "n30": 2,
    "n90": 2
   },
@@ -1340,8 +1348,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 9679,
-   "m90": 9679,
+   "m30": 9844,
+   "m90": 9844,
    "n30": 1,
    "n90": 1
   },
@@ -1376,20 +1384,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 38884,
-   "m90": 38884,
+   "m30": 39049,
+   "m90": 39049,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 14006,
+   "m30": 13841,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 6607,
-   "m90": 6607,
+   "m30": 6772,
+   "m90": 6772,
    "n30": 14,
    "n90": 14
   }

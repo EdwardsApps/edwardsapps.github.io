@@ -1014,6 +1014,13 @@
    "started": "2026-12-16T15:02:31Z",
    "svc": "asana",
    "title": "Partial APP and API outage"
+  },
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-16T18:19:43Z",
+   "svc": "box",
+   "title": "[Critical] Issue with Microsoft Online Powerpoint"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
