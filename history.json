@@ -986,6 +986,13 @@
    "started": "2026-12-16T00:16:13Z",
    "svc": "asana",
    "title": "Affected: App"
+  },
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-16T00:57:09Z",
+   "svc": "asana",
+   "title": "Affected: App"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

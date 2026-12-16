@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-16T00:47:01Z",
+ "attempted_at": "2026-12-16T00:57:09Z",
  "banners": [],
- "checked_at": "2026-12-16T00:47:01Z",
+ "checked_at": "2026-12-16T00:57:09Z",
  "counts": {
-  "major": 1,
+  "major": 2,
   "minor": 5,
-  "ok": 70,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-16T00:57:09Z",
+   "svc": "asana",
+   "title": "Affected: App"
+  },
   {
    "ended": "2026-12-16T00:26:26Z",
    "level": "major",
@@ -421,13 +428,6 @@
    "started": "2026-12-04T01:00:28Z",
    "svc": "github",
    "title": "Incident with Actions"
-  },
-  {
-   "ended": "2026-12-03T15:48:50Z",
-   "level": "minor",
-   "started": "2026-12-03T14:06:39Z",
-   "svc": "zoom",
-   "title": "Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region"
   }
  ],
  "services": {
@@ -446,10 +446,18 @@
    "source": "official"
   },
   "asana": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "",
+     "started": "",
+     "title": "Affected: App",
+     "url": "https://status.asana.com"
+    }
+   ],
+   "level": "major",
    "name": "Asana",
    "notes": [],
+   "since": "2026-12-16T00:57:09Z",
    "source": "official"
   },
   "aws": {
@@ -1164,8 +1172,8 @@
   "asana": {
    "m30": 51,
    "m90": 51,
-   "n30": 2,
-   "n90": 2
+   "n30": 3,
+   "n90": 3
   },
   "azure": {
    "m30": 757,
@@ -1192,8 +1200,8 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 8573,
-   "m90": 8573,
+   "m30": 8583,
+   "m90": 8583,
    "n30": 17,
    "n90": 17
   },
@@ -1270,8 +1278,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 39483,
-   "m90": 39483,
+   "m30": 39494,
+   "m90": 39494,
    "n30": 1,
    "n90": 1
   },
@@ -1330,8 +1338,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 38069,
-   "m90": 38069,
+   "m30": 38079,
+   "m90": 38079,
    "n30": 2,
    "n90": 2
   },
@@ -1348,8 +1356,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 8634,
-   "m90": 8634,
+   "m30": 8644,
+   "m90": 8644,
    "n30": 1,
    "n90": 1
   },
@@ -1384,20 +1392,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 37839,
-   "m90": 37839,
+   "m30": 37849,
+   "m90": 37849,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 15051,
+   "m30": 15041,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 5562,
-   "m90": 5562,
+   "m30": 5573,
+   "m90": 5573,
    "n30": 14,
    "n90": 14
   }
