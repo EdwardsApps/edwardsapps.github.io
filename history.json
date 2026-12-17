@@ -1028,6 +1028,13 @@
    "started": "2026-12-16T21:05:45Z",
    "svc": "github",
    "title": "Disruption with some GitHub services due to Docker outage"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-17T10:10:23Z",
+   "svc": "sumup",
+   "title": "Push notifications in SumUp Business Account are affected"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

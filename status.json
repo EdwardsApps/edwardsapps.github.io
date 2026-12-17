@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-17T10:06:51Z",
+ "attempted_at": "2026-12-17T16:58:03Z",
  "banners": [],
- "checked_at": "2026-12-17T10:06:51Z",
+ "checked_at": "2026-12-17T16:58:03Z",
  "counts": {
   "major": 1,
-  "minor": 4,
-  "ok": 71,
-  "unknown": 0
+  "minor": 5,
+  "ok": 69,
+  "unknown": 1
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-17T10:10:23Z",
+   "svc": "sumup",
+   "title": "Push notifications in SumUp Business Account are affected"
+  },
   {
    "ended": "2026-12-16T21:58:24Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-06T01:34:55Z",
    "svc": "chatgpt",
    "title": "Delayed sign-in verification in ChatGPT"
-  },
-  {
-   "ended": "2026-12-06T01:31:07Z",
-   "level": "minor",
-   "started": "2026-12-05T22:08:45Z",
-   "svc": "chatgpt",
-   "title": "Elevated errors in ChatGPT conversations"
   }
  ],
  "services": {
@@ -522,7 +522,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "1 smaller notice on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -565,9 +565,7 @@
    "items": [],
    "level": "ok",
    "name": "Epic Games and Fortnite",
-   "notes": [
-    "Planned maintenance under way: Fortnite: Downtime for v44.10 Update"
-   ],
+   "notes": [],
    "source": "official"
   },
   "facebook": {
@@ -717,7 +715,7 @@
   },
   "linkedin": {
    "items": [],
-   "level": "ok",
+   "level": "unknown",
    "name": "LinkedIn",
    "notes": [],
    "source": "official"
@@ -816,7 +814,7 @@
   "sage": {
    "items": [
     {
-     "detail": "We continue to investigate the issue related to customers in South Africa that use ABSA Bank. We have also identified that customers in Spain using some specific Spanish banks are unable to synchronize transactions, onboard or…",
+     "detail": "We continue to investigate the issue related to customers in South Africa that use ABSA Bank. The issue related to Spanish banks is now resolved and Spanish customers are now able to operate with them normally. Avoiding a reoccurrence is…",
      "started": "2026-12-15T11:31:22Z",
      "title": "Banking Service - Partial Outage",
      "url": "https://stspg.io/xjc5qwyy3dv2"
@@ -901,10 +899,18 @@
    "source": "probe"
   },
   "sumup": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Some push notifications in SumUp Business Account are not being sent. The team has identified the cause and are working on resolve the issue.",
+     "started": "2026-12-17T10:10:23Z",
+     "title": "Push notifications in SumUp Business Account are affected",
+     "url": "https://status.sumup.com"
+    }
+   ],
+   "level": "minor",
    "name": "SumUp",
    "notes": [],
+   "since": "2026-12-17T10:10:23Z",
    "source": "official"
   },
   "telegram": {
@@ -942,7 +948,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "1 smaller notice on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1084,7 +1090,10 @@
   "instagram": {
    "fails": 0
   },
-  "linkedin": {},
+  "linkedin": {
+   "errors": 22,
+   "last_error": "HTTPError: HTTP Error 401: Unauthorized"
+  },
   "messenger": {
    "fails": 0
   },
@@ -1143,7 +1152,7 @@
  },
  "stats": {
   "apple": {
-   "m30": 1308,
+   "m30": 1295,
    "m90": 1308,
    "n30": 4,
    "n90": 4
@@ -1185,7 +1194,7 @@
    "n90": 17
   },
   "claude": {
-   "m30": 12625,
+   "m30": 12214,
    "m90": 13762,
    "n30": 8,
    "n90": 8
@@ -1257,8 +1266,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 41483,
-   "m90": 41483,
+   "m30": 41894,
+   "m90": 41894,
    "n30": 1,
    "n90": 1
   },
@@ -1324,7 +1333,7 @@
   },
   "sage": {
    "m30": 38824,
-   "m90": 40069,
+   "m90": 40480,
    "n30": 2,
    "n90": 2
   },
@@ -1341,8 +1350,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 10634,
-   "m90": 10634,
+   "m30": 11045,
+   "m90": 11045,
    "n30": 1,
    "n90": 1
   },
@@ -1353,10 +1362,10 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 726,
-   "m90": 726,
-   "n30": 5,
-   "n90": 5
+   "m30": 1133,
+   "m90": 1133,
+   "n30": 6,
+   "n90": 6
   },
   "trello": {
    "m30": 284,
@@ -1377,20 +1386,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 39839,
-   "m90": 39839,
+   "m30": 40250,
+   "m90": 40250,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 13052,
+   "m30": 12640,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 7562,
-   "m90": 7562,
+   "m30": 7973,
+   "m90": 7973,
    "n30": 14,
    "n90": 14
   }
