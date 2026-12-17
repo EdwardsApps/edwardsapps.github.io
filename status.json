@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-17T06:00:56Z",
+ "attempted_at": "2026-12-17T10:06:51Z",
  "banners": [],
- "checked_at": "2026-12-17T06:00:56Z",
+ "checked_at": "2026-12-17T10:06:51Z",
  "counts": {
-  "major": 2,
+  "major": 1,
   "minor": 4,
-  "ok": 70,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
@@ -17,7 +17,7 @@
    "title": "Disruption with some GitHub services due to Docker outage"
   },
   {
-   "ended": "",
+   "ended": "2026-12-17T06:11:09Z",
    "level": "major",
    "started": "2026-12-16T18:19:43Z",
    "svc": "box",
@@ -483,19 +483,10 @@
    "source": "probe"
   },
   "box": {
-   "items": [
-    {
-     "detail": "Steps have been taken to remediate the issue with Microsoft Powerpoint Online, and we are observing significant improvement. We are continuing to monitor the service closely for any additional impact and will provide further updates as…",
-     "started": "2026-12-16T18:19:43Z",
-     "title": "[Critical] Issue with Microsoft Online Powerpoint",
-     "url": "https://stspg.io/tc4rmlwp1092"
-    }
-   ],
-   "level": "major",
-   "link": "Microsoft",
+   "items": [],
+   "level": "ok",
    "name": "Box",
    "notes": [],
-   "since": "2026-12-16T18:19:43Z",
    "source": "official"
   },
   "calendly": {
@@ -574,7 +565,9 @@
    "items": [],
    "level": "ok",
    "name": "Epic Games and Fortnite",
-   "notes": [],
+   "notes": [
+    "Planned maintenance under way: Fortnite: Downtime for v44.10 Update"
+   ],
    "source": "official"
   },
   "facebook": {
@@ -1174,8 +1167,8 @@
    "n90": 1
   },
   "box": {
-   "m30": 1462,
-   "m90": 1462,
+   "m30": 1472,
+   "m90": 1472,
    "n30": 4,
    "n90": 4
   },
@@ -1192,7 +1185,7 @@
    "n90": 17
   },
   "claude": {
-   "m30": 12871,
+   "m30": 12625,
    "m90": 13762,
    "n30": 8,
    "n90": 8
@@ -1264,8 +1257,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 41237,
-   "m90": 41237,
+   "m30": 41483,
+   "m90": 41483,
    "n30": 1,
    "n90": 1
   },
@@ -1331,7 +1324,7 @@
   },
   "sage": {
    "m30": 38824,
-   "m90": 39823,
+   "m90": 40069,
    "n30": 2,
    "n90": 2
   },
@@ -1348,8 +1341,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 10388,
-   "m90": 10388,
+   "m30": 10634,
+   "m90": 10634,
    "n30": 1,
    "n90": 1
   },
@@ -1384,20 +1377,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 39593,
-   "m90": 39593,
+   "m30": 39839,
+   "m90": 39839,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 13297,
+   "m30": 13052,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 7316,
-   "m90": 7316,
+   "m30": 7562,
+   "m90": 7562,
    "n30": 14,
    "n90": 14
   }

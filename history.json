@@ -1016,7 +1016,7 @@
    "title": "Partial APP and API outage"
   },
   {
-   "ended": "",
+   "ended": "2026-12-17T06:11:09Z",
    "level": "major",
    "started": "2026-12-16T18:19:43Z",
    "svc": "box",
