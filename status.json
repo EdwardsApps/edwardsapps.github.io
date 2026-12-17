@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-17T18:20:19Z",
+ "attempted_at": "2026-12-17T19:43:09Z",
  "banners": [],
- "checked_at": "2026-12-17T18:20:19Z",
+ "checked_at": "2026-12-17T19:43:09Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 68,
+  "minor": 5,
+  "ok": 69,
   "unknown": 1
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-17T18:30:35Z",
    "level": "minor",
    "started": "2026-12-17T17:08:10Z",
    "svc": "chatgpt",
@@ -504,18 +504,10 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [
-    {
-     "detail": "Some ChatGPT responses may end early. We are monitoring recovery as error rates improve.",
-     "started": "2026-12-17T17:08:10Z",
-     "title": "Elevated errors with ChatGPT conversations",
-     "url": "https://status.openai.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "ChatGPT (OpenAI)",
    "notes": [],
-   "since": "2026-12-17T17:08:10Z",
    "source": "official"
   },
   "claude": {
@@ -822,12 +814,6 @@
   "sage": {
    "items": [
     {
-     "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
-     "started": "2026-12-17T17:05:35Z",
-     "title": "Sage Expense Management - Partial Outage",
-     "url": "https://stspg.io/y6skjrll2j88"
-    },
-    {
      "detail": "We continue to investigate the issue related to customers in South Africa that use ABSA Bank. The issue related to Spanish banks is now resolved and Spanish customers are now able to operate with them normally. Avoiding a reoccurrence is…",
      "started": "2026-12-15T11:31:22Z",
      "title": "Banking Service - Partial Outage",
@@ -858,9 +844,7 @@
    "items": [],
    "level": "ok",
    "name": "Slack",
-   "notes": [
-    "Hybrid Post-Quantum Encryption Updates"
-   ],
+   "notes": [],
    "source": "official"
   },
   "snapchat": {
@@ -1105,7 +1089,7 @@
    "fails": 0
   },
   "linkedin": {
-   "errors": 30,
+   "errors": 38,
    "last_error": "HTTPError: HTTP Error 401: Unauthorized"
   },
   "messenger": {
@@ -1166,7 +1150,7 @@
  },
  "stats": {
   "apple": {
-   "m30": 1213,
+   "m30": 1130,
    "m90": 1308,
    "n30": 4,
    "n90": 4
@@ -1202,13 +1186,13 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 8990,
-   "m90": 9024,
+   "m30": 8917,
+   "m90": 9034,
    "n30": 18,
    "n90": 18
   },
   "claude": {
-   "m30": 12132,
+   "m30": 12049,
    "m90": 13762,
    "n30": 8,
    "n90": 8
@@ -1238,7 +1222,7 @@
    "n90": 3
   },
   "dropbox": {
-   "m30": 513,
+   "m30": 507,
    "m90": 513,
    "n30": 5,
    "n90": 5
@@ -1280,8 +1264,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 41977,
-   "m90": 41977,
+   "m30": 42060,
+   "m90": 42060,
    "n30": 1,
    "n90": 1
   },
@@ -1316,7 +1300,7 @@
    "n90": 2
   },
   "notion": {
-   "m30": 2108,
+   "m30": 2065,
    "m90": 2108,
    "n30": 4,
    "n90": 4
@@ -1347,7 +1331,7 @@
   },
   "sage": {
    "m30": 38824,
-   "m90": 40562,
+   "m90": 40645,
    "n30": 2,
    "n90": 2
   },
@@ -1364,8 +1348,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 11127,
-   "m90": 11127,
+   "m30": 11210,
+   "m90": 11210,
    "n30": 1,
    "n90": 1
   },
@@ -1376,8 +1360,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 1215,
-   "m90": 1215,
+   "m30": 1298,
+   "m90": 1298,
    "n30": 6,
    "n90": 6
   },
@@ -1400,20 +1384,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 40332,
-   "m90": 40332,
+   "m30": 40415,
+   "m90": 40415,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 12558,
+   "m30": 12475,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 8056,
-   "m90": 8056,
+   "m30": 8139,
+   "m90": 8139,
    "n30": 14,
    "n90": 14
   }
