@@ -1042,6 +1042,13 @@
    "started": "2026-12-17T17:08:10Z",
    "svc": "chatgpt",
    "title": "Elevated errors with ChatGPT conversations"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-17T19:53:34Z",
+   "svc": "tide",
+   "title": "Card management - technical issues"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

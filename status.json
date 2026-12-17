@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-17T19:43:09Z",
+ "attempted_at": "2026-12-18T08:14:11Z",
  "banners": [],
- "checked_at": "2026-12-17T19:43:09Z",
+ "checked_at": "2026-12-18T08:14:11Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 69,
+  "minor": 6,
+  "ok": 68,
   "unknown": 1
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-17T19:53:34Z",
+   "svc": "tide",
+   "title": "Card management - technical issues"
+  },
   {
    "ended": "2026-12-17T18:30:35Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-07T07:30:15Z",
    "svc": "claude",
    "title": "Elevated errors for multiple models"
-  },
-  {
-   "ended": "2026-12-07T17:37:40Z",
-   "level": "minor",
-   "started": "2026-12-07T02:58:56Z",
-   "svc": "chatgpt",
-   "title": "Elevated errors with ChatGPT conversations"
   }
  ],
  "services": {
@@ -507,7 +507,9 @@
    "items": [],
    "level": "ok",
    "name": "ChatGPT (OpenAI)",
-   "notes": [],
+   "notes": [
+    "1 smaller notice on their status page that should not affect most people."
+   ],
    "source": "official"
   },
   "claude": {
@@ -864,6 +866,12 @@
   "square": {
    "items": [
     {
+     "detail": "Monday Dec 21 from 10:00 UTC to 10:30 UTC, Square for Franchises Dashboard will be unavailable due to a scheduled security update. Thank you for your patience during this time. Taking orders, processing payments, and Square KDS will be…",
+     "started": "2026-12-17T22:07:11Z",
+     "title": "Security Update to Square for Franchises Dashboard",
+     "url": "https://www.issquareup.com"
+    },
+    {
      "detail": "We're continuing to work with our third-party partner on an issue affecting Square Credit Card. Card purchases continue to process as normal. Sellers can now make payments against the Square Credit Card balance from an external bank…",
      "started": "2026-12-10T22:50:31Z",
      "title": "Square Credit Card Disruption",
@@ -919,12 +927,24 @@
    "source": "probe"
   },
   "tide": {
-   "items": [],
-   "level": "ok",
-   "name": "Tide",
-   "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+   "items": [
+    {
+     "detail": "In the Tide App, you should now be able to: - See your Card details - Check your Card PIN - Freeze/Un-freeze your Card We are still working on full restoration of our services. We’ll let you know as soon as things are back to normal. For…",
+     "started": "2026-12-16T16:11:10Z",
+     "title": "Card management - technical issues",
+     "url": "https://stspg.io/4b1tm6f12xn2"
+    },
+    {
+     "detail": "Affected Members with accounts with sort code 236972 should now be able to: - Create Payees - Make Outbound Payments - Start seeing Inbound Payments We believe service is restored and will be monitoring for a while. For urgent queries…",
+     "started": "2026-12-16T19:25:21Z",
+     "title": "Payee creation and Outbound payments",
+     "url": "https://stspg.io/gn5p50zzmzj2"
+    }
    ],
+   "level": "minor",
+   "name": "Tide",
+   "notes": [],
+   "since": "2026-12-17T19:53:34Z",
    "source": "official"
   },
   "tiktok": {
@@ -1024,13 +1044,14 @@
   "zoom": {
    "items": [
     {
-     "detail": "We are continuing to work on a fix for this issue.",
+     "detail": "A subset of Windows client users were affected by a recent Microsoft Edge WebView2 update (version 159). Microsoft has since released version 159.0.4402.70, which resolves the Zoom Contact Center white screen and call acceptance issue…",
      "started": "2026-12-15T17:48:06Z",
      "title": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
      "url": "https://stspg.io/4tpr1q19vhv8"
     }
    ],
    "level": "minor",
+   "link": "Microsoft",
    "name": "Zoom",
    "notes": [],
    "since": "2026-12-15T17:48:05Z",
@@ -1089,7 +1110,7 @@
    "fails": 0
   },
   "linkedin": {
-   "errors": 38,
+   "errors": 111,
    "last_error": "HTTPError: HTTP Error 401: Unauthorized"
   },
   "messenger": {
@@ -1150,9 +1171,9 @@
  },
  "stats": {
   "apple": {
-   "m30": 1130,
+   "m30": 963,
    "m90": 1308,
-   "n30": 4,
+   "n30": 3,
    "n90": 4
   },
   "asana": {
@@ -1186,13 +1207,13 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 8917,
+   "m30": 8166,
    "m90": 9034,
    "n30": 18,
    "n90": 18
   },
   "claude": {
-   "m30": 12049,
+   "m30": 11298,
    "m90": 13762,
    "n30": 8,
    "n90": 8
@@ -1222,9 +1243,9 @@
    "n90": 3
   },
   "dropbox": {
-   "m30": 507,
+   "m30": 340,
    "m90": 513,
-   "n30": 5,
+   "n30": 4,
    "n90": 5
   },
   "epic": {
@@ -1264,8 +1285,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 42060,
-   "m90": 42060,
+   "m30": 42811,
+   "m90": 42811,
    "n30": 1,
    "n90": 1
   },
@@ -1300,9 +1321,9 @@
    "n90": 2
   },
   "notion": {
-   "m30": 2065,
+   "m30": 1764,
    "m90": 2108,
-   "n30": 4,
+   "n30": 3,
    "n90": 4
   },
   "onelogin": {
@@ -1331,7 +1352,7 @@
   },
   "sage": {
    "m30": 38824,
-   "m90": 40645,
+   "m90": 41396,
    "n30": 2,
    "n90": 2
   },
@@ -1348,8 +1369,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 11210,
-   "m90": 11210,
+   "m30": 11961,
+   "m90": 11961,
    "n30": 1,
    "n90": 1
   },
@@ -1360,10 +1381,16 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 1298,
-   "m90": 1298,
+   "m30": 2049,
+   "m90": 2049,
    "n30": 6,
    "n90": 6
+  },
+  "tide": {
+   "m30": 740,
+   "m90": 740,
+   "n30": 1,
+   "n90": 1
   },
   "trello": {
    "m30": 284,
@@ -1384,20 +1411,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 40415,
-   "m90": 40415,
+   "m30": 41166,
+   "m90": 41166,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 12475,
+   "m30": 11724,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 8139,
-   "m90": 8139,
+   "m30": 8890,
+   "m90": 8890,
    "n30": 14,
    "n90": 14
   }
