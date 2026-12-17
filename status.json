@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-17T16:58:03Z",
+ "attempted_at": "2026-12-17T18:20:19Z",
  "banners": [],
- "checked_at": "2026-12-17T16:58:03Z",
+ "checked_at": "2026-12-17T18:20:19Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 69,
+  "minor": 6,
+  "ok": 68,
   "unknown": 1
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-17T17:08:10Z",
+   "svc": "chatgpt",
+   "title": "Elevated errors with ChatGPT conversations"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-07T02:58:56Z",
    "svc": "chatgpt",
    "title": "Elevated errors with ChatGPT conversations"
-  },
-  {
-   "ended": "2026-12-06T03:03:38Z",
-   "level": "minor",
-   "started": "2026-12-06T01:34:55Z",
-   "svc": "chatgpt",
-   "title": "Delayed sign-in verification in ChatGPT"
   }
  ],
  "services": {
@@ -504,10 +504,18 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Some ChatGPT responses may end early. We are monitoring recovery as error rates improve.",
+     "started": "2026-12-17T17:08:10Z",
+     "title": "Elevated errors with ChatGPT conversations",
+     "url": "https://status.openai.com"
+    }
+   ],
+   "level": "minor",
    "name": "ChatGPT (OpenAI)",
    "notes": [],
+   "since": "2026-12-17T17:08:10Z",
    "source": "official"
   },
   "claude": {
@@ -522,7 +530,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -814,6 +822,12 @@
   "sage": {
    "items": [
     {
+     "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
+     "started": "2026-12-17T17:05:35Z",
+     "title": "Sage Expense Management - Partial Outage",
+     "url": "https://stspg.io/y6skjrll2j88"
+    },
+    {
      "detail": "We continue to investigate the issue related to customers in South Africa that use ABSA Bank. The issue related to Spanish banks is now resolved and Spanish customers are now able to operate with them normally. Avoiding a reoccurrence is…",
      "started": "2026-12-15T11:31:22Z",
      "title": "Banking Service - Partial Outage",
@@ -1091,7 +1105,7 @@
    "fails": 0
   },
   "linkedin": {
-   "errors": 22,
+   "errors": 30,
    "last_error": "HTTPError: HTTP Error 401: Unauthorized"
   },
   "messenger": {
@@ -1152,7 +1166,7 @@
  },
  "stats": {
   "apple": {
-   "m30": 1295,
+   "m30": 1213,
    "m90": 1308,
    "n30": 4,
    "n90": 4
@@ -1188,13 +1202,13 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 8952,
-   "m90": 8952,
-   "n30": 17,
-   "n90": 17
+   "m30": 8990,
+   "m90": 9024,
+   "n30": 18,
+   "n90": 18
   },
   "claude": {
-   "m30": 12214,
+   "m30": 12132,
    "m90": 13762,
    "n30": 8,
    "n90": 8
@@ -1266,8 +1280,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 41894,
-   "m90": 41894,
+   "m30": 41977,
+   "m90": 41977,
    "n30": 1,
    "n90": 1
   },
@@ -1333,7 +1347,7 @@
   },
   "sage": {
    "m30": 38824,
-   "m90": 40480,
+   "m90": 40562,
    "n30": 2,
    "n90": 2
   },
@@ -1350,8 +1364,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 11045,
-   "m90": 11045,
+   "m30": 11127,
+   "m90": 11127,
    "n30": 1,
    "n90": 1
   },
@@ -1362,8 +1376,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 1133,
-   "m90": 1133,
+   "m30": 1215,
+   "m90": 1215,
    "n30": 6,
    "n90": 6
   },
@@ -1386,20 +1400,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 40250,
-   "m90": 40250,
+   "m30": 40332,
+   "m90": 40332,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 12640,
+   "m30": 12558,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 7973,
-   "m90": 7973,
+   "m30": 8056,
+   "m90": 8056,
    "n30": 14,
    "n90": 14
   }
