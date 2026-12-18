@@ -1049,6 +1049,13 @@
    "started": "2026-12-17T19:53:34Z",
    "svc": "tide",
    "title": "Card management - technical issues"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-18T15:27:46Z",
+   "svc": "claude",
+   "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
