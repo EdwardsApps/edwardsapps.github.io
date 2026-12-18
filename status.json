@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-18T16:41:22Z",
+ "attempted_at": "2026-12-18T18:25:05Z",
  "banners": [],
- "checked_at": "2026-12-18T16:41:22Z",
+ "checked_at": "2026-12-18T18:25:05Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 68,
+  "minor": 5,
+  "ok": 69,
   "unknown": 1
  },
  "recent": [
@@ -17,7 +17,7 @@
    "title": "Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)"
   },
   {
-   "ended": "",
+   "ended": "2026-12-18T16:51:39Z",
    "level": "minor",
    "started": "2026-12-18T15:52:58Z",
    "svc": "dropbox",
@@ -530,7 +530,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -556,18 +556,10 @@
    "source": "official"
   },
   "dropbox": {
-   "items": [
-    {
-     "detail": "We are currently investigating this issue.",
-     "started": "2026-12-18T15:52:58Z",
-     "title": "Dropbox Chat is not working as expected for some users",
-     "url": "https://stspg.io/cwqhlcdx6zyx"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Dropbox",
    "notes": [],
-   "since": "2026-12-18T15:52:58Z",
    "source": "official"
   },
   "ebay": {
@@ -822,6 +814,12 @@
   "sage": {
    "items": [
     {
+     "detail": "We have identified that a subset of customers globally are experiencing issues when using Business Intelligence Reporting. We are currently investigating.",
+     "started": "2026-12-18T16:41:26Z",
+     "title": "Sage Construction Management - Partial Outage",
+     "url": "https://stspg.io/mv31y9kncjll"
+    },
+    {
      "detail": "We continue to investigate the issue related to customers in South Africa that use ABSA Bank. We have identified that customers in Spain using Spanish banks will experience issues again synchronizing transactions, onboarding and…",
      "started": "2026-12-15T11:31:22Z",
      "title": "Banking Service - Partial Outage",
@@ -1036,7 +1034,7 @@
   "zoom": {
    "items": [
     {
-     "detail": "We have successfully identified the root cause affecting service degradation affecting Zoom Simulive Webinar. Our team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. Thank you…",
+     "detail": "Our team continue to actively work on a resolution, and we will keep you informed with timely updates as progress is made. Thank you for your patience.",
      "started": "2026-12-18T11:50:30Z",
      "title": "Service Degradation Affecting Zoom Simulive Webinar",
      "url": "https://stspg.io/zbrxcnzrgn0k"
@@ -1108,7 +1106,7 @@
    "fails": 0
   },
   "linkedin": {
-   "errors": 159,
+   "errors": 169,
    "last_error": "HTTPError: HTTP Error 401: Unauthorized"
   },
   "messenger": {
@@ -1169,7 +1167,7 @@
  },
  "stats": {
   "apple": {
-   "m30": 914,
+   "m30": 810,
    "m90": 1308,
    "n30": 3,
    "n90": 4
@@ -1205,13 +1203,13 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 7678,
-   "m90": 9053,
-   "n30": 19,
+   "m30": 7747,
+   "m90": 9157,
+   "n30": 18,
    "n90": 19
   },
   "claude": {
-   "m30": 10823,
+   "m30": 10719,
    "m90": 13794,
    "n30": 9,
    "n90": 9
@@ -1241,8 +1239,8 @@
    "n90": 3
   },
   "dropbox": {
-   "m30": 388,
-   "m90": 561,
+   "m30": 398,
+   "m90": 571,
    "n30": 5,
    "n90": 6
   },
@@ -1283,7 +1281,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 43086,
+   "m30": 42982,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1349,8 +1347,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 38825,
-   "m90": 41904,
+   "m30": 38824,
+   "m90": 42007,
    "n30": 2,
    "n90": 2
   },
@@ -1367,8 +1365,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 12468,
-   "m90": 12468,
+   "m30": 12572,
+   "m90": 12572,
    "n30": 1,
    "n90": 1
   },
@@ -1379,8 +1377,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 2556,
-   "m90": 2556,
+   "m30": 2660,
+   "m90": 2660,
    "n30": 6,
    "n90": 6
   },
@@ -1409,20 +1407,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 41673,
-   "m90": 41673,
+   "m30": 41777,
+   "m90": 41777,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 11217,
+   "m30": 11113,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 9397,
-   "m90": 9397,
+   "m30": 9501,
+   "m90": 9501,
    "n30": 14,
    "n90": 14
   }
