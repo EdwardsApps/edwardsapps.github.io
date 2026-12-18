@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-18T08:14:11Z",
+ "attempted_at": "2026-12-18T14:37:23Z",
  "banners": [],
- "checked_at": "2026-12-18T08:14:11Z",
+ "checked_at": "2026-12-18T14:37:23Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 68,
+  "minor": 5,
+  "ok": 69,
   "unknown": 1
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-18T08:25:42Z",
    "level": "minor",
    "started": "2026-12-17T19:53:34Z",
    "svc": "tide",
@@ -507,9 +507,7 @@
    "items": [],
    "level": "ok",
    "name": "ChatGPT (OpenAI)",
-   "notes": [
-    "1 smaller notice on their status page that should not affect most people."
-   ],
+   "notes": [],
    "source": "official"
   },
   "claude": {
@@ -816,7 +814,13 @@
   "sage": {
    "items": [
     {
-     "detail": "We continue to investigate the issue related to customers in South Africa that use ABSA Bank. The issue related to Spanish banks is now resolved and Spanish customers are now able to operate with them normally. Avoiding a reoccurrence is…",
+     "detail": "We have identified an issue preventing a subset of customers across all regions from accessing Sage.com. Affected customers were receiving 500 errors. The service is performing as expected. Avoiding a reoccurrence is our priority as we…",
+     "started": "2026-12-18T09:46:15Z",
+     "title": "Sage.com Websites - Major Outage",
+     "url": "https://stspg.io/4lmrvf56qldd"
+    },
+    {
+     "detail": "We continue to investigate the issue related to customers in South Africa that use ABSA Bank. We have identified that customers in Spain using Spanish banks will experience issues again synchronizing transactions, onboarding and…",
      "started": "2026-12-15T11:31:22Z",
      "title": "Banking Service - Partial Outage",
      "url": "https://stspg.io/xjc5qwyy3dv2"
@@ -907,7 +911,7 @@
   "sumup": {
    "items": [
     {
-     "detail": "Some push notifications in SumUp Business Account are not being sent. The team has identified the cause and are working on resolve the issue.",
+     "detail": "Some push notifications in SumUp Business Account are not being sent. The team has identified the cause and are working on resolve the issue",
      "started": "2026-12-17T10:10:23Z",
      "title": "Push notifications in SumUp Business Account are affected",
      "url": "https://status.sumup.com"
@@ -927,24 +931,10 @@
    "source": "probe"
   },
   "tide": {
-   "items": [
-    {
-     "detail": "In the Tide App, you should now be able to: - See your Card details - Check your Card PIN - Freeze/Un-freeze your Card We are still working on full restoration of our services. We’ll let you know as soon as things are back to normal. For…",
-     "started": "2026-12-16T16:11:10Z",
-     "title": "Card management - technical issues",
-     "url": "https://stspg.io/4b1tm6f12xn2"
-    },
-    {
-     "detail": "Affected Members with accounts with sort code 236972 should now be able to: - Create Payees - Make Outbound Payments - Start seeing Inbound Payments We believe service is restored and will be monitoring for a while. For urgent queries…",
-     "started": "2026-12-16T19:25:21Z",
-     "title": "Payee creation and Outbound payments",
-     "url": "https://stspg.io/gn5p50zzmzj2"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Tide",
    "notes": [],
-   "since": "2026-12-17T19:53:34Z",
    "source": "official"
   },
   "tiktok": {
@@ -1044,6 +1034,12 @@
   "zoom": {
    "items": [
     {
+     "detail": "We have successfully identified the root cause affecting service degradation affecting Zoom Simulive Webinar. Our team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. Thank you…",
+     "started": "2026-12-18T11:50:30Z",
+     "title": "Service Degradation Affecting Zoom Simulive Webinar",
+     "url": "https://stspg.io/zbrxcnzrgn0k"
+    },
+    {
      "detail": "A subset of Windows client users were affected by a recent Microsoft Edge WebView2 update (version 159). Microsoft has since released version 159.0.4402.70, which resolves the Zoom Contact Center white screen and call acceptance issue…",
      "started": "2026-12-15T17:48:06Z",
      "title": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
@@ -1110,7 +1106,7 @@
    "fails": 0
   },
   "linkedin": {
-   "errors": 111,
+   "errors": 148,
    "last_error": "HTTPError: HTTP Error 401: Unauthorized"
   },
   "messenger": {
@@ -1207,13 +1203,13 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 8166,
+   "m30": 7783,
    "m90": 9034,
    "n30": 18,
    "n90": 18
   },
   "claude": {
-   "m30": 11298,
+   "m30": 10915,
    "m90": 13762,
    "n30": 8,
    "n90": 8
@@ -1255,9 +1251,9 @@
    "n90": 3
   },
   "github": {
-   "m30": 1474,
+   "m30": 1439,
    "m90": 1474,
-   "n30": 21,
+   "n30": 20,
    "n90": 21
   },
   "gocardless": {
@@ -1285,8 +1281,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 42811,
-   "m90": 42811,
+   "m30": 43194,
+   "m90": 43194,
    "n30": 1,
    "n90": 1
   },
@@ -1351,8 +1347,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 38824,
-   "m90": 41396,
+   "m30": 38825,
+   "m90": 41780,
    "n30": 2,
    "n90": 2
   },
@@ -1369,8 +1365,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 11961,
-   "m90": 11961,
+   "m30": 12344,
+   "m90": 12344,
    "n30": 1,
    "n90": 1
   },
@@ -1381,14 +1377,14 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 2049,
-   "m90": 2049,
+   "m30": 2433,
+   "m90": 2433,
    "n30": 6,
    "n90": 6
   },
   "tide": {
-   "m30": 740,
-   "m90": 740,
+   "m30": 752,
+   "m90": 752,
    "n30": 1,
    "n90": 1
   },
@@ -1411,20 +1407,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 41166,
-   "m90": 41166,
+   "m30": 41549,
+   "m90": 41549,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 11724,
+   "m30": 11341,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 8890,
-   "m90": 8890,
+   "m30": 9273,
+   "m90": 9273,
    "n30": 14,
    "n90": 14
   }
