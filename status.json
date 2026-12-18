@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-18T20:47:05Z",
+ "attempted_at": "2026-12-18T22:09:31Z",
  "banners": [],
- "checked_at": "2026-12-18T20:47:05Z",
+ "checked_at": "2026-12-18T22:09:31Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 4,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-18T20:57:21Z",
    "level": "minor",
    "started": "2026-12-18T19:57:15Z",
    "svc": "chatgpt",
@@ -504,18 +504,10 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [
-    {
-     "detail": "We’ve applied a mitigation and are seeing recovery. We’re monitoring the affected services while delayed events are processed. API webhook deliveries, mobile subscription changes, and recent activity in the Compliance API may still be…",
-     "started": "2026-12-18T19:57:15Z",
-     "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
-     "url": "https://status.openai.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "ChatGPT (OpenAI)",
    "notes": [],
-   "since": "2026-12-18T19:57:15Z",
    "source": "official"
   },
   "claude": {
@@ -1163,7 +1155,7 @@
  },
  "stats": {
   "apple": {
-   "m30": 668,
+   "m30": 586,
    "m90": 1308,
    "n30": 3,
    "n90": 4
@@ -1199,13 +1191,13 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 7806,
-   "m90": 9216,
+   "m30": 7817,
+   "m90": 9227,
    "n30": 19,
    "n90": 20
   },
   "claude": {
-   "m30": 10577,
+   "m30": 10495,
    "m90": 13794,
    "n30": 9,
    "n90": 9
@@ -1277,7 +1269,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 42840,
+   "m30": 42758,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1343,8 +1335,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 38824,
-   "m90": 42149,
+   "m30": 38825,
+   "m90": 42232,
    "n30": 2,
    "n90": 2
   },
@@ -1361,8 +1353,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 12714,
-   "m90": 12714,
+   "m30": 12797,
+   "m90": 12797,
    "n30": 1,
    "n90": 1
   },
@@ -1373,8 +1365,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 2802,
-   "m90": 2802,
+   "m30": 2885,
+   "m90": 2885,
    "n30": 6,
    "n90": 6
   },
@@ -1391,7 +1383,7 @@
    "n90": 1
   },
   "vercel": {
-   "m30": 327,
+   "m30": 245,
    "m90": 329,
    "n30": 2,
    "n90": 2
@@ -1403,20 +1395,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 41919,
-   "m90": 41919,
+   "m30": 42002,
+   "m90": 42002,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 10971,
+   "m30": 10889,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 9643,
-   "m90": 9643,
+   "m30": 9725,
+   "m90": 9725,
    "n30": 14,
    "n90": 14
   }
