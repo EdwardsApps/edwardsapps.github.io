@@ -1070,6 +1070,13 @@
    "started": "2026-12-18T16:21:52Z",
    "svc": "chatgpt",
    "title": "Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-18T19:57:15Z",
+   "svc": "chatgpt",
+   "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
