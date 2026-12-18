@@ -1051,11 +1051,18 @@
    "title": "Card management - technical issues"
   },
   {
-   "ended": "",
+   "ended": "2026-12-18T15:59:48Z",
    "level": "minor",
    "started": "2026-12-18T15:27:46Z",
    "svc": "claude",
    "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-18T15:52:58Z",
+   "svc": "dropbox",
+   "title": "Dropbox Chat is not working as expected for some users"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
