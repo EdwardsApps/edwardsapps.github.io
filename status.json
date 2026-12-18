@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-18T16:20:43Z",
+ "attempted_at": "2026-12-18T16:41:22Z",
  "banners": [],
- "checked_at": "2026-12-18T16:20:43Z",
+ "checked_at": "2026-12-18T16:41:22Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 69,
+  "minor": 6,
+  "ok": 68,
   "unknown": 1
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-18T16:21:52Z",
+   "svc": "chatgpt",
+   "title": "Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-07T21:45:51Z",
    "svc": "microsoft365",
    "title": "Microsoft Copilot: Service degradation"
-  },
-  {
-   "ended": "2026-12-07T20:13:34Z",
-   "level": "major",
-   "started": "2026-12-07T19:29:21Z",
-   "svc": "github",
-   "title": "Disruption with GitHub Actions"
   }
  ],
  "services": {
@@ -504,10 +504,18 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.",
+     "started": "2026-12-18T16:21:52Z",
+     "title": "Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)",
+     "url": "https://status.openai.com"
+    }
+   ],
+   "level": "minor",
    "name": "ChatGPT (OpenAI)",
    "notes": [],
+   "since": "2026-12-18T16:21:52Z",
    "source": "official"
   },
   "claude": {
@@ -1100,7 +1108,7 @@
    "fails": 0
   },
   "linkedin": {
-   "errors": 157,
+   "errors": 159,
    "last_error": "HTTPError: HTTP Error 401: Unauthorized"
   },
   "messenger": {
@@ -1161,7 +1169,7 @@
  },
  "stats": {
   "apple": {
-   "m30": 935,
+   "m30": 914,
    "m90": 1308,
    "n30": 3,
    "n90": 4
@@ -1197,13 +1205,13 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 7679,
-   "m90": 9034,
-   "n30": 18,
-   "n90": 18
+   "m30": 7678,
+   "m90": 9053,
+   "n30": 19,
+   "n90": 19
   },
   "claude": {
-   "m30": 10844,
+   "m30": 10823,
    "m90": 13794,
    "n30": 9,
    "n90": 9
@@ -1233,8 +1241,8 @@
    "n90": 3
   },
   "dropbox": {
-   "m30": 367,
-   "m90": 540,
+   "m30": 388,
+   "m90": 561,
    "n30": 5,
    "n90": 6
   },
@@ -1275,7 +1283,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 43107,
+   "m30": 43086,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1341,8 +1349,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 38824,
-   "m90": 41883,
+   "m30": 38825,
+   "m90": 41904,
    "n30": 2,
    "n90": 2
   },
@@ -1359,8 +1367,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 12448,
-   "m90": 12448,
+   "m30": 12468,
+   "m90": 12468,
    "n30": 1,
    "n90": 1
   },
@@ -1371,8 +1379,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 2536,
-   "m90": 2536,
+   "m30": 2556,
+   "m90": 2556,
    "n30": 6,
    "n90": 6
   },
@@ -1401,20 +1409,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 41653,
-   "m90": 41653,
+   "m30": 41673,
+   "m90": 41673,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 11238,
+   "m30": 11217,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 9376,
-   "m90": 9376,
+   "m30": 9397,
+   "m90": 9397,
    "n30": 14,
    "n90": 14
   }
