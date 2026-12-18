@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-18T14:37:23Z",
+ "attempted_at": "2026-12-18T15:18:50Z",
  "banners": [],
- "checked_at": "2026-12-18T14:37:23Z",
+ "checked_at": "2026-12-18T15:18:50Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 69,
+  "minor": 4,
+  "ok": 70,
   "unknown": 1
  },
  "recent": [
@@ -646,20 +646,12 @@
    "source": "official"
   },
   "hmrc-cis": {
-   "items": [
-    {
-     "detail": "We are aware of an issue affecting the online Construction Industry Scheme (CIS) verification service. Currently, some verification requests are taking longer than usual to process. You may experience delays in receiving confirmation of a…",
-     "started": "2026-11-18T14:43:08Z",
-     "title": "CIS subcontractor verification delays",
-     "url": "https://www.gov.uk/government/publications/construction-industry-scheme-service-availability-and-issues/construction-industry-scheme-cis-service-availability-and-issues"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "HMRC: Construction Industry Scheme",
    "notes": [
-    "HMRC lists 6 known issues, starting with “CIS online service verification issues”."
+    "HMRC lists 7 known issues, starting with “CIS subcontractor verification delays”."
    ],
-   "since": "2026-11-18T14:43:08Z",
    "source": "official"
   },
   "hmrc-ct": {
@@ -911,7 +903,7 @@
   "sumup": {
    "items": [
     {
-     "detail": "Some push notifications in SumUp Business Account are not being sent. The team has identified the cause and are working on resolve the issue",
+     "detail": "Push notifications for SumUp Business Account are recovering but some notifications are still not being delivered as expected. If you are affected by this issue and need immediate assistance, please contact our Support team.",
      "started": "2026-12-17T10:10:23Z",
      "title": "Push notifications in SumUp Business Account are affected",
      "url": "https://status.sumup.com"
@@ -1106,7 +1098,7 @@
    "fails": 0
   },
   "linkedin": {
-   "errors": 148,
+   "errors": 151,
    "last_error": "HTTPError: HTTP Error 401: Unauthorized"
   },
   "messenger": {
@@ -1203,13 +1195,13 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 7783,
+   "m30": 7741,
    "m90": 9034,
    "n30": 18,
    "n90": 18
   },
   "claude": {
-   "m30": 10915,
+   "m30": 10873,
    "m90": 13762,
    "n30": 8,
    "n90": 8
@@ -1281,8 +1273,8 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 43194,
-   "m90": 43194,
+   "m30": 43169,
+   "m90": 43204,
    "n30": 1,
    "n90": 1
   },
@@ -1347,8 +1339,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 38825,
-   "m90": 41780,
+   "m30": 38824,
+   "m90": 41821,
    "n30": 2,
    "n90": 2
   },
@@ -1365,8 +1357,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 12344,
-   "m90": 12344,
+   "m30": 12386,
+   "m90": 12386,
    "n30": 1,
    "n90": 1
   },
@@ -1377,8 +1369,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 2433,
-   "m90": 2433,
+   "m30": 2474,
+   "m90": 2474,
    "n30": 6,
    "n90": 6
   },
@@ -1407,20 +1399,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 41549,
-   "m90": 41549,
+   "m30": 41591,
+   "m90": 41591,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 11341,
+   "m30": 11300,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 9273,
-   "m90": 9273,
+   "m30": 9314,
+   "m90": 9314,
    "n30": 14,
    "n90": 14
   }
