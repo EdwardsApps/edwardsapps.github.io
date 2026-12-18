@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-18T22:09:31Z",
+ "attempted_at": "2026-12-19T03:40:02Z",
  "banners": [],
- "checked_at": "2026-12-18T22:09:31Z",
+ "checked_at": "2026-12-19T03:40:02Z",
  "counts": {
   "major": 1,
-  "minor": 4,
-  "ok": 71,
+  "minor": 3,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
@@ -108,7 +108,7 @@
    "title": "Affected: App"
   },
   {
-   "ended": "",
+   "ended": "2026-12-18T22:20:02Z",
    "level": "minor",
    "started": "2026-12-15T17:48:05Z",
    "svc": "zoom",
@@ -862,15 +862,15 @@
   "square": {
    "items": [
     {
-     "detail": "Monday Dec 21 from 10:00 UTC to 10:30 UTC, Square for Franchises Dashboard will be unavailable due to a scheduled security update. Thank you for your patience during this time. Taking orders, processing payments, and Square KDS will be…",
-     "started": "2026-12-17T22:07:11Z",
-     "title": "Security Update to Square for Franchises Dashboard",
+     "detail": "We’re making progress with our third-party partner on an issue affecting Square Credit Card. Card purchases continue to process as normal. Sellers can now make payments against the Square Credit Card balance from an external bank account…",
+     "started": "2026-12-10T22:50:31Z",
+     "title": "Square Credit Card Disruption",
      "url": "https://www.issquareup.com"
     },
     {
-     "detail": "We're continuing to work with our third-party partner on an issue affecting Square Credit Card. Card purchases continue to process as normal. Sellers can now make payments against the Square Credit Card balance from an external bank…",
-     "started": "2026-12-10T22:50:31Z",
-     "title": "Square Credit Card Disruption",
+     "detail": "Monday Dec 21 from 10:00 UTC to 10:30 UTC, Square for Franchises Dashboard will be unavailable due to a scheduled security update. Thank you for your patience during this time. Taking orders, processing payments, and Square KDS will be…",
+     "started": "2026-12-17T22:07:11Z",
+     "title": "Security Update to Square for Franchises Dashboard",
      "url": "https://www.issquareup.com"
     },
     {
@@ -948,7 +948,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "1 smaller notice on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1030,18 +1030,10 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [
-    {
-     "detail": "",
-     "started": "",
-     "title": "Affected: Zoom Contact Center",
-     "url": "https://www.zoomstatus.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Zoom",
    "notes": [],
-   "since": "2026-12-15T17:48:05Z",
    "source": "official"
   }
  },
@@ -1155,9 +1147,9 @@
  },
  "stats": {
   "apple": {
-   "m30": 586,
+   "m30": 429,
    "m90": 1308,
-   "n30": 3,
+   "n30": 2,
    "n90": 4
   },
   "asana": {
@@ -1197,9 +1189,9 @@
    "n90": 20
   },
   "claude": {
-   "m30": 10495,
+   "m30": 10246,
    "m90": 13794,
-   "n30": 9,
+   "n30": 8,
    "n90": 9
   },
   "cloudflare": {
@@ -1269,7 +1261,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 42758,
+   "m30": 42428,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1335,8 +1327,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 38825,
-   "m90": 42232,
+   "m30": 38824,
+   "m90": 42562,
    "n30": 2,
    "n90": 2
   },
@@ -1353,8 +1345,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 12797,
-   "m90": 12797,
+   "m30": 13127,
+   "m90": 13127,
    "n30": 1,
    "n90": 1
   },
@@ -1365,8 +1357,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 2885,
-   "m90": 2885,
+   "m30": 3215,
+   "m90": 3215,
    "n30": 6,
    "n90": 6
   },
@@ -1383,9 +1375,9 @@
    "n90": 1
   },
   "vercel": {
-   "m30": 245,
+   "m30": 139,
    "m90": 329,
-   "n30": 2,
+   "n30": 1,
    "n90": 2
   },
   "whatsapp": {
@@ -1395,20 +1387,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 42002,
-   "m90": 42002,
+   "m30": 42332,
+   "m90": 42332,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 10889,
+   "m30": 10558,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 9725,
-   "m90": 9725,
+   "m30": 9735,
+   "m90": 9735,
    "n30": 14,
    "n90": 14
   }
