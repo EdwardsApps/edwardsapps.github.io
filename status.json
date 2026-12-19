@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-19T17:47:26Z",
+ "attempted_at": "2026-12-19T21:55:31Z",
  "banners": [],
- "checked_at": "2026-12-19T17:47:26Z",
+ "checked_at": "2026-12-19T21:55:31Z",
  "counts": {
   "major": 1,
-  "minor": 3,
-  "ok": 72,
+  "minor": 4,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-19T17:55:43Z",
+   "svc": "claude",
+   "title": "Some users unable to sign in with Apple on the Claude iOS app"
+  },
   {
    "ended": "2026-12-19T04:52:37Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-08T10:35:46Z",
    "svc": "netlify",
    "title": "Analytics and Billing Usage Metrics Delayed or Unavailable"
-  },
-  {
-   "ended": "2026-12-08T05:37:36Z",
-   "level": "minor",
-   "started": "2026-12-08T05:21:28Z",
-   "svc": "canva",
-   "title": "Some users may have issues using Canva Search"
   }
  ],
  "services": {
@@ -511,10 +511,19 @@
    "source": "official"
   },
   "claude": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We are continuing to investigate an issue with Sign in with Apple on the Claude iOS app. Some sign-in attempts are still failing, and trying again often works. We will provide an update as soon as possible.",
+     "started": "2026-12-19T17:55:43Z",
+     "title": "Some users unable to sign in with Apple on the Claude iOS app",
+     "url": "https://stspg.io/l42xrw8rf59h"
+    }
+   ],
+   "level": "minor",
+   "link": "Apple",
    "name": "Claude (Anthropic)",
    "notes": [],
+   "since": "2026-12-19T17:55:43Z",
    "source": "official"
   },
   "cloudflare": {
@@ -522,7 +531,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -812,12 +821,6 @@
      "url": "https://stspg.io/30g52chcczfm"
     },
     {
-     "detail": "The services are performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the services.",
-     "started": "2026-12-19T11:33:18Z",
-     "title": "Sage Expense Management - Major Outage",
-     "url": "https://stspg.io/9cv887n42cs5"
-    },
-    {
      "detail": "We have identified that a subset of customers globally are experiencing issues when using Business Intelligence Reporting. We are currently investigating.",
      "started": "2026-12-18T16:41:26Z",
      "title": "Sage Construction Management - Partial Outage",
@@ -828,9 +831,16 @@
      "started": "2026-12-15T11:31:22Z",
      "title": "Banking Service - Partial Outage",
      "url": "https://stspg.io/xjc5qwyy3dv2"
+    },
+    {
+     "detail": "We have identified an issue preventing a subset of customers in the UK from submitting VAT returns to HMRC through Sage 50 Accounts. At the HMRC login screen, affected users are receiving an \"Unhandled exception error. Value cannot be…",
+     "started": "2026-12-02T14:50:11Z",
+     "title": "Sage 50 Accounts - Partial Outage",
+     "url": "https://stspg.io/s347qk0n3587"
     }
    ],
    "level": "major",
+   "link": "HMRC",
    "name": "Sage",
    "notes": [],
    "since": "2026-11-23T15:23:22Z",
@@ -1194,10 +1204,10 @@
    "n90": 20
   },
   "claude": {
-   "m30": 10219,
-   "m90": 13794,
-   "n30": 7,
-   "n90": 9
+   "m30": 10458,
+   "m90": 14033,
+   "n30": 8,
+   "n90": 10
   },
   "cloudflare": {
    "m30": 1691,
@@ -1236,9 +1246,9 @@
    "n90": 3
   },
   "github": {
-   "m30": 1356,
+   "m30": 1313,
    "m90": 1474,
-   "n30": 19,
+   "n30": 18,
    "n90": 21
   },
   "gocardless": {
@@ -1248,7 +1258,7 @@
    "n90": 1
   },
   "godaddy": {
-   "m30": 429,
+   "m30": 413,
    "m90": 429,
    "n30": 4,
    "n90": 4
@@ -1266,7 +1276,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 41580,
+   "m30": 41332,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1333,7 +1343,7 @@
   },
   "sage": {
    "m30": 38825,
-   "m90": 43410,
+   "m90": 43658,
    "n30": 2,
    "n90": 2
   },
@@ -1350,8 +1360,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 13974,
-   "m90": 13974,
+   "m30": 14223,
+   "m90": 14223,
    "n30": 1,
    "n90": 1
   },
@@ -1362,8 +1372,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 4010,
-   "m90": 4063,
+   "m30": 4009,
+   "m90": 4311,
    "n30": 6,
    "n90": 6
   },
@@ -1392,13 +1402,13 @@
    "n90": 2
   },
   "wise": {
-   "m30": 43179,
-   "m90": 43179,
+   "m30": 43200,
+   "m90": 43428,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 9711,
+   "m30": 9463,
    "m90": 20267,
    "n30": 3,
    "n90": 3
