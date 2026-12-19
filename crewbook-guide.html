@@ -67,7 +67,7 @@
         <p class="kicker">CrewBook · User guide</p>
         <h1>How to use CrewBook.</h1>
         <p class="lede">Every page of the app, step by step — the calendar and Day View your office runs on, WhatsApp briefs to the crews, holidays and wages, expenses and mileage, purchase invoices and Costings, and the sales area built in. Each chapter ends with fixes for the things that trip people up.</p>
-        <p class="guide-meta"><span>Updated <strong>November 2026</strong></span><span>Applies to <strong>CrewBook on the web and installed</strong></span><span>Also available in print — download below</span></p>
+        <p class="guide-meta"><span>Updated <strong>December 2026</strong></span><span>Applies to <strong>CrewBook on the web and installed</strong></span><span>Also available in print — download below</span></p>
         <div class="cta-row">
           <a class="button button-primary" href="downloads/crewbook-user-guide.pdf">Download as PDF</a>
           <a class="button button-ghost" href="https://crewbook.me" rel="noopener">Open CrewBook</a>
@@ -129,6 +129,7 @@
             <li><a href="#credit-check">Credit checks</a></li>
             <li><a href="#costings">Costings (P&amp;L)</a></li>
             <li><a href="#reports">Reports</a></li>
+            <li><a href="#report-ons-survey">ONS Construction Survey</a></li>
           </ul>
         </div>
         <div class="toc-group">
@@ -400,7 +401,7 @@
         </figure>
         <ul>
           <li><strong>Summary</strong> — the job at a glance: badges, invoice status bar, the <span class="ui">Raise draft document</span> button (see <a href="#qci-area">the QCI area</a>), cards for each section with <span class="ui">Open tab →</span> shortcuts, and the editable amber <span class="ui">Site Notes</span> card — those notes show on the Day Overview and go out in the WhatsApp brief.</li>
-          <li><strong>Job Setup</strong> — click any row to edit the client, contract number, site, coordinator, address, What3Words and contacts. Changing the contract number offers to apply it to the site's other days and stamp it onto linked costs; editing the site or client on a numbered contract syncs across its other days automatically. Job actions live here too: <span class="ui">WhatsApp gang</span>, <span class="ui">Move day</span> (everything moves with it), <span class="ui">Add another day</span> (same details, fresh costs), and the danger zone — <span class="ui">Cancel job…</span> with a reason (stays on the calendar, struck through, reinstatable) or a two-step permanent delete.</li>
+          <li><strong>Job Setup</strong> — click any row to edit the client, contract number, site, coordinator, address, What3Words and contacts. Changing the contract number offers to apply it to the site's other days and stamp it onto linked costs; editing the site or client on a numbered contract syncs across its other days automatically. Job actions live here too: <span class="ui">WhatsApp gang</span>, <span class="ui">Move day</span> (everything moves with it), <span class="ui">Add another day</span> (same details, fresh costs), <a href="#job-editor-safety">risk assessments and method statements</a>, and the danger zone — <span class="ui">Cancel job…</span> with a reason (stays on the calendar, struck through, reinstatable) or a two-step permanent delete.</li>
           <li><strong>Workers</strong> — the gang with shifts, driver ticks, and subsistence/hotel allowances per worker.</li>
           <li><strong>Own Plant</strong> — tick the company plant on site (Big Plant, Smaller Plant, Incidentals &amp; Tools). Picking a paver adds its usual rollers and opens the haulage form — movement, quoted cost (auto-filled), from/to, and an invoice check. <strong>Changes here only save when you click <span class="ui">Save plant</span>.</strong></li>
           <li><strong>Materials</strong> — orders with supplier, quantity, unit and price; <span class="ui">From Yard</span> for own stock; <span class="ui">Split Load</span> for two materials on one wagon — its charge line is added automatically, stays tied to that material and follows the material's booked tick rather than a separate one you tick yourself. Where a day has more than one split load, each charge is matched to its own material by order reference first and then by supplier, so editing one load's supplier or order reference updates the right charge instead of the first one found; delivery times with an auto-fill for multi-load tonnage runs; daywork charges; and a per-item <strong>invoice check</strong> — enter the invoiced figures and the icons tell you green = matches, amber = under, red = over. <span class="ui">Contra Charge</span> records a credit note due from the supplier.</li>
@@ -409,6 +410,20 @@
           <li><strong>Media</strong> — photos, videos, sign-off sheets and documents uploaded from site; notes, category badges, automatic compression, and one summary email per batch to the office. Uploads surface on the Dashboard for a month. See <a href="#job-editor-notes">notes on site photos</a> below.</li>
         </ul>
         <div class="callout"><strong>Cancel, don't delete</strong>A rained-off job should be <em>cancelled</em> (it keeps its record and history, and can be reinstated) or <em>moved</em> — deleting removes the day and everything on it. When you do need to move work, always use <span class="ui">Move day</span> or the calendar drag rather than recreating the job: moving carries every linked record with it.</div>
+
+        <h3 id="job-editor-safety">Risk assessments and method statements<a class="anchor-link" href="#job-editor-safety" aria-label="Link to this section">#</a></h3>
+        <p>Attach the job's safety paperwork to the job, and the crew can read it before they start.</p>
+        <ol class="step-list">
+          <li>Open the job with <span class="ui">Job Edit</span> and go to <span class="ui">Job setup</span>. The panel is at the foot.</li>
+          <li>Press <span class="ui">Attach a file</span> and choose a PDF or a photograph, up to 5 MB.</li>
+          <li>Press a file to look at it. The bin takes it off again, and asks first.</li>
+        </ol>
+        <figure class="guide-shot">
+          <a class="shot-link" href="img/shots/crewbook-safety-files.webp"><img class="feature-shot" src="img/shots/crewbook-safety-files.webp" width="1400" height="1000" loading="lazy" alt="The Job setup tab in CrewBook's job editor, with a risk assessment and a method statement attached to the job"></a>
+          <figcaption>Safety files on a job, shared across every day linked to its contract.</figcaption>
+        </figure>
+        <p><strong>Which days it covers.</strong> If the job is linked to a contract in Sales, a file is shared across every day linked to that contract, so you attach it once. On any other job it belongs to that day only. The panel says which.</p>
+        <p><strong>What the crew see.</strong> Anyone booked on the job can open the files in <span class="ui">My jobs</span> on the CrewBook website, from today to a week ahead, once their login is linked to their name on the crew list. They can't add or remove anything there. The files aren't in the iPhone app.</p>
 
         <h3 id="job-editor-notes">Notes on site photos<a class="anchor-link" href="#job-editor-notes" aria-label="Link to this section">#</a></h3>
         <p>The <span class="ui">Notes (optional)</span> box at the top of the <span class="ui">Media</span> tab records what was done on site. There are two ways to use it, and they behave differently:</p>
@@ -777,17 +792,20 @@
 
       <section id="purchase-invoices" aria-labelledby="purchase-invoices-h">
         <h2 id="purchase-invoices-h">Invoice checking<a class="anchor-link" href="#purchase-invoices" aria-label="Link to this section">#</a></h2>
-        <p>The Invoice Checking page has four tabs that together make sure nothing goes unbilled and no supplier overcharge slips through.</p>
+        <p>The Invoices page has five tabs that together make sure nothing goes unbilled and no supplier overcharge slips through.</p>
         <figure class="guide-shot">
-          <a class="shot-link" href="img/shots/invoice-checking.png"><img class="feature-shot" src="img/shots/invoice-checking.png" width="1400" height="900" loading="lazy" alt="CrewBook's invoice checking page reconciling supplier invoices against ordered amounts"></a>
-          <figcaption>Purchase invoices — ordered against invoiced, differences in red, queries in purple.</figcaption>
+          <a class="shot-link" href="img/shots/crewbook-purchase-lines.webp"><img class="feature-shot" src="img/shots/crewbook-purchase-lines.webp" width="1400" height="900" loading="lazy" alt="The Purchase lines tab on CrewBook's Invoices page, checking supplier invoices against what was ordered"></a>
+          <figcaption>Purchase lines — ordered against invoiced, differences in red, queries in purple.</figcaption>
         </figure>
 
         <h3 id="jobs-to-invoice">Jobs to Invoice<a class="anchor-link" href="#jobs-to-invoice" aria-label="Link to this section">#</a></h3>
         <p>Every contract with days of work not yet billed to the client, one amber card each. Click <span class="ui">Mark as Invoiced</span>, tick the date chips the invoice covers, set the date and save — those days flip to <span class="ui">Invoice Issued</span> and drop off. Or send the paperwork to the office instead: <span class="ui">Raise draft document</span> sends a draft invoice, credit note, proforma or application to the front desk, who add the detail, check the VAT and issue it with the next document number (see <a href="#qci-area">the QCI area</a>).</p>
 
-        <h3 id="purchase-invoices-tab">Purchase Invoices<a class="anchor-link" href="#purchase-invoices-tab" aria-label="Link to this section">#</a></h3>
-        <p>Line-by-line reconciliation of supplier invoices against what was ordered — materials, hired plant, dayworks, subs and haulage. The <span class="ui">Diff</span> column tells the story: a green tick is matched, an amber clock means no invoice received yet, a red figure is an overcharge, purple means a query is open. Filter with <span class="ui">Differences only</span>, <span class="ui">No invoice received</span> and <span class="ui">Queries Pending</span>; clicking a row opens that day in <a href="#day-view">Day View</a>, and the back arrow there returns you to Invoice checking rather than the Calendar.</p>
+        <h3 id="supplier-invoices-tab">Supplier invoices<a class="anchor-link" href="#supplier-invoices-tab" aria-label="Link to this section">#</a></h3>
+        <p>Every supplier invoice once, newest first, with its total. Search by supplier, invoice number, contract or amount. Press an invoice to see each cost on it, and <span class="ui">Open job</span> to go to the job a cost came from. <span class="ui">Back to supplier invoices</span> in the job window brings you back to the same search. An invoice shared between contracts shows all its lines whichever contract you searched for. A cost appears here once its invoice number has been typed in.</p>
+
+        <h3 id="purchase-invoices-tab">Purchase lines<a class="anchor-link" href="#purchase-invoices-tab" aria-label="Link to this section">#</a></h3>
+        <p>This tab used to be called Purchase invoices. It is a line-by-line reconciliation of supplier invoices against what was ordered — materials, hired plant, dayworks, subs and haulage. The <span class="ui">Diff</span> column tells the story: a green tick is matched, an amber clock means no invoice received yet, a red figure is an overcharge, purple means a query is open. Filter with <span class="ui">Differences only</span>, <span class="ui">No invoice received</span> and <span class="ui">Queries Pending</span>; clicking a row opens that day in <a href="#day-view">Day View</a>, and the back arrow there returns you to Invoice checking rather than the Calendar.</p>
         <p><strong>The page remembers where you were.</strong> The tab you're on, whatever is typed in <span class="ui">Search by supplier, ref, contract...</span>, all three filter toggles and any open query are kept in the page address. Refresh, bookmark it, send it to a colleague or come back with the browser's back button, and the same view comes back — including the query dialog, reopened on freshly loaded figures rather than a stale copy. Typing in the search box and flicking filters doesn't pile up browser history either, so back still takes you where you actually came from.</p>
         <ol class="step-list">
           <li>Work the <span class="ui">Differences only</span> list: for each red figure, either tick <span class="ui">Invoice OK</span> to accept it, or click <span class="ui">+ Raise Query</span>.</li>
@@ -888,7 +906,7 @@
       </section>
       <section id="reports" aria-labelledby="reports-h">
         <h2 id="reports-h">Reports<a class="anchor-link" href="#reports" aria-label="Link to this section">#</a></h2>
-        <p>The Reports page is the catalogue of everything the app will total, filter, print and export for you. Open it from the <span class="ui">Reports</span> tile on the <a href="#qci-area">QCI Overview</a>, or from <span class="ui">Insights</span> via <span class="ui">Reports &amp; exports</span> at the top right. The cards are grouped: <strong>People</strong> holds the <a href="#absence-cost">Absence &amp; Cost</a> report, <strong>Money</strong> holds Contract Profitability and Invoices Not Received, and <strong>Sales &amp; Credit</strong> holds Aged Debtors, the Retention Register and Chasing Effectiveness — the three documented in the <a href="crewqci-guide.html#reports">CrewQCI guide</a>, which behave identically here.</p>
+        <p>The Reports page is the catalogue of everything the app will total, filter, print and export for you. Open it from the <span class="ui">Reports</span> tile on the <a href="#qci-area">QCI Overview</a>, or from <span class="ui">Insights</span> via <span class="ui">Reports &amp; exports</span> at the top right. The cards are grouped: <strong>People</strong> holds the <a href="#absence-cost">Absence &amp; Cost</a> report, <strong>Money</strong> holds Contract Profitability, Invoices Not Received, the <a href="#report-ons-survey">ONS Construction Survey</a> and Purchase Invoices, and <strong>Sales &amp; Credit</strong> holds Aged Debtors, the Retention Register and Chasing Effectiveness — the three documented in the <a href="crewqci-guide.html#reports">CrewQCI guide</a>, which behave identically here.</p>
         <p>Every report works the same way: filters across the top, key figures, a chart, a sortable table, and <span class="ui">PDF</span> / <span class="ui">Excel</span> / <span class="ui">CSV</span> downloads that match exactly what is on screen. Each carries a collapsible <span class="ui">How these figures are calculated</span> panel, and those same plain-English assumptions print on the PDF and in the Excel <em>Basis</em> sheet — so a figure can go to your accountant with its rules attached. Filters live in the web address, so a report can be bookmarked or its link shared. Reports are admin-level.</p>
         <p>Reports covering a span of time share one <span class="ui">Period</span> picker: <span class="ui">Month</span>, <span class="ui">Last month</span>, <span class="ui">Last 3 months</span>, <span class="ui">Last 6 months</span>, <span class="ui">Last 12 months</span>, <span class="ui">Financial year to date</span>, <span class="ui">Full financial year</span>, <span class="ui">Last financial year</span>, <span class="ui">Calendar year to date</span>, <span class="ui">Calendar year</span> and <span class="ui">Custom range</span>. <span class="step-detail">Financial years run April to March. The <span class="ui">Year</span> box reaches ten years back and one year forward.</span></p>
 
@@ -914,11 +932,43 @@
         <div class="callout callout-warn"><strong>Read the basis before you quote it</strong>Three things make this report different from the ones next to it. The amounts are <strong>ex VAT</strong> and they are the <strong>ordered</strong> or quoted cost, not an invoiced one — no invoice has arrived, so every figure is what you expect to be charged rather than what you have been. It is a <strong>position as at today</strong>, not a period report: run it tomorrow and the figures differ. And although it sits close to the purchase accrual, it is <strong>not</strong> the frozen snapshot the <a href="#accruals">Costings page takes at month end</a>. For a month-end reconciliation use the snapshot, not this.</div>
         <p><strong>How far back it reaches</strong> is set once, by <span class="ui">Chase purchases from</span> under <span class="path">Admin → Lists &amp; Options</span>: job dates before it are ignored. Set it to the day you started entering purchases in the app, so work migrated from your old system isn't chased for invoices that were settled years ago. Left blank, everything is counted however old, and the report says so.</p>
 
+        <h3 id="report-ons-survey">ONS Construction Survey<a class="anchor-link" href="#report-ons-survey" aria-label="Link to this section">#</a></h3>
+        <p>The figures for the Office for National Statistics' Monthly Business Survey for Construction and Allied Trades (survey 228), set out in the order the online form asks for them. If your company has been picked for the survey, open this with the form beside it and copy the figures across. CrewBook doesn't send the return for you. New to the survey? Start with <a href="ons-construction-survey.html">the plain guide to what it asks for</a>.</p>
+        <ol class="step-list">
+          <li>Open <span class="ui">Reports</span> from the sales Overview and choose <span class="ui">ONS Construction Survey</span> under <strong>Money</strong>. It opens on <span class="ui">Last month</span>; change <span class="ui">Period</span> if your letter asks for something else.</li>
+          <li>Read any warnings first. They name the jobs that need a look before you rely on the figures.</li>
+          <li>With <span class="ui">Show</span> on <span class="ui">Survey figures</span>, copy the <span class="ui">Value of work</span> column into the form: the total for question 1, then housing, infrastructure and other work line by line.</li>
+          <li>Download the <span class="ui">PDF</span> or <span class="ui">Excel</span> copy and keep it with the return.</li>
+        </ol>
+        <figure class="guide-shot">
+          <a class="shot-link" href="img/shots/crewbook-ons-survey.webp"><img class="feature-shot" src="img/shots/crewbook-ons-survey.webp" width="2100" height="1366" loading="lazy" alt="The ONS Construction Survey report: headline figures for value of work, housing, infrastructure and other work, then every survey line with its value, sales, subcontractors and number of jobs"></a>
+          <figcaption>Survey figures for last month, laid out like the form.</figcaption>
+        </figure>
+        <p><strong>What is counted.</strong> Value of work is your sales for the period, excluding VAT, less the cost of subcontractors. Materials, labour, plant, overheads and profit are left in. Both halves are the same figures the <a href="#costings">Costings</a> page uses, so the return ties back to your own accounts. Work is counted in the period it is invoiced or applied for, not the day it was done, unless a revenue adjustment on Costings moves it.</p>
+        <p><strong>Which line a job goes on.</strong> Set <span class="ui">Show</span> to <span class="ui">Job by job</span> to see every contract with its line and how it was placed. CrewBook goes by the words in the contract's <span class="ui">Sector</span>:</p>
+        <div class="guide-table-scroll">
+          <table class="guide-table">
+            <thead><tr><th scope="col">Words in the sector</th><th scope="col">Where the job goes</th></tr></thead>
+            <tbody>
+              <tr><td>Residential, housing, domestic</td><td>Housing work</td></tr>
+              <tr><td>Infrastructure, highway</td><td>Infrastructure</td></tr>
+              <tr><td>Commercial, industrial</td><td>Other work, private sector</td></tr>
+              <tr><td>Public, council, local authority, housing association</td><td>The public sector lines</td></tr>
+              <tr><td>New</td><td>The "new" line. Without it, the job goes on the repair and maintenance (R&amp;M) line.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>To put a job somewhere else, open its contract on the <span class="ui">Contracts</span> page and choose the <span class="ui">ONS survey line</span>. That choice always wins over the sector. A road, public sector housing or a new industrial building will usually need it, unless you have a sector named for them.</p>
+
         <h3 id="reports-bk-fix">If something's not right<a class="anchor-link" href="#reports-bk-fix" aria-label="Link to this section">#</a></h3>
         <div class="ts-list">
           <details class="ts-item" id="ts-rep-bk-chase-from">
             <summary>"Every purchase line in the app is counted, however old."</summary>
             <div class="ts-body"><p class="ts-cause"><span class="ui">Chase purchases from</span> is blank, so Invoices Not Received is reaching back to your very first record — including anything migrated from a previous system, which nobody is waiting on an invoice for.</p><p>Set it under <span class="path">Admin → Lists &amp; Options</span> to the date you began entering purchases here, and the permanent backlog disappears.</p></div>
+          </details>
+          <details class="ts-item" id="ts-rep-bk-ons-unplaced">
+            <summary>The ONS survey's three sections don't add up to the total</summary>
+            <div class="ts-body"><p class="ts-cause">One or more jobs have a sector CrewBook can't read, so their money is in the total but on none of the lines. The warning lists the job numbers and what they are worth.</p><p>Open each contract and set its <span class="ui">Sector</span>, or choose an <span class="ui">ONS survey line</span>, then run the report again.</p></div>
           </details>
           <details class="ts-item" id="ts-rep-bk-blank-profit">
             <summary>A contract shows sales but its Profit is blank</summary>
@@ -1230,6 +1280,7 @@
         <h3>Reports</h3>
         <ul>
           <li><a href="#ts-rep-bk-chase-from">"Every purchase line in the app is counted, however old."</a></li>
+          <li><a href="#ts-rep-bk-ons-unplaced">The ONS survey's three sections don't add up to the total</a></li>
           <li><a href="#ts-rep-bk-blank-profit">A contract shows sales but its Profit is blank</a></li>
           <li><a href="#ts-rep-bk-no-overheads">"No plant depreciation is set on the Costings page for …"</a></li>
           <li><a href="#ts-rep-bk-haulage-blank">Plant-haulage rows export with no Supplier Ref</a></li>
@@ -1314,7 +1365,7 @@
       <section id="get-help" aria-labelledby="get-help-h">
         <h2 id="get-help-h">Getting help<a class="anchor-link" href="#get-help" aria-label="Link to this section">#</a></h2>
         <p>The <span class="ui">?</span> button in the app's header brings you back to this guide from any page — straight to that page's chapter. Inside the QCI area it opens the <a href="crewqci-guide.html">CrewQCI guide</a>, where the sales pages are documented in full.</p>
-        <p>Stuck on something this guide doesn't cover, or found a snag? Email <a href="mailto:peter@edwardsapps.co.uk?subject=CrewBook%20help">peter@edwardsapps.co.uk</a> — you'll be talking to the person who builds CrewBook, and the answer usually ends up in this guide for the next person. The exact wording of any error message, and the page you were on, make a fix much quicker.</p>
+        <p>Stuck on something this guide doesn't cover, or found a snag? Email <a href="mailto:peter@edwardsapps.co.uk?subject=CrewBook%20help">peter@edwardsapps.co.uk</a>. The exact wording of any error message, and the page you were on, make a fix much quicker.</p>
         <p>There's also a condensed <span class="ui">Guide</span> page inside the app itself, and the legal pages (Privacy Policy, Terms of Service) live on the <strong>Account</strong> page behind your round initial button.</p>
       </section>
       </article>
@@ -1326,12 +1377,12 @@
 
   <footer class="site-footer">
     <div class="wrap footer-grid">
-      <div class="footer-brand"><a href="/" aria-label="EdwardsApps home"><img src="/img/logo.png" alt="EdwardsApps" width="437" height="68"></a><p>Practical software.<br>Built from the inside.</p><p class="footer-note">An independent studio by Peter Edwards, part of KAE Ltd.</p></div>
+      <div class="footer-brand"><a href="/" aria-label="EdwardsApps home"><img src="/img/logo.png" alt="EdwardsApps" width="437" height="68"></a><p>Web design and software development.</p><p class="footer-note">An independent studio by Peter Edwards, part of KAE Ltd.</p></div>
       <nav aria-label="Products"><h3>The apps</h3><ul><li><a href="/securibeacon.html">SecuriBeacon</a></li><li><a href="/crewbook.html">CrewBook</a></li><li><a href="/crewqci.html">CrewQCI</a></li><li><a href="/studiobooks.html">Studiobooks</a></li><li><a href="/ourspace.html">OurSpace</a></li><li><a href="/solospace.html">SoloSpace</a></li><li><a href="/almoner.html">Almoner</a></li></ul></nav>
-      <nav aria-label="Studio"><h3>The studio</h3><ul><li><a href="/services.html">Custom builds</a></li><li><a href="/about.html">About Peter</a></li><li><a href="/enquiry.html">Start a conversation</a></li><li><a href="https://www.edwardssurfacing.co.uk" rel="noopener">Edwards Surfacing ↗</a></li></ul></nav>
+      <nav aria-label="Studio"><h3>The studio</h3><ul><li><a href="/web-design.html">Web design</a></li><li><a href="/services.html">Custom builds</a></li><li><a href="/about.html">About Peter</a></li><li><a href="/enquiry.html">Start a conversation</a></li><li><a href="https://www.edwardssurfacing.co.uk" rel="noopener">Edwards Surfacing ↗</a></li></ul></nav>
       <nav aria-label="Resources"><h3>Useful things</h3><ul><li><a href="/articles.html">Articles & build notes</a></li><li><a href="/guides.html">User guides</a></li><li><a href="/status.html">Service status</a></li><li><a href="/base44-mfa-guide.html">Base44 MFA guide</a></li><li><a href="mailto:peter@edwardsapps.co.uk">Email Peter ↗</a></li></ul></nav>
     </div>
-    <div class="wrap"><div class="footer-signoff"><p class="fineprint">© 2026 KAE Ltd t/a EdwardsApps. Built with care, for real work.</p><p class="fineprint footer-legal">EdwardsApps is a trading name of KAE Limited, a company registered in England and Wales, company number 05612373. Registered office: C/O Dickinsons, Brandon House, First Floor, 90 The Broadway, Chesham, HP5 1EG. Trading address: 1 Millfield, Greenway Business Park, Winslow Road, Great Horwood, Buckinghamshire, MK17 0NP. VAT registration number GB 874 664 382. Registered with the Information Commissioner’s Office, reference ZA811294.</p><p class="fineprint footer-contact"><a href="mailto:peter@edwardsapps.co.uk">peter@edwardsapps.co.uk</a> · <a href="tel:+441296714445">01296 714445</a></p><p class="fineprint"><a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/cookies.html">Cookies</a> · <a href="#" data-consent-settings>Cookie settings</a></p></div></div>
+    <div class="wrap"><div class="footer-signoff"><p class="fineprint">© 2026 KAE Ltd trading as EdwardsApps.</p><p class="fineprint footer-legal">EdwardsApps is a trading name of KAE Limited, a company registered in England and Wales, company number 05612373. Registered office: C/O Dickinsons, Brandon House, First Floor, 90 The Broadway, Chesham, HP5 1EG. Trading address: 1 Millfield, Greenway Business Park, Winslow Road, Great Horwood, Buckinghamshire, MK17 0NP. VAT registration number GB 874 664 382. Registered with the Information Commissioner’s Office, reference ZA811294.</p><p class="fineprint footer-contact"><a href="mailto:peter@edwardsapps.co.uk">peter@edwardsapps.co.uk</a> · <a href="tel:+441296714445">01296 714445</a></p><p class="fineprint"><a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/cookies.html">Cookies</a> · <a href="#" data-consent-settings>Cookie settings</a></p></div></div>
   </footer>
 
   <script src="/js/main.js?v=6"></script>
