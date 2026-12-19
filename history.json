@@ -1077,6 +1077,13 @@
    "started": "2026-12-18T19:57:15Z",
    "svc": "chatgpt",
    "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-19T03:43:02Z",
+   "svc": "zoom",
+   "title": "Service Degradation Affecting Zoom Contact Center Chat Messages"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

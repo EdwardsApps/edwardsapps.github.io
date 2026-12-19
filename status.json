@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-19T03:40:02Z",
+ "attempted_at": "2026-12-19T04:42:06Z",
  "banners": [],
- "checked_at": "2026-12-19T03:40:02Z",
+ "checked_at": "2026-12-19T04:42:06Z",
  "counts": {
   "major": 1,
-  "minor": 3,
-  "ok": 72,
+  "minor": 4,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-19T03:43:02Z",
+   "svc": "zoom",
+   "title": "Service Degradation Affecting Zoom Contact Center Chat Messages"
+  },
   {
    "ended": "2026-12-18T20:57:21Z",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-08T05:21:28Z",
    "svc": "canva",
    "title": "Some users may have issues using Canva Search"
-  },
-  {
-   "ended": "2026-12-10T20:34:54Z",
-   "level": "minor",
-   "started": "2026-12-07T21:56:04Z",
-   "svc": "hubspot",
-   "title": "Affected: Marketing Tools, Website and Sales Tools"
   }
  ],
  "services": {
@@ -948,7 +948,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "1 smaller notice on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1030,10 +1030,18 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "The issue affecting Zoom Contact Center Chat messages has been successfully resolved. Our team will continue to monitor the situation closely and keep you informed of any further developments.",
+     "started": "2026-12-19T03:43:02Z",
+     "title": "Service Degradation Affecting Zoom Contact Center Chat Messages",
+     "url": "https://stspg.io/q1tnngyfdf50"
+    }
+   ],
+   "level": "minor",
    "name": "Zoom",
    "notes": [],
+   "since": "2026-12-19T03:43:02Z",
    "source": "official"
   }
  },
@@ -1261,7 +1269,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 42428,
+   "m30": 42365,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1328,7 +1336,7 @@
   },
   "sage": {
    "m30": 38824,
-   "m90": 42562,
+   "m90": 42624,
    "n30": 2,
    "n90": 2
   },
@@ -1345,8 +1353,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 13127,
-   "m90": 13127,
+   "m30": 13189,
+   "m90": 13189,
    "n30": 1,
    "n90": 1
   },
@@ -1357,8 +1365,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 3215,
-   "m90": 3215,
+   "m30": 3277,
+   "m90": 3277,
    "n30": 6,
    "n90": 6
   },
@@ -1387,22 +1395,22 @@
    "n90": 2
   },
   "wise": {
-   "m30": 42332,
-   "m90": 42332,
+   "m30": 42394,
+   "m90": 42394,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 10558,
+   "m30": 10496,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 9735,
-   "m90": 9735,
-   "n30": 14,
-   "n90": 14
+   "m30": 9794,
+   "m90": 9794,
+   "n30": 15,
+   "n90": 15
   }
  },
  "tracking_since": "2026-11-17T20:55:16Z",
