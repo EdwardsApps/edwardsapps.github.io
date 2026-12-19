@@ -1084,6 +1084,13 @@
    "started": "2026-12-19T03:43:02Z",
    "svc": "zoom",
    "title": "Service Degradation Affecting Zoom Contact Center Chat Messages"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-19T17:55:43Z",
+   "svc": "claude",
+   "title": "Some users unable to sign in with Apple on the Claude iOS app"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
