@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-19T04:42:06Z",
+ "attempted_at": "2026-12-19T17:47:26Z",
  "banners": [],
- "checked_at": "2026-12-19T04:42:06Z",
+ "checked_at": "2026-12-19T17:47:26Z",
  "counts": {
   "major": 1,
-  "minor": 4,
-  "ok": 71,
+  "minor": 3,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-19T04:52:37Z",
    "level": "minor",
    "started": "2026-12-19T03:43:02Z",
    "svc": "zoom",
@@ -806,6 +806,18 @@
   "sage": {
    "items": [
     {
+     "detail": "We are investigating an issue preventing Sage 500 customers in the USA from setting up test environments or upgrading their services. We appreciate your patience and we will let you know as this issue is resolved.",
+     "started": "2026-12-19T17:09:22Z",
+     "title": "Sage 500 - Partial Outage",
+     "url": "https://stspg.io/30g52chcczfm"
+    },
+    {
+     "detail": "The services are performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the services.",
+     "started": "2026-12-19T11:33:18Z",
+     "title": "Sage Expense Management - Major Outage",
+     "url": "https://stspg.io/9cv887n42cs5"
+    },
+    {
      "detail": "We have identified that a subset of customers globally are experiencing issues when using Business Intelligence Reporting. We are currently investigating.",
      "started": "2026-12-18T16:41:26Z",
      "title": "Sage Construction Management - Partial Outage",
@@ -816,16 +828,9 @@
      "started": "2026-12-15T11:31:22Z",
      "title": "Banking Service - Partial Outage",
      "url": "https://stspg.io/xjc5qwyy3dv2"
-    },
-    {
-     "detail": "We have identified an issue preventing a subset of customers in the UK from submitting VAT returns to HMRC through Sage 50 Accounts. At the HMRC login screen, affected users are receiving an \"Unhandled exception error. Value cannot be…",
-     "started": "2026-12-02T14:50:11Z",
-     "title": "Sage 50 Accounts - Partial Outage",
-     "url": "https://stspg.io/s347qk0n3587"
     }
    ],
    "level": "major",
-   "link": "HMRC",
    "name": "Sage",
    "notes": [],
    "since": "2026-11-23T15:23:22Z",
@@ -948,7 +953,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "1 smaller notice on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1030,18 +1035,10 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [
-    {
-     "detail": "The issue affecting Zoom Contact Center Chat messages has been successfully resolved. Our team will continue to monitor the situation closely and keep you informed of any further developments.",
-     "started": "2026-12-19T03:43:02Z",
-     "title": "Service Degradation Affecting Zoom Contact Center Chat Messages",
-     "url": "https://stspg.io/q1tnngyfdf50"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Zoom",
    "notes": [],
-   "since": "2026-12-19T03:43:02Z",
    "source": "official"
   }
  },
@@ -1191,15 +1188,15 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 7817,
+   "m30": 7760,
    "m90": 9227,
-   "n30": 19,
+   "n30": 18,
    "n90": 20
   },
   "claude": {
-   "m30": 10246,
+   "m30": 10219,
    "m90": 13794,
-   "n30": 8,
+   "n30": 7,
    "n90": 9
   },
   "cloudflare": {
@@ -1239,9 +1236,9 @@
    "n90": 3
   },
   "github": {
-   "m30": 1439,
+   "m30": 1356,
    "m90": 1474,
-   "n30": 20,
+   "n30": 19,
    "n90": 21
   },
   "gocardless": {
@@ -1269,7 +1266,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 42365,
+   "m30": 41580,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1329,14 +1326,14 @@
    "n90": 1
   },
   "playstation": {
-   "m30": 30,
+   "m30": 0,
    "m90": 61,
-   "n30": 1,
+   "n30": 0,
    "n90": 2
   },
   "sage": {
-   "m30": 38824,
-   "m90": 42624,
+   "m30": 38825,
+   "m90": 43410,
    "n30": 2,
    "n90": 2
   },
@@ -1353,8 +1350,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 13189,
-   "m90": 13189,
+   "m30": 13974,
+   "m90": 13974,
    "n30": 1,
    "n90": 1
   },
@@ -1365,8 +1362,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 3277,
-   "m90": 3277,
+   "m30": 4010,
+   "m90": 4063,
    "n30": 6,
    "n90": 6
   },
@@ -1395,20 +1392,20 @@
    "n90": 2
   },
   "wise": {
-   "m30": 42394,
-   "m90": 42394,
+   "m30": 43179,
+   "m90": 43179,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 10496,
+   "m30": 9711,
    "m90": 20267,
    "n30": 3,
    "n90": 3
   },
   "zoom": {
-   "m30": 9794,
-   "m90": 9794,
+   "m30": 9804,
+   "m90": 9804,
    "n30": 15,
    "n90": 15
   }
