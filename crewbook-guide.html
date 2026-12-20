@@ -109,6 +109,9 @@
             <li><a href="#whatsapp-briefs">WhatsApp job briefs</a></li>
             <li><a href="#appointments-statuses">Appointments &amp; absences</a></li>
             <li><a href="#live-map">Live job map</a></li>
+            <li><a href="#night-work">Night work</a></li>
+            <li><a href="#plant-list">Your own plant list</a></li>
+            <li><a href="#hired-plant">Hired plant</a></li>
           </ul>
         </div>
         <div class="toc-group">
@@ -118,6 +121,20 @@
             <li><a href="#holidays">Holidays</a></li>
             <li><a href="#wages">Wages</a></li>
             <li><a href="#absence-cost">Absence &amp; Cost report</a></li>
+            <li><a href="#staff-records">Personnel, training &amp; fleet</a></li>
+            <li><a href="#new-starters">New starters</a></li>
+            <li><a href="#staff-documents">Documents to read &amp; sign</a></li>
+            <li><a href="#courses">Training courses on a phone</a></li>
+          </ul>
+        </div>
+        <div class="toc-group">
+          <strong>On site</strong>
+          <ul>
+            <li><a href="#site-check-in">Checking in on site</a></li>
+            <li><a href="#sending-photos">Sending photos from site</a></li>
+            <li><a href="#inspections">Vehicle &amp; machinery checks</a></li>
+            <li><a href="#vibration">Vibration</a></li>
+            <li><a href="#accidents">Accident reporting</a></li>
           </ul>
         </div>
         <div class="toc-group">
@@ -142,10 +159,11 @@
           <strong>Admin &amp; integrations</strong>
           <ul>
             <li><a href="#settings">Settings</a></li>
-            <li><a href="#integrations">WhatsApp, SharePoint &amp; email</a></li>
+            <li><a href="#integrations">WhatsApp &amp; email</a></li>
             <li><a href="#backup">Backups</a></li>
             <li><a href="#message-delivery">Message delivery</a></li>
             <li><a href="#data-explorer">Data explorer</a></li>
+            <li><a href="#change-history">Change History</a></li>
           </ul>
         </div>
         <div class="toc-group">
@@ -213,18 +231,19 @@
         <p>Every login belongs to exactly one company. The <em>first</em> person from your firm creates it — everyone else joins by an administrator's invite and should <strong>never</strong> create a company of their own (that gives them a separate, empty workspace). Creating the company starts the whole team's 14-day free trial, no card needed, and makes you the Owner with Super Admin access.</p>
 
         <h3 id="setup-wizard">The setup wizard<a class="anchor-link" href="#setup-wizard" aria-label="Link to this section">#</a></h3>
-        <p>After creating the company, a six-step wizard configures it. Progress saves on every <span class="ui">Next</span>, so you can stop and come back — and you can re-run it any time from <span class="path">Admin → Re-run Setup</span>.</p>
+        <p>After creating the company, a five-step wizard configures it. Progress saves on every <span class="ui">Next</span>, so you can stop and come back — and you can re-run it any time from <span class="path">Admin → Re-run Setup</span>.</p>
         <ol class="step-list">
           <li><strong>Company Details</strong> — company name (required), logo, contact details and address.</li>
           <li><strong>Job Types</strong> — the pick-lists offered when creating jobs. It starts with Groundworks, Tarmac, Concrete, Drainage, Roofing and Fencing plus categories (Preparation, Main Works, Finishing, Remedial, Survey); add your own with Enter, remove with the ×. Editable later in Settings.</li>
-          <li><strong>SharePoint</strong> — optional: "CrewBook can file the sales documents it produces onto your site, and can keep your nightly backup there". Choose <span class="ui">Yes, we use SharePoint / Microsoft 365</span> and enter your SharePoint site name (the word or two CrewBook matches to find your site), or <span class="ui">No, we don't use SharePoint</span> ("Keep documents and backups in CrewBook or on Google Drive instead"). You must pick one; you can change it later.</li>
           <li><strong>Add Workers</strong> — your first team members (name and phone). The rest can be added later on the Workers page.</li>
           <li><strong>Notifications</strong> — who gets emailed about what: holiday approvals and reminders, weekly wages, new suppliers, new clients, photo uploads. Leave a field blank to disable that notification.</li>
-          <li><strong>Optional Features</strong> — <span class="ui">WhatsApp job briefs</span> (needs a one-off setup from <span class="path">Admin → Integrations</span> afterwards, about 20 minutes) and <span class="ui">Daily Google Drive backups</span> (nightly export of the whole database — works as soon as it's on).</li>
+          <li><strong>Optional Features</strong> — <span class="ui">WhatsApp job briefs</span> (needs a one-off setup from <span class="path">Admin → Integrations</span> afterwards, about 20 minutes) and <span class="ui">Backups to your own Google Drive</span> (a full copy of your records, photos and documents; connect your Google account afterwards under <span class="path">Admin → Integrations</span> and it looks after itself from then on, as <a href="#backup">Backups and restore</a> explains).</li>
         </ol>
         <p>You can <span class="ui">Skip setup</span> at any step and finish later in Settings — the app works either way.</p>
+        <p>Finishing the wizard, or skipping it, opens <span class="ui">Today</span>. While your company is new, its administrators see a <span class="ui">Getting started</span> list there with the first four things to do: add your crew, book your first job, put the crew and materials on it, and invite your office and site staff. Each one is ticked by itself as soon as it is done, and the next has a button that takes you straight to the right place. <span class="ui">Hide this</span> puts the list away; it also goes by itself once the company is in use.</p>
 
         <h3 id="subscribe">The trial and subscribing<a class="anchor-link" href="#subscribe" aria-label="Link to this section">#</a></h3>
+        <p>During the trial, administrators see how many days are left under the day's figures on Today and, on a computer, at the foot of the menu, with <span class="ui">Subscribe</span> beside it. In the last three days a reminder also opens when you come into the app; <span class="ui">Maybe later</span> closes it. Subscribing early costs nothing extra — nothing is charged until the trial is over.</p>
         <p>When the 14-day trial ends (the last day is included), the app shows a subscribe screen to everyone until someone completes it: <span class="ui">Subscribe now</span> → secure checkout → "You're subscribed!". It's £29/month per company including VAT, unlimited users, cancel anytime — adding staff never raises the price.</p>
 
         <h3 id="company-fix">If something's not right<a class="anchor-link" href="#company-fix" aria-label="Link to this section">#</a></h3>
@@ -269,7 +288,7 @@
 
       <section id="finding-your-way" aria-labelledby="finding-your-way-h">
         <h2 id="finding-your-way-h">Finding your way around<a class="anchor-link" href="#finding-your-way" aria-label="Link to this section">#</a></h2>
-        <p>On a computer the menu runs down the left of every page. The main pages come first — <span class="ui">Today</span> (the Dashboard in this guide), <span class="ui">Calendar</span>, <span class="ui">Day View</span>, <span class="ui">Credit</span>, <span class="ui">Invoices</span> and <span class="ui">Sales</span> (the QCI area in this guide) — then <span class="ui">Team</span> (Crew, Personnel, Training, Holidays, Wages, Expenses, Mileage, Message Delivery, Map and each person's own pages), <span class="ui">Assets</span> (Fleet, Equipment, Compliance) and, at the foot, <span class="ui">Settings</span> for administrators, Account, the User guide and Support, with Log out beneath. Sales opens its own area with its own menu and a <span class="ui">Back to Today</span> link at the top. <a href="#costings">Costings</a> is not one of the main pages — it lives in the QCI area. On a phone or tablet, a bar along the bottom holds Today, Calendar, Day View and Sales, and everything else is behind <span class="ui">More</span>.</p>
+        <p>On a computer the menu runs down the left of every page. The main pages are always at the top — <span class="ui">Today</span> (the Dashboard in this guide), <span class="ui">Calendar</span>, <span class="ui">Day View</span>, <span class="ui">Credit</span>, <span class="ui">Invoices</span> and <span class="ui">Sales</span> (the QCI area in this guide). Under them the other pages are in short groups, each under a heading you press to open or close: <span class="ui">Team</span> (Crew, Wages, Holidays, Expenses, Mileage), <span class="ui">Staff records</span> (Personnel, New starters, Training, Staff documents, Courses, Vibration, Accident register), <span class="ui">Assets</span> (Fleet, Equipment, Inspections, Hired plant, Compliance), <span class="ui">Reference</span> (Map, Message Delivery), <span class="ui">Your own</span> (My day, My documents, My training, Report an accident) and <span class="ui">You and the company</span> (Settings for administrators, Account, the User guide and Support). Team starts open; the group you are working in opens by itself, and CrewBook remembers which groups you keep open on that device. Your name, light or dark appearance and Log out are at the foot. Sales opens its own area with its own menu and a <span class="ui">Back to Today</span> link at the top. <a href="#costings">Costings</a> is not one of the main pages — it lives in the QCI area. On a phone or tablet, a bar along the bottom holds Today, Calendar, Day View and Sales, and everything else is behind <span class="ui">More</span>, in the same groups.</p>
         <ul>
           <li>You only see the pages your tier or custom permissions grant — a missing menu item usually means a missing page chip, not a fault.</li>
           <li>The <strong>search box</strong> in the header jumps straight to any contract number, client or site.</li>
@@ -289,16 +308,21 @@
       </section>
       <section id="dashboard" aria-labelledby="dashboard-h">
         <h2 id="dashboard-h">Dashboard<a class="anchor-link" href="#dashboard" aria-label="Link to this section">#</a></h2>
-        <p>The Dashboard is the "what needs my attention right now" page — a grid of cards summarising today and tomorrow, with a click-through on almost everything. The ones worth a habit:</p>
+        <p>The Dashboard, <span class="ui">Today</span> in the menu, is the "what needs my attention right now" page. Eight lists sit side by side, each in a colour of its own, with a click-through on almost everything. The number beside each title is how many are in the list, and a long list scrolls inside its own card.</p>
+        <figure class="guide-shot">
+          <a class="shot-link" href="img/shots/crewbook-today.webp"><img class="feature-shot" src="img/shots/crewbook-today.webp" width="1400" height="900" loading="lazy" alt="CrewBook's Today page: a training course to do, then eight coloured lists side by side for today's jobs, tomorrow's jobs, not told about tomorrow, orders not booked, credit to check, not yet invoiced, away in the next fortnight and provisional jobs"></a>
+          <figcaption>Today on a computer: each list has its own colour, its count and an arrow to the page behind it.</figcaption>
+        </figure>
         <ul>
-          <li><span class="ui">Today's Jobs</span> / <span class="ui">Tomorrow's Jobs</span> — each job with its worker, materials, hire and sub counts. Click a job to open it in Day View.</li>
-          <li><span class="ui">Unnotified Tomorrow</span> — workers on tomorrow's jobs who haven't had their WhatsApp brief yet. "All notified ✓" is the end-of-day goal.</li>
-          <li><span class="ui">Unbooked Items</span> — every material, hired plant item and subcontractor for this week <em>and next</em> that isn't ticked as booked: a forward-looking ordering checklist.</li>
-          <li><span class="ui">Credit Check</span> — upcoming jobs whose credit status still says "Needs Checking" or "No Credit".</li>
-          <li><span class="ui">Not Yet Invoiced</span> — jobs dated before the end of this week with no invoice issued (remedial jobs excluded), grouped by client.</li>
-          <li><span class="ui">Worker Status (14 days)</span>, <span class="ui">Provisional Jobs</span>, <span class="ui">My Claims</span> (your own expenses) and <span class="ui">Recent Site Photos</span> — a month of uploads from site, with a full-screen viewer and <span class="ui">Download all</span>.</li>
+          <li><span class="ui">Today's jobs</span> and <span class="ui">Tomorrow's jobs</span>: each job with how many are on the crew, its loads and whether it is planned or under way. Press a job to open it in Day View.</li>
+          <li><span class="ui">Not told about tomorrow</span>: workers on tomorrow's jobs who haven't had their WhatsApp brief yet. "Everyone booked for tomorrow has been told." is the end-of-day goal.</li>
+          <li><span class="ui">Orders not booked</span>: every material, hired plant item and subcontractor for this week <em>and next</em> that isn't ticked as booked: a forward-looking ordering checklist.</li>
+          <li><span class="ui">Credit to check</span>: upcoming jobs whose credit status still says "Needs Checking" or "No Credit".</li>
+          <li><span class="ui">Not yet invoiced</span>: jobs dated before the end of this week with no invoice issued (remedial jobs excluded), grouped by client.</li>
+          <li><span class="ui">Away in the next fortnight</span> and <span class="ui">Provisional jobs</span>.</li>
         </ul>
-        <p>Every card header has an expand icon for the full list, and the top buttons open the <span class="ui">Mileage Log</span> and a quick <span class="ui">Expenses</span> claim form (shown to anyone whose Expenses button is enabled).</p>
+        <p>Press anything in a list to go to that day or job, or the arrow beside a list's title to open its page. Under the lists are <span class="ui">Today's loads</span> (every load due today, in time order), your own expense claims, and <span class="ui">Recent site photos</span>: a month of uploads from site, with a full-screen viewer and <span class="ui">Download all</span>. The buttons at the top of the page open the mileage log (<span class="ui">Log a journey</span>) and a quick expenses claim (<span class="ui">Claim a receipt</span>, shown to anyone whose Expenses button is enabled).</p>
+        <p><span class="ui">Things to do</span> appears above the lists only while you have a document to read and sign or a training course to finish. While a company is new its administrators also see <span class="ui">Getting started</span>: the first four things to do, each ticked by itself once it is done (see <a href="#company-setup">Company, wizard &amp; subscribing</a>).</p>
       </section>
 
       <section id="calendar" aria-labelledby="calendar-h">
@@ -352,6 +376,7 @@
       <section id="day-view" aria-labelledby="day-view-h">
         <h2 id="day-view-h">Day View<a class="anchor-link" href="#day-view" aria-label="Link to this section">#</a></h2>
         <p>Click any day and you're in Day View: every job on the date, each with its workers, materials, plant, subcontractors and hires shown as chips you can tick, drag and click. This is where the day actually gets run.</p>
+        <p>A strip of days runs across the top: a week either side of the day on show on a computer, three days either side on a phone, with today outlined in blue and the day on show filled in. Press a day to go to it. The arrows beside the date step a day at a time, and the date box goes to any date.</p>
 
         <h3 id="day-view-workers">Assigning workers<a class="anchor-link" href="#day-view-workers" aria-label="Link to this section">#</a></h3>
         <ol class="step-list">
@@ -363,7 +388,7 @@
         <p>Chip colours carry live information: blue = WhatsApp brief sent, green = brief read, amber = the worker has a day status (sick, holiday…) and probably shouldn't be on the job.</p>
 
         <h3 id="day-view-booking">Booking materials, plant and subs<a class="anchor-link" href="#day-view-booking" aria-label="Link to this section">#</a></h3>
-        <p>Every material, hired plant item, subcontractor and other cost has a circle icon — click it once the order is actually placed and the chip turns yellow with a tick. These ticks drive the Dashboard's Unbooked Items card, which counts the materials, hired plant and subcontractors among them. A <span class="ui">Split Load Charge</span> is the one exception: it sits under the material it belongs to and its circle mirrors that material's — tick either one and both are booked. Booking a material opens inline boxes for the order reference and delivered quantities on every material, whoever the supplier is, so tonnages can be trued up after the day. An amber ⚠ triangle on a chip means it carries a note — tap to read it.</p>
+        <p>Every material, hired plant item, subcontractor and other cost has a circle icon — click it once the order is actually placed and the chip turns yellow with a tick. These ticks drive the Dashboard's Orders not booked list, which holds the materials, hired plant and subcontractors among them. A <span class="ui">Split Load Charge</span> is the one exception: it sits under the material it belongs to and its circle mirrors that material's — tick either one and both are booked. Booking a material opens inline boxes for the order reference and delivered quantities on every material, whoever the supplier is, so tonnages can be trued up after the day. An amber ⚠ triangle on a chip means it carries a note — tap to read it.</p>
         <p>When you type a supplier name that isn't on file, CrewBook checks for near-misses first — typos, part-names and spacing differences, so "FM Conway" finds "F M Conway Ltd". Any it finds are listed under <span class="ui">Similar suppliers already exist — is it one of these?</span>, and the add button reads <span class="ui">None of these — add "…" as new</span> so you have to mean it. While that list is showing, pressing Enter won't create the supplier. The client name on a job does the same, offering a <span class="ui">Did you mean:</span> row of existing accounts before it raises a new-client request.</p>
         <p>Each job card also carries its <strong>credit status</strong> badge (click to change — Needs Checking, OK, No Credit, Percentage Upfront, Special Authority) and its <strong>invoice status</strong> badge (Not Invoiced red, Draft Raised blue, Invoiced green, Proforma amber) — click it to set the status and which job days it applies to. Both feed the Dashboard's checklists.</p>
 
@@ -387,7 +412,7 @@
           </details>
           <details class="ts-item" id="ts-dv-split-charge-tick">
             <summary>Ticking a Split Load charge ticks its material too</summary>
-            <div class="ts-body"><p class="ts-cause">The charge has no booked state of its own: its circle shows the material's, and clicking either toggles both.</p><p>That's deliberate — the charge belongs to the material it sits under, which is also why it's kept out of the loose daywork and haulage chips. Two chips turn yellow, but the Unbooked Items card only ever counted the material.</p></div>
+            <div class="ts-body"><p class="ts-cause">The charge has no booked state of its own: its circle shows the material's, and clicking either toggles both.</p><p>That's deliberate — the charge belongs to the material it sits under, which is also why it's kept out of the loose daywork and haulage chips. Two chips turn yellow, but the Orders not booked list only ever held the material.</p></div>
           </details>
         </div>
       </section>
@@ -481,7 +506,7 @@
           <li>Check the recipients — every assigned worker plus the coordinator, pre-ticked. Untick anyone, or <span class="ui">Add from personnel</span>. <span class="step-detail">The message itself is the approved template and can't be edited per send.</span></li>
           <li>Click <span class="ui">Send</span> and look for "WhatsApp sent to N recipient(s)".</li>
         </ol>
-        <div class="callout"><strong>The habit that makes it work</strong>Send briefs the afternoon before. The Dashboard's <span class="ui">Unnotified Tomorrow</span> card is the checklist — when it shows "All notified ✓", everyone knows where they're going in the morning.</div>
+        <div class="callout"><strong>The habit that makes it work</strong>Send briefs the afternoon before. The Dashboard's <span class="ui">Not told about tomorrow</span> list is the checklist — when it reads "Everyone booked for tomorrow has been told.", everyone knows where they're going in the morning.</div>
 
         <h3 id="whatsapp-fix">If something's not right<a class="anchor-link" href="#whatsapp-fix" aria-label="Link to this section">#</a></h3>
         <div class="ts-list">
@@ -522,6 +547,47 @@
             <div class="ts-body"><p class="ts-cause">It has nothing in its <span class="ui">Full Address</span> field, its address couldn't be found (too vague or misspelt), it's cancelled, or its coordinator is filtered off in the legend.</p><p>Check the legend filters first, then tidy the address on the job — town and postcode help the lookup a lot.</p></div>
           </details>
         </div>
+      </section>
+
+      <section id="night-work" aria-labelledby="night-work-h">
+        <h2 id="night-work-h">Night work<a class="anchor-link" href="#night-work" aria-label="Link to this section">#</a></h2>
+        <p>A job worked at night is booked as a night job, so it is never taken for a day job and its crew are paid for it as a shift of its own. A night job is dated the day the night starts.</p>
+        <ul>
+          <li><strong>Booking one.</strong> In Day View press <span class="ui">Night work</span> at the top to bring up the Night Work panel, then <span class="ui">Add night job</span>. Or tick <span class="ui">Night work</span> when adding any job, or in <span class="ui">Job Edit → Job Setup</span> on a job already booked. Untick it to make the job a day job again.</li>
+          <li><strong>Where it shows.</strong> Night jobs sit in the dark Night Work panel beneath the day's jobs in Day View, carry a dark <span class="ui">Night work</span> band on the Calendar, and say NIGHT WORK in the WhatsApp to the crew and in the co-ordinator's morning email.</li>
+          <li><strong>Who can work tonight.</strong> In the Night Work panel, select the people who have said they can work that night. They appear under <span class="ui">Free tonight</span>, to press or drag onto the night job. A sun beside a name means they are on a day job that day as well, which is allowed.</li>
+          <li><strong>Pay.</strong> A day job and a night job on the same date are two shifts, both paid: they are never shared out as halves of one day. Two night jobs in one night share the night between them, as two day jobs share a day.</li>
+          <li><strong>What a night is worth.</strong> In <span class="ui">Settings</span>, <span class="ui">Night shift</span> says how many shifts a night counts as on wages: 1 pays it the same as a day, 1.5 time and a half, 2 a double shift. Left blank it is 1. People start on that figure when they are put on a night job, and anyone's shift can still be changed by hand.</li>
+          <li><strong>Wages and invoicing.</strong> The Wages page marks each night shift with a moon and counts the nights in the week. On Today, <span class="ui">Not yet invoiced</span> gives a date with both day and night work two buttons, so the night is not forgotten.</li>
+        </ul>
+        <div class="callout"><strong>Nights on the wage sheet</strong>Your own plant on a day job and on a night job the same date is not shown as double-booked: it is the same machine used twice.</div>
+      </section>
+
+      <section id="plant-list" aria-labelledby="plant-list-h">
+        <h2 id="plant-list-h">Your own plant list<a class="anchor-link" href="#plant-list" aria-label="Link to this section">#</a></h2>
+        <p>Track your own plant (machinery) and hired plant separately.</p>
+        <ul>
+          <li><span class="ui">Own plant</span> is put on a job for the day under <span class="ui">Plant and tools</span> in Job Edit, and shows on the job's card in Day View.</li>
+          <li><span class="ui">Hired plant</span> is recorded per day with supplier and item, so costs feed straight into Costings.</li>
+        </ul>
+        <p>The plant and tools you can pick from are your own list. Set it under <span class="ui">Settings</span>, "Your own plant and tools": add each item and, if you want, how many of it you have. Day View then marks an item in red when one day's jobs ask for more than you own. Leave the number out for things you do not count, such as cones and signs.</p>
+        <div class="callout"><strong>A starter list to tidy</strong>A new company starts with a short starter list (Paver, Roller, Trailer and so on). Take off what you do not have and add your own. Anything not on the list can still be typed in on the job.</div>
+      </section>
+
+      <section id="hired-plant" aria-labelledby="hired-plant-h">
+        <h2 id="hired-plant-h">Hired plant<a class="anchor-link" href="#hired-plant" aria-label="Link to this section">#</a></h2>
+        <p>Everything you have hired in for jobs, gathered from Day View onto one page: what it is, who it is from, which job it is on, and when it is due back. It is in the menu under <span class="ui">Assets</span>, for anyone who can open Day View.</p>
+        <figure class="guide-shot">
+          <a class="shot-link" href="img/shots/crewbook-hired-plant.webp"><img class="feature-shot" src="img/shots/crewbook-hired-plant.webp" width="1400" height="900" loading="lazy" alt="CrewBook's Hired Plant page: three items on hire, each with its hire company, contract and site, the dates on hire and due back, and a Record off-hire link"></a>
+          <figcaption>Everything on hire on one page, with the date each item is due back.</figcaption>
+        </figure>
+        <ul>
+          <li>Press <span class="ui">Record off-hire</span> when something goes back. Put in the date, the hire company's off-hire number and whether it went back refuelled, so there is something to point to if they go on charging.</li>
+          <li>A hire past its planned end that nobody has off-hired turns red, and is counted at the top of the page.</li>
+          <li><span class="ui">On hire</span>, <span class="ui">Back</span> and <span class="ui">All</span> choose which hires are listed. Search by item, hire company, contract or site, or pick a coordinator.</li>
+          <li>The same line is under each hire in Day View, on the day's overview and in <span class="ui">Job Edit</span>, so an off-hire can be recorded from there too.</li>
+        </ul>
+        <div class="callout"><strong>One line for a long hire</strong>A hire over several days is one line here. Its off-hire is saved on every day of the hire, whichever day you record it from.</div>
       </section>
       <section id="workers" aria-labelledby="workers-h">
         <h2 id="workers-h">Workers<a class="anchor-link" href="#workers" aria-label="Link to this section">#</a></h2>
@@ -664,6 +730,182 @@
             <div class="ts-body"><p class="ts-cause">The <span class="ui">Reason</span> filter defaults to <span class="ui">Sick</span>, so a period with no sickness looks empty even when there was holiday.</p><p>Switch <span class="ui">Reason</span> to <span class="ui">All reasons</span>, or widen the period.</p></div>
           </details>
         </div>
+      </section>
+
+      <section id="staff-records" aria-labelledby="staff-records-h">
+        <h2 id="staff-records-h">Personnel, Training, Fleet, Equipment and Compliance<a class="anchor-link" href="#staff-records" aria-label="Link to this section">#</a></h2>
+        <p>Five pages keep the company's registers in one place, and tell you what is about to run out.</p>
+        <ul>
+          <li><span class="ui">Personnel</span> is each person's file: their address, date of birth, National Insurance number and next of kin, and their personal documents (driving licence, passport, DBS check, right to work). It is the same list of people as the Crew page, so there is nothing to keep in step. Press a person to open their file: <span class="ui">Details</span> (with notes, and a button to download the details as a one-page PDF), <span class="ui">Training</span> (their tickets) and <span class="ui">Documents</span>. Edit changes the details; Archive asks for the reason. What somebody is paid is never shown on Personnel: rates are on the Crew page, for administrators.</li>
+          <li><span class="ui">Training</span> is the matrix: a person a row, a ticket a column. Press a square to record a ticket, its card number and when it runs out, and to attach a photograph or scan of the card. Press a name to see that person's tickets as a list.</li>
+          <li><span class="ui">Fleet</span> lists every vehicle with its MOT, tax, service, inspection, tacho and plating dates, whatever needs attention first. Press a vehicle to see everything about it, its notes and its maintenance log, and to add to the log (the date and what was done are both needed).</li>
+          <li><span class="ui">Equipment</span> is the register of plant and kit: what it is, its serial number, who has it, and what has been done to it. Chips along the top show one kind at a time; press an item for its notes and maintenance log.</li>
+          <li><span class="ui">Compliance</span> gathers everything overdue or due soon from the other four onto one page.</li>
+        </ul>
+        <p>The matrix starts with the tickets most surfacing and groundworks firms hold. Press <span class="ui">Tickets</span> at the top of the Training page to add your own columns, rename one (the tickets already recorded come with it) or take one off (the tickets recorded under it go too, after asking). Somebody who does not work on site can be set as <span class="ui">Training not required</span>: they stay on file but come off the matrix, so they do not show as a row of missing tickets. The search box finds a person by name or job title, and the chips show only those with a ticket that has expired or is about to.</p>
+        <p><span class="ui">All documents</span>, at the top of Personnel, lists every scan held for your people on one page: personal documents and the cards behind training tickets, grouped by person or newest first. Search by person, title or file name, show only the personal documents, the training cards or the ones that have <strong>expired</strong>, and press the eye to look at one (press a photograph to see it full size). The pencil changes a document's title, kind, expiry date and notes, or files it under one of the person's tickets if it was put in the wrong place. An administrator can tick several and remove them together. <span class="ui">CSV</span> downloads the list.</p>
+        <p><span class="ui">Crew documents</span>, among a job's actions on Day View, puts the cards of everyone working that job that day into one file to send to the client. Tick the kinds of card wanted (they are the columns of your Training page) and press <span class="ui">Make the pack</span>. For each person CrewBook takes the card for their ticket that is in date and lasts longest, front and back if both were scanned, shows you who is missing what, and gives you a ZIP file to download and attach to an email. A card that has run out still goes in, marked in red, so you can see it before the client does. Administrators and office staff have the button, and so does anybody given the Training or Personnel page; site staff do not. A login without the Personnel page can pack training cards only, never a passport or any other personal document.</p>
+        <p>Somebody who has left is <strong>archived</strong>, not deleted: they drop off the active lists and nobody is chased about their tickets, but their record is kept and they can be put back. The same goes for a vehicle that is sold or a machine that is scrapped. Each register has a search box and a switch between what is on the books and what is archived, and a <span class="ui">CSV</span> button that downloads the list on screen as a spreadsheet, for an audit or an insurer.</p>
+        <p>These pages hold personal details, so only the two administrator tiers see them to begin with. Turn a page on for anybody else in Settings → Users and access. Somebody given Training but not Personnel can see the training cards and nothing else about a person.</p>
+        <div class="callout"><strong>Good to know</strong>Scans are kept privately. A photograph or a PDF of up to 5 MB can be stored; it can only be opened from inside CrewBook by a login allowed that page, and only an administrator can remove one. Deleting a person deletes their tickets and scans with them, so somebody with anything on file can only be deleted by an administrator; anybody else can mark them as no longer active instead, which loses nothing. The scans are copied into your own <a href="#backup">Google Drive backup</a> along with the list of what is on file.</div>
+        <p>CrewBook can email a list of what is overdue or about to fall due. An administrator sets it up with <span class="ui">Reminder email</span> at the top of the Compliance page: who gets it (vehicles can go to different people from training and documents), how many days ahead it warns, and whether it goes once a week on a day you choose or every morning. <span class="ui">Preview</span> shows what today's email would say without sending anything, and <span class="ui">Send now</span> sends it straight away. With nobody on the lists, or with it switched off, no email is sent.</p>
+      </section>
+
+      <section id="new-starters" aria-labelledby="new-starters-h">
+        <h2 id="new-starters-h">New starters<a class="anchor-link" href="#new-starters" aria-label="Link to this section">#</a></h2>
+        <p>Somebody joining you fills in their details on their own phone before their first day, and what they send goes straight onto their file in Personnel. Nobody in the office has to type it in, and they do not need a login.</p>
+        <figure class="guide-shot">
+          <a class="shot-link" href="img/shots/crewbook-new-starters.webp"><img class="feature-shot" src="img/shots/crewbook-new-starters.webp" width="1400" height="900" loading="lazy" alt="CrewBook's New starters page: one form waiting for the person to fill in and one whose link has run out, a Send a form button, and who is told when a form comes back"></a>
+          <figcaption>Forms that have been sent, and where each has got to.</figcaption>
+        </figure>
+        <ol>
+          <li>Open <span class="ui">New starters</span> (in the menu or More, under Staff records) and press <span class="ui">Send a form</span>. Enter their name and email address, and if you like their job title, start date and a line to add to the email, such as where to report on the first morning. If they are already in Personnel, choose them under <strong>Already in Personnel?</strong> so that their answers go onto that record.</li>
+          <li>Press <span class="ui">Check the email</span> to read exactly what they will receive, then <span class="ui">Send it</span>. The email carries a link that is personal to them and works for 14 days.</li>
+          <li>They fill in the form: who they are, how to reach them, who to ring in an emergency, where to pay their wages, the tax questions payroll needs, their driving licence and any points, anything about their health you should know, their cards and tickets, and their workwear sizes. They can add a photo or a PDF of their licence and of each card.</li>
+          <li>When they press <span class="ui">Send my details</span>, you are emailed. The email names them and links to the form; it never carries their answers.</li>
+        </ol>
+        <p>Somebody new is added to <span class="ui">Personnel</span>, and so to the crew list, with their contact details, date of birth, National Insurance number, next of kin, licence and tickets filled in. For somebody already there, their contact details replace what was held, anything else is filled in only where the record was empty, and their name is never changed. The photos and PDFs they sent are filed under <span class="ui">Documents</span> on their file. They sent them themselves, so check each against the original on their first day.</p>
+        <p>The list shows each form as <span class="ui">Waiting for them</span>, <span class="ui">Completed</span>, <span class="ui">Link has run out</span>, <span class="ui">Cancelled</span> or <span class="ui">Email not sent</span>. Open a waiting form to <span class="ui">Send again</span>, which gives them a new link and stops the old one (correct the address there first if it went to the wrong one), or to <span class="ui">Cancel the form</span>.</p>
+        <p>The New starters page goes with <span class="ui">Personnel</span>: a login that can open Personnel can send forms and read what comes back. Two parts of a form are kept back. The bank and tax answers are shown only to a login with <span class="ui">Wage Rates</span>, and the health and driving conviction answers only to the <strong>Owner and Super Admins</strong>. Once payroll has the bank and tax details, press <span class="ui">Remove bank and tax details</span> on the form so that they are not kept in two places.</p>
+        <div class="callout"><strong>Who is told</strong>Whoever sent a form is the one emailed when it comes back. To send that email to the office instead, an administrator enters the addresses under <span class="ui">Who is told</span> at the foot of the page.</div>
+      </section>
+
+      <section id="staff-documents" aria-labelledby="staff-documents-h">
+        <h2 id="staff-documents-h">Documents to read and sign<a class="anchor-link" href="#staff-documents" aria-label="Link to this section">#</a></h2>
+        <p>Send your site rules, a policy or a toolbox talk to your people, and keep a record of who has read and signed it.</p>
+        <ul>
+          <li><span class="ui">Staff documents</span> (in the menu or More, under Staff records) is the office's side. Press <span class="ui">Send a document</span>, give it a title, upload a PDF or a photograph (or give a link), and choose who it is for: everyone, site staff, office staff or named people. Each person is emailed, under your company's name, unless you untick that.</li>
+          <li><span class="ui">My documents</span> is everybody's own side, opened from the card on Today, from More, or from the button in the email. A person opens the document, reads it, and signs in the box with a finger or the mouse. Signing is done on the CrewBook website, on a phone or a computer.</li>
+          <li>Back on Staff documents, the button on each document shows how many have signed and how many have not. Press it to see the names, look at any signature, and <span class="ui">Remind them by email</span>. <span class="ui">By person</span> shows what each person still has to sign.</li>
+          <li><span class="ui">Replace</span> puts a new file in place of the old one. That makes a new version: the old one is kept, with the signatures on it, and everyone is asked to read and sign the new one.</li>
+          <li><span class="ui">Take down</span> hides a document from everybody without losing its signatures. <span class="ui">Record</span> downloads the whole signing record as a spreadsheet, for an audit or an insurer.</li>
+        </ul>
+        <p>Anyone who still has something to sign is emailed a reminder every Tuesday at 4pm, one email listing what is waiting. The switch for that is at the foot of the Staff documents page.</p>
+        <p>Only somebody with a CrewBook login can be sent a document. Press <span class="ui">Logins</span> on the Staff documents page to say which person on the crew list each login is: their name then goes beside their signature, and they can see their own training tickets, and the scans of their cards, in My documents. Only an administrator can change those links.</p>
+        <div class="callout"><strong>Good to know</strong>Documents and signatures are kept privately. Nobody sees a document that was not sent to them, and only a login with the Staff documents page can see who has signed. That page is for the two administrator tiers to begin with; turn it on for anybody else in Settings → Users and access.</div>
+      </section>
+
+      <section id="courses" aria-labelledby="courses-h">
+        <h2 id="courses-h">Training courses on a phone<a class="anchor-link" href="#courses" aria-label="Link to this section">#</a></h2>
+        <p>Write a short course for your people to do on their phones: an induction, a toolbox talk, a yearly refresher. They watch a video or read a handout, answer a few questions, and CrewBook records who has passed.</p>
+        <figure class="guide-shot">
+          <a class="shot-link" href="img/shots/crewbook-courses.webp"><img class="feature-shot" src="img/shots/crewbook-courses.webp" width="1400" height="900" loading="lazy" alt="CrewBook's Courses page: the company's own courses with how many have passed each, then the ready-made training modules with a button to try one or put it up"></a>
+          <figcaption>Your own courses at the top, the ready-made training modules beneath.</figcaption>
+        </figure>
+        <ul>
+          <li><span class="ui">Courses</span> (in the menu or More, under Staff records) is the office's side. Press <span class="ui">New course</span>, give it a title, paste a link to a video (YouTube and Vimeo play inside the page) or upload a handout as a PDF or a photograph, and write the questions. Each question has between two and six answers; mark the right one with the dot beside it.</li>
+          <li>Set the <strong>pass mark</strong> (how many must be right; leave it empty for all of them), how many months <strong>a pass lasts</strong> (leave it empty if it does not run out), a day it is <strong>to be done by</strong>, and who it is for: everyone, site staff, office staff or named people.</li>
+          <li><span class="ui">My training</span> is everybody's own side, opened from More or from the card that appears on Today while a course is waiting. A person opens the course, answers every question and presses Finish. They are told how many they got right and which questions to look at again, never which answer was the right one, and they can try again as often as they need.</li>
+          <li>Back on Courses, the button on each course shows how many have passed and how many still have it to do. Press it for the names: who has passed, who did not pass, who has not started, who is overdue, and every go anybody has had.</li>
+          <li>A course can <strong>fill in a column of the Training page</strong>. Choose the column when you write the course: when somebody passes, their ticket in that column is dated today and given the day the pass runs out. This works for a person whose login has been linked to their name (the Logins button on the Staff documents page).</li>
+          <li><span class="ui">Take down</span> hides a course from everybody without losing the passes, and it can be put back.</li>
+        </ul>
+        <p>Thirty days before a pass runs out, the course goes back on the person's list to do again. Nobody is emailed about a course you write, so tell your people when you put one up.</p>
+        <p><strong>Ready-made training modules.</strong> Under your own courses on the Courses page are six health and safety modules that come with CrewBook, ready to use: Manual Handling, Fire Safety Awareness, Fire Extinguisher Use, Personal Protective Equipment, Hand-Arm Vibration and Display Screen Equipment. Each is about twenty minutes of short screens with pictures and things to do, then a test of ten questions drawn at random, with 80% to pass and a certificate to download.</p>
+        <ul>
+          <li><span class="ui">Try it</span> shows a module exactly as your people will see it. Nothing is recorded.</li>
+          <li><span class="ui">Put it up</span> sets it for everyone, site staff, office staff or named people, with a day to be done by and how many months before a refresher is due. Tick <span class="ui">Tell them now</span> and they are emailed. A pass can fill in a column of the Training page; the module's own column is added for you.</li>
+          <li><span class="ui">Company details</span> fills the gaps the modules leave in [square brackets] for things only you know, such as who to report an injury to. Anything left empty shows as written, in brackets.</li>
+          <li>The pencil is <span class="ui">Edit wording</span>. Your changes are saved as a draft of the next version and nobody sees them until you look the draft over and approve it. Each change can be kept or turned down, and you can try the draft first. Passes already made still stand.</li>
+          <li>When CrewBook brings out an updated copy of a module, the page says so. Bring it in as a draft to see what has changed before you put it up.</li>
+          <li><span class="ui">Training records</span>, at the top of the page, lists every person against every module and course that is up: up to date, due in the next 30 days, overdue or not done yet. A certificate can be downloaded again, and the whole list saved as a spreadsheet. Problems people report in the workstation check of the Display Screen Equipment module are shown at the top.</li>
+          <li>Under Company details, choose who is sent <strong>the Monday training email</strong>: the week's passes and fails, who is overdue, who is due soon and who has not started. You can see this week's or send yourself a test at any time.</li>
+          <li>Somebody who does not pass is shown the right answers and why, and can try again straight away with a fresh set of questions.</li>
+        </ul>
+        <p>The modules are awareness training. Where a job needs practical training as well (a face-fit test for a dust mask, say), the module says so at the start and on the pass.</p>
+        <div class="callout"><strong>Good to know</strong>Only somebody with a CrewBook login can be set a course, and only a login with the Courses page can see the right answers or anybody's results. That page is for the two administrator tiers to begin with; turn it on for anybody else in Settings → Users and access.</div>
+      </section>
+
+      <section id="site-check-in" aria-labelledby="site-check-in-h">
+        <h2 id="site-check-in-h">Checking in on site<a class="anchor-link" href="#site-check-in" aria-label="Link to this section">#</a></h2>
+        <p>Each person tells the office they are on site, and when they have gone, with two buttons on their own phone. Nobody has to ring round to find out who has turned up.</p>
+        <figure class="guide-shot">
+          <a class="shot-link" href="img/shots/crewbook-my-day.webp"><img class="feature-shot" src="img/shots/crewbook-my-day.webp" width="1400" height="900" loading="lazy" alt="My day in CrewBook for one of the crew: documents to sign and training to do, today's job with a green I've arrived on site button, tomorrow's job, and the week's wages so far"></a>
+          <figcaption>My day, as one of the crew sees it: what they have to do, today's job with the check-in button, tomorrow's job and the week so far.</figcaption>
+        </figure>
+        <ul>
+          <li>On <span class="ui">My day</span> and <span class="ui">My jobs</span>, today's job has a green <span class="ui">I've arrived on site</span> button. Once pressed it shows the time, and the button becomes <span class="ui">I'm leaving site</span>, which asks once more before it is recorded.</li>
+          <li>The office sees the times in <span class="ui">Day View</span>, beside each person's name on the job: 07:02 once they have arrived, 07:02–15:41 once they have left. The same shows on the <span class="ui">Workers</span> tab of Job Edit.</li>
+          <li>The time is CrewBook's own clock at the moment of the press, not the phone's, and nobody can check in for somebody else: a login only ever checks in the person it is linked to, on a job they are booked on that day.</li>
+          <li>Someone who forgot to press leaving on a night shift is shown <span class="ui">You're still checked in from yesterday</span> the next morning, with the button to close it.</li>
+        </ul>
+        <div class="callout"><strong>Link the login first</strong>A login has to be linked to the person's name on the crew list first (Staff documents → Logins), the same link that shows them their own jobs and wages.</div>
+      </section>
+
+      <section id="sending-photos" aria-labelledby="sending-photos-h">
+        <h2 id="sending-photos-h">Sending photos from site<a class="anchor-link" href="#sending-photos" aria-label="Link to this section">#</a></h2>
+        <p>Anyone on a job can send photos and videos of it to the office from their own phone, without being given Day View.</p>
+        <ul>
+          <li>On <span class="ui">My day</span>, press <span class="ui">Send photos</span>, or <span class="ui">Send photos of this job</span> on today's job in <span class="ui">My jobs</span>. Then <span class="ui">Take a photo</span> or <span class="ui">Choose from phone</span>, up to 20 at a time.</li>
+          <li>Say which job they are of (today's is already chosen), add a note if you want, and press <span class="ui">Send</span>. A person can send to any job they were on in the last two weeks, and only to those.</li>
+          <li>The photos land on the job in <span class="ui">Day View</span>, in <span class="ui">Photos and files</span>, as a Site Photo, exactly as if the office had added them. Whoever you named for photo uploads in the <span class="ui">Setup Wizard</span> (Notifications) gets the usual email.</li>
+          <li><span class="ui">My photos</span> lists what the person has sent, by job, so they can see it arrived.</li>
+        </ul>
+        <div class="callout"><strong>On a weak signal</strong>On a weak signal it is safe to press Send again: nothing is sent twice.</div>
+      </section>
+
+      <section id="inspections" aria-labelledby="inspections-h">
+        <h2 id="inspections-h">Vehicle and machinery checks<a class="anchor-link" href="#inspections" aria-label="Link to this section">#</a></h2>
+        <p>The daily walk-round check of a vehicle or a machine is done on the person's own phone, and kept against that vehicle or machine. A defect reaches the office the moment it is sent.</p>
+        <figure class="guide-shot">
+          <a class="shot-link" href="img/shots/crewbook-inspections.webp"><img class="feature-shot" src="img/shots/crewbook-inspections.webp" width="1400" height="900" loading="lazy" alt="CrewBook's Inspections page open on Defects to deal with: a tipper's daily check with two defects, marked not safe to use, with who sent it and when"></a>
+          <figcaption>The office's list opens on the defects still to be dealt with.</figcaption>
+        </figure>
+        <ul>
+          <li>On <span class="ui">My day</span>, press <span class="ui">Inspection</span>. Choose <span class="ui">Vehicle</span> or <span class="ui">Machinery</span>; the vehicle you are down as the driver of on the Fleet page, or a machine that is with you on the Equipment page, is already chosen and listed first.</li>
+          <li>Answer each item <span class="ui">OK</span>, <span class="ui">Defect</span> or <span class="ui">N/A</span>. <span class="ui">Mark the rest OK</span> fills in whatever is left. For a defect, say what is wrong, and add a photo or a short video if it helps.</li>
+          <li>With a defect, say whether it is still <strong>safe to use</strong>, then press <span class="ui">Send</span>. The check is logged with the time and your name, and <span class="ui">Your recent checks</span> at the foot of the page shows it arrived.</li>
+          <li>A check with a defect is emailed straight away to the people who get the vehicle reminders (Compliance → Reminder email → Vehicles go to), with a button that opens it. One marked not safe to use says so in the subject line.</li>
+          <li>The office reads every check on the <span class="ui">Inspections</span> page, under Assets. It opens on <span class="ui">Defects to deal with</span>; <span class="ui">All</span>, <span class="ui">Vehicles</span> and <span class="ui">Machinery</span> show the whole log. Press a check to see every answer and the photos.</li>
+          <li>Once a defect has been put right, open the check, say what was done and press <span class="ui">Mark as dealt with</span>. It leaves the list of defects, and the note, the date and who marked it stay on the check. <span class="ui">Open it again</span> puts it back.</li>
+          <li>A vehicle's sheet on <span class="ui">Fleet</span>, and a machine's on <span class="ui">Equipment</span>, lists its own <span class="ui">Daily checks</span> under the maintenance log.</li>
+        </ul>
+        <p>Anybody with a login can send a check. Reading them follows the pages a login has: Fleet shows the vehicle checks, Equipment the machinery checks, and the Inspections page appears in the menu for a login with either.</p>
+        <div class="callout"><strong>Before the first check</strong>A login has to be linked to the person's name on the crew list first (Staff documents → Logins). If nobody is on the reminder list, defects still wait on the Inspections page, but nobody is emailed.</div>
+      </section>
+
+      <section id="vibration" aria-labelledby="vibration-h">
+        <h2 id="vibration-h">Vibration<a class="anchor-link" href="#vibration" aria-label="Link to this section">#</a></h2>
+        <p>A record of how long each person's hands were on vibrating tools each day, worked out as the HSE's exposure points. 100 points in a day is the exposure action value and 400 points is the limit. It is where the Hand-arm vibration training's "record your trigger time" is done.</p>
+        <figure class="guide-shot">
+          <a class="shot-link" href="img/shots/crewbook-vibration.webp"><img class="feature-shot" src="img/shots/crewbook-vibration.webp" width="1400" height="900" loading="lazy" alt="CrewBook's Vibration page: each person's recorded days over the last four weeks with the tools used, the trigger time and the HSE points, coloured green, amber or red"></a>
+          <figcaption>Everybody's recorded days, with the points for each: green under 100, amber from 100, red from 400.</figcaption>
+        </figure>
+        <ul>
+          <li>First, say which tools vibrate. On the <span class="ui">Equipment</span> page, open a tool, press <span class="ui">Edit</span> and fill in its <span class="ui">Vibration level</span> in m/s², from its handbook or supplier, and where the figure came from. Anything with a level becomes a tool people can choose.</li>
+          <li>For hired or borrowed tools that are not on the Equipment page, open <span class="ui">Vibration</span> (in the menu or More, under Staff records) and add them under <span class="ui">Other tools</span>. <span class="ui">On jobs with</span> is optional: pick the plant the tool goes out with, and it is offered first to the crew of a job that has that plant.</li>
+          <li>At the end of the day, each person opens <span class="ui">My day</span> and presses <span class="ui">Vibration</span>. They add each vibrating tool they used and roughly how many minutes their hands were on it while it ran, then press <span class="ui">Save</span>. Breaks, walking about and setting up don't count. A day with no vibrating tools is saved with none added.</li>
+          <li>The page adds up the points as they go: green under 100, amber from 100, red from 400, with what to do about it. A day can be recorded or put right for up to six days afterwards.</li>
+          <li>The tools that were on the person's own job that day are offered first, one press each. A tool on the Equipment page comes to a job with the plant of the same name as its <span class="ui">Type</span>.</li>
+          <li>The office reads everybody's days on the <span class="ui">Vibration</span> page: choose a period, one person, or <span class="ui">Only days of 100 points or more</span>. <span class="ui">CSV</span> downloads the days shown as a spreadsheet, a line for each tool.</li>
+        </ul>
+        <p>Anybody with a login can record their own day. The Vibration page, with everybody's days and the tool list, goes with <span class="ui">Training</span>: a login given Training can open it.</p>
+        <div class="callout"><strong>A day keeps its figures</strong>A day keeps the vibration level it was saved with. If you change a tool's level later, days already recorded stay as they were unless the person saves that day again.</div>
+      </section>
+
+      <section id="accidents" aria-labelledby="accidents-h">
+        <h2 id="accidents-h">Accident reporting<a class="anchor-link" href="#accidents" aria-label="Link to this section">#</a></h2>
+        <p>A way for anybody on the crew to report an accident, a vehicle incident, damage or a near miss from their phone, with photos, and for the office to follow it up in one place. It is switched off until the company's Owner or a Super Admin switches it on in Settings.</p>
+        <figure class="guide-shot">
+          <a class="shot-link" href="img/shots/crewbook-accident-register.webp"><img class="feature-shot" src="img/shots/crewbook-accident-register.webp" width="1400" height="900" loading="lazy" alt="CrewBook's Accident register: filters for type, status and dates, then two reports with their references, what kind they are, where and when, who reported them and who has taken them on"></a>
+          <figcaption>The register: every report, newest first. The people and places here are made up.</figcaption>
+        </figure>
+        <ul>
+          <li><strong>Switching it on.</strong> Open <span class="ui">Settings</span> and find <span class="ui">Accident reports</span>. Turn on <span class="ui">Accident reporting</span>, choose who is emailed when a report comes in (<span class="ui">Send new reports to</span>), who is emailed as well when somebody is hurt or the report ticks something serious (<span class="ui">Send urgent copies to</span>), and who else may open the register. Add where your accident book is kept, your insurance broker's name and phone number and, if you have one, the web address of your privacy notice. Press <span class="ui">Save accident settings</span>. Until it is switched on, the Owner and Super Admins can still open both pages to try them.</li>
+          <li><strong>Sending a report.</strong> Anybody with a login opens <span class="ui">Report an accident</span>, from <span class="ui">My day</span> or from the menu or More under Your own. The first report is five short steps: what you are reporting, what happened (press your job to fill in where, or type it), whether anybody was hurt, photos (up to 12, shrunk so they send on a weak signal), then your name, a declaration you sign with your finger, and <span class="ui">Send to the office</span>. If anybody is in danger, ring 999 first: the number is at the top of the form, with the office's.</li>
+          <li>Once it is sent the person is shown a reference beginning <span class="ui">AR-</span> to quote, and can <span class="ui">Save a copy</span> as a PDF. <span class="ui">Finish the rest now</span> opens the fuller report: the vehicle and driver and any other vehicles, or the work being done, the injuries, witnesses, the police and any property damaged, and sketches. <span class="ui">Finish later</span> leaves it under <span class="ui">Your reports</span> on the same page, where they can come back to it until the office stops further changes.</li>
+          <li>Ticking <span class="ui">Keep my words on this browser</span> saves an unfinished report on that phone, so a lost signal or a closed page does not lose it. Photos are not kept this way and are added again.</li>
+          <li><strong>The office's side.</strong> <span class="ui">Accident register</span> (in the menu or More, under Staff records) lists every report, newest first, with its type, when and where it happened, who sent it, who has taken it on and whether anybody was hurt. Filter by type, status or dates, or search for a reference, a place or a name. Closed reports are hidden until you tick <span class="ui">Show closed</span>.</li>
+          <li>Open a report and press <span class="ui">I'll take this</span> to put your name on it. <span class="ui">What to do now</span> lists the things to think about for that report: RIDDOR, the accident book, your insurer and broker, the site's principal contractor or client, and an investigation, each with a link to the HSE's own guidance where there is one.</li>
+          <li>Under <span class="ui">Office records</span>, open each heading, fill in what was decided and press <span class="ui">Record the decision</span>: the follow-up, RIDDOR, the insurer, the police, the site notice, other people's details, the investigation, closing the report and how long the record is kept. A correction or a decision that changes an earlier one needs a line in <span class="ui">Reason for a decision or correction</span>.</li>
+          <li><span class="ui">Close after the decisions are recorded</span> closes the report. If something is still undecided, CrewBook says what, and the report stays open. <span class="ui">Stop further reporter edits</span> fixes the reporter's answers as they stand.</li>
+          <li>Add a copy of the HSE form, a statement or another document under <span class="ui">Files and supporting documents</span>; the person who reported cannot see these. A file added by mistake is removed with a reason, and the removal is kept in the record.</li>
+          <li><span class="ui">Save a copy</span> makes a PDF of the whole report for your own file, <span class="ui">Insurer-ready document</span> makes one without the office's notes, and there is an <span class="ui">Accident book entry</span> for each person hurt.</li>
+          <li>The <span class="ui">Change record</span> at the foot of a report shows everything that has happened to it: sent, emailed, opened, each decision and each correction, with who and when.</li>
+        </ul>
+        <p>Everybody with a login can send a report and read their own. The register is for the Owner and Super Admins, and for anybody they name under <span class="ui">Who else may open the register</span> who also has the <span class="ui">Accident register</span> page ticked under Users and access. Being emailed about a report does not let somebody open it.</p>
+        <p>A report cannot be deleted, by anybody. Reports hold health details, so they are kept apart from the rest of CrewBook: they are not in Change History and not in your backup file, and their photos open only for the people allowed to read the report.</p>
+        <div class="callout"><strong>What it is not</strong>CrewBook keeps your own record and helps you remember what to consider. It does not report anything to the HSE, the police or your insurer for you, and nothing in it is legal advice. Check the wording people are shown about their information suits your company before you switch reporting on.</div>
       </section>
       <section id="petty-cash" aria-labelledby="petty-cash-h">
         <h2 id="petty-cash-h">Petty cash and expenses<a class="anchor-link" href="#petty-cash" aria-label="Link to this section">#</a></h2>
@@ -1068,7 +1310,7 @@
         <p>The <span class="ui">Admin</span> button (top right) opens the settings page — "System settings, backups and admin tools". Changes save automatically as you leave each field; there's no Save button. The cards, top to bottom:</p>
         <ul>
           <li><strong>Quick links</strong> — Backup &amp; Restore, the in-app User Guide, <span class="ui">Re-run Setup</span> (walk the setup wizard again), Data Explorer (Super Admins only) and Your account. <span class="step-detail"><a href="#costings">Costings</a> is not among them any more — it is a tile on the QCI Overview.</span></li>
-          <li><strong>Integrations</strong> — WhatsApp, email, SharePoint and the backup destination: covered in the <a href="#integrations">next chapter</a>.</li>
+          <li><strong>Integrations</strong> — WhatsApp, email and where your backups go: covered in the <a href="#integrations">next chapter</a>.</li>
           <li><strong>Users &amp; Access</strong> — invites, tiers, page chips and linked workers: covered under <a href="#team-access">your team</a>.</li>
           <li><strong>Recipients</strong> — who gets emailed about credit limit requests, new client requests and approvals, plus the <span class="ui">Expense approver email</span> and <span class="ui">Expense payer email</span>. An empty list means "saved but not emailed", so fill these in early.</li>
           <li><strong>Lists &amp; Options</strong> — the dropdown lists used across the app: sectors, lead sources, payment terms, quote statuses, credit authorisers, job titles, plant/equipment types, the Dashboard tonnage suppliers and paver plant types, and the Day View heavy plant list. Type and press Enter to add; × to remove. Two free-standing fields at the foot of the same card drive the purchase side:
@@ -1084,7 +1326,7 @@
       </section>
 
       <section id="integrations" aria-labelledby="integrations-h">
-        <h2 id="integrations-h">Integrations: WhatsApp, email, SharePoint<a class="anchor-link" href="#integrations" aria-label="Link to this section">#</a></h2>
+        <h2 id="integrations-h">Integrations: WhatsApp and email<a class="anchor-link" href="#integrations" aria-label="Link to this section">#</a></h2>
 
         <h3 id="whatsapp-setup">WhatsApp job briefs (Twilio) — the one-off setup<a class="anchor-link" href="#whatsapp-setup" aria-label="Link to this section">#</a></h3>
         <p>Briefs go out from <em>your</em> company's own WhatsApp number via your own Twilio account, so replies come to you. The setup takes about 20 minutes plus WhatsApp's approval time:</p>
@@ -1099,9 +1341,6 @@
 
         <h3 id="email-integration">Email<a class="anchor-link" href="#email-integration" aria-label="Link to this section">#</a></h3>
         <p>No setup needed — notifications, wage summaries and sales documents are emailed automatically under your company name. If you'd rather sends came from your own mailbox, set the <span class="ui">Preferred connected mailbox</span> (Outlook or Gmail) and the <span class="ui">Sender name on emails</span>.</p>
-
-        <h3 id="sharepoint-integration">SharePoint<a class="anchor-link" href="#sharepoint-integration" aria-label="Link to this section">#</a></h3>
-        <p>Optional — "File the sales documents CrewBook produces onto your SharePoint site, and keep your nightly backup there." Enter your <span class="ui">SharePoint site name</span> (part of the site's name is enough; this is the field that makes the connection work) and turn on <span class="ui">Use SharePoint</span>. You may also need to connect your Microsoft account in Settings afterwards. <span class="step-detail">Filing documents and backups is all it does now. Looking a contract up when you book a job no longer goes near SharePoint — that reads <a href="#calendar-add-job">your own contract register</a>, so it works whether you use SharePoint or not.</span></p>
 
         <h3 id="integrations-fix">If something's not right<a class="anchor-link" href="#integrations-fix" aria-label="Link to this section">#</a></h3>
         <div class="ts-list">
@@ -1126,25 +1365,26 @@
 
       <section id="backup" aria-labelledby="backup-h">
         <h2 id="backup-h">Backups and restore<a class="anchor-link" href="#backup" aria-label="Link to this section">#</a></h2>
-        <p>Backups write a complete snapshot of every data table to <em>your own</em> Google Drive — under "CrewBook Backups / your company / date /", one file per table plus a manifest listing exactly what was taken. CrewBook can only see the backup files it creates, not the rest of your Drive, and your Twilio auth token is deliberately never written to a backup file (re-enter that one field after a restore).</p>
+        <p>Your records, photos and documents are backed up to <em>your own</em> Google Drive, never ours. Each backup goes into a "CrewBook Backups" folder, under your company's name (with a short code after it, so it can never be mixed up with another company's) and then the date. CrewBook can only see the backup files it creates, and nothing else in your Drive. Your Twilio auth token is deliberately never written to a backup, so that one field has to be entered again after a restore, and <a href="#accidents">accident reports</a> are left out because of the health details in them.</p>
         <ol class="step-list">
-          <li>One-off: under <span class="path">Admin → Integrations → Backups</span>, set <span class="ui">Where backups are written</span> to <span class="ui">My Google Drive</span> and click <span class="ui">Connect Google Drive</span>.</li>
-          <li>On the Backup page, click <span class="ui">Back Up Now</span> and wait for "Backup complete — N records across N tables saved to your Google Drive".</li>
-          <li>To restore, expand a snapshot and run the safe two-step flow: <span class="ui">Check what would be restored</span> first (a dry run reporting "N missing" or "✓ All present" per table, changing nothing), then <span class="ui">Restore N records</span>. <span class="step-detail">Restores only ever add back missing records — existing records are never overwritten.</span></li>
+          <li>Once only: under <span class="path">Admin → Integrations → Backups</span>, set <span class="ui">Where backups are written</span> to <span class="ui">My Google Drive</span> and click <span class="ui">Connect Google Drive</span>.</li>
+          <li>On the Backups page, press <span class="ui">Back up now</span> for the first one. <span class="step-detail">A backup holds everybody's pay, so it can only be run by the company's Owner, or by an administrator with Wage rates switched on.</span></li>
+          <li>To restore, press a backup in the list and check what is missing first (this changes nothing), then press <span class="ui">Restore</span>. <span class="step-detail">Only missing records are added back, linked up again as they were. Records already in CrewBook are never overwritten, and pressing Restore twice never adds anything twice. Logins are not restored: invite those people again.</span></li>
         </ol>
-        <div class="callout"><strong>Make it a routine</strong>A backup to your own Drive needs your own Google sign-in, so it can't run itself — the page shows when the last one ran, and a stale date is your cue. If any table can't be read, the backup deliberately writes nothing rather than leave a folder that looks complete but isn't.</div>
+        <div class="callout"><strong>After the first one it looks after itself</strong>When an administrator who has connected the Google account opens CrewBook, and the last good backup is more than a day old, a new one is made quietly in the background. It can't run overnight with nobody signed in, because the Drive is yours and CrewBook only has the use of it whilst you are there. If the last good backup is more than a few days old, Today says so and CrewBook emails your administrators (the email can be switched off under <span class="path">Admin → Integrations</span>).</div>
+        <p>The photos, videos, receipts, training cards, personal documents and attachments your records point at are copied as well, each one once, into a "Files" folder beside the dated folders. A big first copy is done in parts, and the Backups page says how far it has got. Every backup is checked in your Drive straight after it is written, and the list marks the newest one that passed.</p>
         <div class="ts-list">
           <details class="ts-item" id="ts-bk-not-set-up">
-            <summary>"Backups aren't set up yet"</summary>
-            <div class="ts-body"><p class="ts-cause">No backup destination has been chosen, or the Google account isn't connected.</p><p><span class="path">Admin → Integrations → Backups</span>: pick <span class="ui">My Google Drive</span> and click <span class="ui">Connect Google Drive</span>. If the sign-in popup won't open, allow pop-ups for CrewBook.</p></div>
+            <summary>"Backups aren't set up yet."</summary>
+            <div class="ts-body"><p class="ts-cause">Nobody has chosen where the backups go, or the Google account isn't connected.</p><p><span class="path">Admin → Integrations → Backups</span>: pick <span class="ui">My Google Drive</span> and click <span class="ui">Connect Google Drive</span>. If the sign-in window won't open, allow pop-ups for CrewBook.</p></div>
           </details>
           <details class="ts-item" id="ts-bk-refused">
-            <summary>"Backup stopped before writing anything: some of your data could not be read."</summary>
-            <div class="ts-body"><p class="ts-cause">One or more tables failed to download, so no partial backup was written — deliberately.</p><p>Try again; if it persists, email Peter. Nothing misleading was saved to Drive.</p></div>
+            <summary>"Your backup did not finish, because some of your data could not be read just now."</summary>
+            <div class="ts-body"><p class="ts-cause">One or more tables could not be read, so the backup has been marked as unfinished rather than passed off as complete.</p><p>Nothing in CrewBook has changed, and an earlier backup made the same day is still there in full. Try again in a few minutes; if it keeps happening, email Peter.</p></div>
           </details>
           <details class="ts-item" id="ts-bk-list-empty">
-            <summary>"No backups found yet" even after backing up</summary>
-            <div class="ts-body"><p class="ts-cause">The on-page snapshot list shows operator-managed snapshots; your own manual backup went to your Google Drive.</p><p>Check Drive under "CrewBook Backups / your company /" — the files are there. For a restore from the on-page list, ask the operator.</p></div>
+            <summary>The list doesn't show a backup a colleague made</summary>
+            <div class="ts-body"><p class="ts-cause">The list shows the backups in the Google account you connected yourself.</p><p>A backup your colleague made went into their Drive, under "CrewBook Backups", and shows on the Backups page when they are signed in.</p></div>
           </details>
         </div>
       </section>
@@ -1167,6 +1407,29 @@
       <section id="data-explorer" aria-labelledby="data-explorer-h">
         <h2 id="data-explorer-h">Data explorer<a class="anchor-link" href="#data-explorer" aria-label="Link to this section">#</a></h2>
         <p>For Super Admins only: a read-only browser over every data table in the app, grouped by area — the raw records behind every page. Pick a table, search the loaded rows, click a row to see every stored field. It answers "what exactly is stored?" — all changes still happen on the normal pages, and company settings (which hold your Twilio credentials) are deliberately not browsable. The search only covers rows already loaded, so click <span class="ui">Load more</span> first when hunting something old.</p>
+      </section>
+
+      <section id="change-history" aria-labelledby="change-history-h">
+        <h2 id="change-history-h">Change History<a class="anchor-link" href="#change-history" aria-label="Link to this section">#</a></h2>
+        <p>CrewBook keeps a record of who changed, added or deleted what in your company. Administrators open it from <span class="ui">Settings</span>, under <span class="ui">Change History</span>.</p>
+        <ul>
+          <li>The newest change is at the top. Press an entry to see each field as it was before and as it is now.</li>
+          <li>Search for a name, a registration, a contract number or a value, and narrow the list by who made the change, the area, the kind of record, what happened and when.</li>
+          <li>A job in Day View has a <span class="ui">History</span> section, and the windows for a client, a quote, a contract, an invoice, a crew member, an expense claim and the other records have a History list at the foot, each showing that one record's latest changes.</li>
+          <li>A change usually appears within a minute of being saved. The list refreshes itself every half a minute while it is open.</li>
+          <li>Pay rates, passwords, payment keys and signatures are never kept in the history. For those it records only that something was saved, when and by whom.</li>
+          <li>A change made by CrewBook itself (a timed reminder, a client accepting a quote) shows as "CrewBook (automatic)". One made in the iPhone app shows what changed, but as "Not known" for who.</li>
+        </ul>
+        <p><strong>Putting a change back.</strong> An administrator can undo a change from here. Open an entry and press <span class="ui">Put back</span>, or tick several entries and press <span class="ui">Put back the ticked ones</span>. <span class="ui">Put back everything shown</span> takes whatever the search and filters are showing, up to 200 changes at a time.</p>
+        <ul>
+          <li>You are first shown exactly what will happen: each field as it is now and as it will be. Nothing is changed until you press Put back.</li>
+          <li>A changed record goes back to what it was. A record that was added is deleted. A record that was deleted is created again, and whatever was booked against it is pointed at it again.</li>
+          <li>CrewBook stops and tells you if somebody has changed the same thing since, and asks you to tick a warning first if the record has been exported for your accounts, paid or issued, if the client has accepted the quote, or if that month's costings have been prepared. Putting a change back never alters anything outside CrewBook.</li>
+          <li>Logins, your company's subscription, company settings, passwords, payment keys and pay rates are never put back from here. Each is changed on its own page. A change written by an online payment is not put back either.</li>
+          <li>If a put back is interrupted, what it had already done stays done and the rest is left alone. Preview what is left to finish it. If somebody else is part way through putting back one of the same changes, you are asked to wait until theirs has finished.</li>
+          <li>A put back is itself recorded in the history, with your name, and the entry you reversed then says who put it back and when.</li>
+        </ul>
+        <div class="callout"><strong>Good to know</strong>Only your company's administrators can see the history or put a change back, and it only ever holds your own company's records.</div>
       </section>
       <section id="troubleshooting" aria-labelledby="troubleshooting-h">
         <h2 id="troubleshooting-h">Troubleshooting index<a class="anchor-link" href="#troubleshooting" aria-label="Link to this section">#</a></h2>
@@ -1293,7 +1556,7 @@
           <li><a href="#ts-qci-double-bill">"⚠ N ticked days are already invoiced on #…"</a></li>
           <li><a href="#ts-qci-split-balance">A client's balance looks split across two accounts</a></li>
         </ul>
-        <h3>Integrations: WhatsApp, email, SharePoint</h3>
+        <h3>Integrations: WhatsApp and email</h3>
         <ul>
           <li><a href="#ts-int-no-creds">"No Twilio credentials are configured…" on a test send</a></li>
           <li><a href="#ts-int-template-missing">"WhatsApp is connected but the message template SID is missing."</a></li>
@@ -1302,9 +1565,9 @@
         </ul>
         <h3>Backups and restore</h3>
         <ul>
-          <li><a href="#ts-bk-not-set-up">"Backups aren't set up yet"</a></li>
-          <li><a href="#ts-bk-refused">"Backup stopped before writing anything: some of your data could not be read."</a></li>
-          <li><a href="#ts-bk-list-empty">"No backups found yet" even after backing up</a></li>
+          <li><a href="#ts-bk-not-set-up">"Backups aren't set up yet."</a></li>
+          <li><a href="#ts-bk-refused">"Your backup did not finish, because some of your data could not be read just now."</a></li>
+          <li><a href="#ts-bk-list-empty">The list doesn't show a backup a colleague made</a></li>
         </ul>
         <h3>Message delivery</h3>
         <ul>
@@ -1318,7 +1581,7 @@
           <li><a href="#faq-page-missing">A page my colleague has is missing from my menu</a></li>
           <li><a href="#faq-rained-off">A job's been rained off — cancel, move or delete?</a></li>
           <li><a href="#faq-whatsapp-number">Whose number do WhatsApp briefs come from?</a></li>
-          <li><a href="#faq-fleet-training">I've heard about Fleet, Training and Personnel pages — where are they?</a></li>
+          <li><a href="#faq-fleet-training">Where are the Fleet, Training and Personnel pages?</a></li>
           <li><a href="#faq-data-out">Can I get my data out?</a></li>
           <li><a href="#faq-crewqci-guide">Where's the detail on leads, quotes, invoicing and credit control?</a></li>
         </ul>
@@ -1348,12 +1611,12 @@
             <div class="ts-body"><p>Your company's own WhatsApp business number, via your own Twilio account — so replies come to you, not to CrewBook. The one-off setup takes about 20 minutes: see <a href="#integrations">integrations</a>.</p></div>
           </details>
           <details class="ts-item" id="faq-fleet-training">
-            <summary>I've heard about Fleet, Training and Personnel pages — where are they?</summary>
-            <div class="ts-body"><p>They're built but not yet released — they don't appear in anyone's navigation in the current version, whatever their tier. They'll show up as page chips in Users &amp; Access when they launch.</p></div>
+            <summary>Where are the Fleet, Training and Personnel pages?</summary>
+            <div class="ts-body"><p>They are in the menu under <span class="ui">Staff records</span> and <span class="ui">Assets</span>. They hold personal details, so only the two administrator tiers see them to begin with; turn a page on for anyone else with its chip in Users &amp; Access. <a href="#staff-records">Personnel, Training, Fleet, Equipment and Compliance</a> explains each one.</p></div>
           </details>
           <details class="ts-item" id="faq-data-out">
             <summary>Can I get my data out?</summary>
-            <div class="ts-body"><p>Yes. Wages, holidays, petty cash, costings and invoices all export to spreadsheets; the QCI area exports Sage-ready CSVs; and nightly Google Drive backups (switched on in the setup wizard or Settings) export the whole database — restorable from the <a href="#backup">Backup page</a>.</p></div>
+            <div class="ts-body"><p>Yes. Wages, holidays, petty cash, costings and invoices all export to spreadsheets; the QCI area exports Sage-ready CSVs; and <a href="#backup">backups to your own Google Drive</a> copy your records, photos and documents, and can be restored from the Backups page.</p></div>
           </details>
           <details class="ts-item" id="faq-crewqci-guide">
             <summary>Where's the detail on leads, quotes, invoicing and credit control?</summary>
