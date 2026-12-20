@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-20T01:01:26Z",
+ "attempted_at": "2026-12-20T03:36:55Z",
  "banners": [],
- "checked_at": "2026-12-20T01:01:26Z",
+ "checked_at": "2026-12-20T03:36:55Z",
  "counts": {
-  "major": 1,
+  "major": 2,
   "minor": 4,
-  "ok": 71,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-20T01:03:17Z",
+   "svc": "chatgpt",
+   "title": "Elevated errors and latency across several APIs"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-08T13:08:26Z",
    "svc": "creditsafe",
    "title": "Affected: UK & Ireland (www.creditsafeuk.com, creditsafe.ie)"
-  },
-  {
-   "ended": "2026-12-08T11:05:02Z",
-   "level": "major",
-   "started": "2026-12-08T10:35:46Z",
-   "svc": "netlify",
-   "title": "Analytics and Billing Usage Metrics Delayed or Unavailable"
   }
  ],
  "services": {
@@ -504,10 +504,18 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We’ve implemented a mitigation, and error rates and latency have improved across the affected APIs. We’re continuing to monitor to confirm that the improvement holds.",
+     "started": "2026-12-20T01:03:17Z",
+     "title": "Elevated errors and latency across several APIs",
+     "url": "https://status.openai.com"
+    }
+   ],
+   "level": "major",
    "name": "ChatGPT (OpenAI)",
    "notes": [],
+   "since": "2026-12-20T01:03:17Z",
    "source": "official"
   },
   "claude": {
@@ -1198,14 +1206,14 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 7760,
-   "m90": 9227,
-   "n30": 18,
-   "n90": 20
+   "m30": 7913,
+   "m90": 9380,
+   "n30": 19,
+   "n90": 21
   },
   "claude": {
-   "m30": 10644,
-   "m90": 14219,
+   "m30": 10800,
+   "m90": 14375,
    "n30": 8,
    "n90": 10
   },
@@ -1276,7 +1284,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 41146,
+   "m30": 40991,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1342,8 +1350,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 38825,
-   "m90": 43844,
+   "m30": 38824,
+   "m90": 43999,
    "n30": 2,
    "n90": 2
   },
@@ -1360,8 +1368,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 14408,
-   "m90": 14408,
+   "m30": 14564,
+   "m90": 14564,
    "n30": 1,
    "n90": 1
   },
@@ -1372,8 +1380,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 4164,
-   "m90": 4497,
+   "m30": 4319,
+   "m90": 4652,
    "n30": 5,
    "n90": 6
   },
@@ -1403,12 +1411,12 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 43613,
+   "m90": 43769,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 9277,
+   "m30": 9121,
    "m90": 20267,
    "n30": 3,
    "n90": 3

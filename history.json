@@ -1091,6 +1091,13 @@
    "started": "2026-12-19T17:55:43Z",
    "svc": "claude",
    "title": "Some users unable to sign in with Apple on the Claude iOS app"
+  },
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-20T01:03:17Z",
+   "svc": "chatgpt",
+   "title": "Elevated errors and latency across several APIs"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
