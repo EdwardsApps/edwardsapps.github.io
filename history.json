@@ -1098,6 +1098,13 @@
    "started": "2026-12-20T01:03:17Z",
    "svc": "chatgpt",
    "title": "Elevated errors and latency across several APIs"
+  },
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-20T20:19:12Z",
+   "svc": "vercel",
+   "title": "Elevated CDN request and function errors"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
