@@ -1100,7 +1100,7 @@
    "title": "Elevated errors and latency across several APIs"
   },
   {
-   "ended": "",
+   "ended": "2026-12-20T23:30:08Z",
    "level": "major",
    "started": "2026-12-20T20:19:12Z",
    "svc": "vercel",

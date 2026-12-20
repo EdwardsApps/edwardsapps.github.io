@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-20T23:20:00Z",
+ "attempted_at": "2026-12-21T01:14:40Z",
  "banners": [],
- "checked_at": "2026-12-20T23:20:00Z",
+ "checked_at": "2026-12-21T01:14:40Z",
  "counts": {
-  "major": 2,
+  "major": 1,
   "minor": 4,
-  "ok": 70,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-20T23:30:08Z",
    "level": "major",
    "started": "2026-12-20T20:19:12Z",
    "svc": "vercel",
@@ -975,18 +975,10 @@
    "source": "official"
   },
   "vercel": {
-   "items": [
-    {
-     "detail": "CDN and function requests were experiencing elevated error rates from 19:40 to 20:01 UTC. Some users may have seen intermittent errors during this period. The error rates have recovered now, and we are monitoring the situation. We will…",
-     "started": "2026-12-20T20:19:12Z",
-     "title": "Elevated CDN request and function errors",
-     "url": "https://stspg.io/hpyv3rdptmv5"
-    }
-   ],
-   "level": "major",
+   "items": [],
+   "level": "ok",
    "name": "Vercel",
    "notes": [],
-   "since": "2026-12-20T20:19:12Z",
    "source": "official"
   },
   "whatsapp": {
@@ -1212,8 +1204,8 @@
    "n90": 21
   },
   "claude": {
-   "m30": 11983,
-   "m90": 15558,
+   "m30": 12097,
+   "m90": 15672,
    "n30": 8,
    "n90": 10
   },
@@ -1284,7 +1276,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 39808,
+   "m30": 39693,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1350,8 +1342,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 39356,
-   "m90": 45182,
+   "m30": 39471,
+   "m90": 45297,
    "n30": 1,
    "n90": 2
   },
@@ -1368,8 +1360,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 15747,
-   "m90": 15747,
+   "m30": 15862,
+   "m90": 15862,
    "n30": 1,
    "n90": 1
   },
@@ -1380,8 +1372,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 5502,
-   "m90": 5835,
+   "m30": 5617,
+   "m90": 5950,
    "n30": 5,
    "n90": 6
   },
@@ -1398,8 +1390,8 @@
    "n90": 1
   },
   "vercel": {
-   "m30": 319,
-   "m90": 509,
+   "m30": 329,
+   "m90": 519,
    "n30": 2,
    "n90": 3
   },
@@ -1411,12 +1403,12 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 44952,
+   "m90": 45067,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 7938,
+   "m30": 7824,
    "m90": 20267,
    "n30": 3,
    "n90": 3
