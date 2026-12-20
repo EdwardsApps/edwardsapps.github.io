@@ -159,7 +159,7 @@
           <strong>Admin &amp; integrations</strong>
           <ul>
             <li><a href="#settings">Settings</a></li>
-            <li><a href="#integrations">WhatsApp, SharePoint &amp; email</a></li>
+            <li><a href="#integrations">WhatsApp &amp; email</a></li>
             <li><a href="#backup">Backups</a></li>
             <li><a href="#message-delivery">Message delivery</a></li>
             <li><a href="#data-explorer">Data explorer</a></li>
@@ -231,14 +231,13 @@
         <p>Every login belongs to exactly one company. The <em>first</em> person from your firm creates it — everyone else joins by an administrator's invite and should <strong>never</strong> create a company of their own (that gives them a separate, empty workspace). Creating the company starts the whole team's 14-day free trial, no card needed, and makes you the Owner with Super Admin access.</p>
 
         <h3 id="setup-wizard">The setup wizard<a class="anchor-link" href="#setup-wizard" aria-label="Link to this section">#</a></h3>
-        <p>After creating the company, a six-step wizard configures it. Progress saves on every <span class="ui">Next</span>, so you can stop and come back — and you can re-run it any time from <span class="path">Admin → Re-run Setup</span>.</p>
+        <p>After creating the company, a five-step wizard configures it. Progress saves on every <span class="ui">Next</span>, so you can stop and come back — and you can re-run it any time from <span class="path">Admin → Re-run Setup</span>.</p>
         <ol class="step-list">
           <li><strong>Company Details</strong> — company name (required), logo, contact details and address.</li>
           <li><strong>Job Types</strong> — the pick-lists offered when creating jobs. It starts with Groundworks, Tarmac, Concrete, Drainage, Roofing and Fencing plus categories (Preparation, Main Works, Finishing, Remedial, Survey); add your own with Enter, remove with the ×. Editable later in Settings.</li>
-          <li><strong>SharePoint</strong> — optional: "CrewBook can file the sales documents it produces onto your site, and can keep your nightly backup there". Choose <span class="ui">Yes, we use SharePoint / Microsoft 365</span> and enter your SharePoint site name (the word or two CrewBook matches to find your site), or <span class="ui">No, we don't use SharePoint</span> ("Keep documents and backups in CrewBook or on Google Drive instead"). You must pick one; you can change it later.</li>
           <li><strong>Add Workers</strong> — your first team members (name and phone). The rest can be added later on the Workers page.</li>
           <li><strong>Notifications</strong> — who gets emailed about what: holiday approvals and reminders, weekly wages, new suppliers, new clients, photo uploads. Leave a field blank to disable that notification.</li>
-          <li><strong>Optional Features</strong> — <span class="ui">WhatsApp job briefs</span> (needs a one-off setup from <span class="path">Admin → Integrations</span> afterwards, about 20 minutes) and <span class="ui">Daily Google Drive backups</span> (nightly export of the whole database — works as soon as it's on).</li>
+          <li><strong>Optional Features</strong> — <span class="ui">WhatsApp job briefs</span> (needs a one-off setup from <span class="path">Admin → Integrations</span> afterwards, about 20 minutes) and <span class="ui">Backups to your own Google Drive</span> (a full copy of your records, photos and documents; connect your Google account afterwards under <span class="path">Admin → Integrations</span> and it looks after itself from then on, as <a href="#backup">Backups and restore</a> explains).</li>
         </ol>
         <p>You can <span class="ui">Skip setup</span> at any step and finish later in Settings — the app works either way.</p>
         <p>Finishing the wizard, or skipping it, opens <span class="ui">Today</span>. While your company is new, its administrators see a <span class="ui">Getting started</span> list there with the first four things to do: add your crew, book your first job, put the crew and materials on it, and invite your office and site staff. Each one is ticked by itself as soon as it is done, and the next has a button that takes you straight to the right place. <span class="ui">Hide this</span> puts the list away; it also goes by itself once the company is in use.</p>
@@ -748,7 +747,7 @@
         <p><span class="ui">Crew documents</span>, among a job's actions on Day View, puts the cards of everyone working that job that day into one file to send to the client. Tick the kinds of card wanted (they are the columns of your Training page) and press <span class="ui">Make the pack</span>. For each person CrewBook takes the card for their ticket that is in date and lasts longest, front and back if both were scanned, shows you who is missing what, and gives you a ZIP file to download and attach to an email. A card that has run out still goes in, marked in red, so you can see it before the client does. Administrators and office staff have the button, and so does anybody given the Training or Personnel page; site staff do not. A login without the Personnel page can pack training cards only, never a passport or any other personal document.</p>
         <p>Somebody who has left is <strong>archived</strong>, not deleted: they drop off the active lists and nobody is chased about their tickets, but their record is kept and they can be put back. The same goes for a vehicle that is sold or a machine that is scrapped. Each register has a search box and a switch between what is on the books and what is archived, and a <span class="ui">CSV</span> button that downloads the list on screen as a spreadsheet, for an audit or an insurer.</p>
         <p>These pages hold personal details, so only the two administrator tiers see them to begin with. Turn a page on for anybody else in Settings → Users and access. Somebody given Training but not Personnel can see the training cards and nothing else about a person.</p>
-        <div class="callout"><strong>Good to know</strong>Scans are kept privately. A photograph or a PDF of up to 5 MB can be stored; it can only be opened from inside CrewBook by a login allowed that page, and only an administrator can remove one. Deleting a person deletes their tickets and scans with them, so somebody with anything on file can only be deleted by an administrator; anybody else can mark them as no longer active instead, which loses nothing. The scans themselves are not part of your Google Drive backup, which holds the list of what is on file.</div>
+        <div class="callout"><strong>Good to know</strong>Scans are kept privately. A photograph or a PDF of up to 5 MB can be stored; it can only be opened from inside CrewBook by a login allowed that page, and only an administrator can remove one. Deleting a person deletes their tickets and scans with them, so somebody with anything on file can only be deleted by an administrator; anybody else can mark them as no longer active instead, which loses nothing. The scans are copied into your own <a href="#backup">Google Drive backup</a> along with the list of what is on file.</div>
         <p>CrewBook can email a list of what is overdue or about to fall due. An administrator sets it up with <span class="ui">Reminder email</span> at the top of the Compliance page: who gets it (vehicles can go to different people from training and documents), how many days ahead it warns, and whether it goes once a week on a day you choose or every morning. <span class="ui">Preview</span> shows what today's email would say without sending anything, and <span class="ui">Send now</span> sends it straight away. With nobody on the lists, or with it switched off, no email is sent.</p>
       </section>
 
@@ -1311,7 +1310,7 @@
         <p>The <span class="ui">Admin</span> button (top right) opens the settings page — "System settings, backups and admin tools". Changes save automatically as you leave each field; there's no Save button. The cards, top to bottom:</p>
         <ul>
           <li><strong>Quick links</strong> — Backup &amp; Restore, the in-app User Guide, <span class="ui">Re-run Setup</span> (walk the setup wizard again), Data Explorer (Super Admins only) and Your account. <span class="step-detail"><a href="#costings">Costings</a> is not among them any more — it is a tile on the QCI Overview.</span></li>
-          <li><strong>Integrations</strong> — WhatsApp, email, SharePoint and the backup destination: covered in the <a href="#integrations">next chapter</a>.</li>
+          <li><strong>Integrations</strong> — WhatsApp, email and where your backups go: covered in the <a href="#integrations">next chapter</a>.</li>
           <li><strong>Users &amp; Access</strong> — invites, tiers, page chips and linked workers: covered under <a href="#team-access">your team</a>.</li>
           <li><strong>Recipients</strong> — who gets emailed about credit limit requests, new client requests and approvals, plus the <span class="ui">Expense approver email</span> and <span class="ui">Expense payer email</span>. An empty list means "saved but not emailed", so fill these in early.</li>
           <li><strong>Lists &amp; Options</strong> — the dropdown lists used across the app: sectors, lead sources, payment terms, quote statuses, credit authorisers, job titles, plant/equipment types, the Dashboard tonnage suppliers and paver plant types, and the Day View heavy plant list. Type and press Enter to add; × to remove. Two free-standing fields at the foot of the same card drive the purchase side:
@@ -1327,7 +1326,7 @@
       </section>
 
       <section id="integrations" aria-labelledby="integrations-h">
-        <h2 id="integrations-h">Integrations: WhatsApp, email, SharePoint<a class="anchor-link" href="#integrations" aria-label="Link to this section">#</a></h2>
+        <h2 id="integrations-h">Integrations: WhatsApp and email<a class="anchor-link" href="#integrations" aria-label="Link to this section">#</a></h2>
 
         <h3 id="whatsapp-setup">WhatsApp job briefs (Twilio) — the one-off setup<a class="anchor-link" href="#whatsapp-setup" aria-label="Link to this section">#</a></h3>
         <p>Briefs go out from <em>your</em> company's own WhatsApp number via your own Twilio account, so replies come to you. The setup takes about 20 minutes plus WhatsApp's approval time:</p>
@@ -1342,9 +1341,6 @@
 
         <h3 id="email-integration">Email<a class="anchor-link" href="#email-integration" aria-label="Link to this section">#</a></h3>
         <p>No setup needed — notifications, wage summaries and sales documents are emailed automatically under your company name. If you'd rather sends came from your own mailbox, set the <span class="ui">Preferred connected mailbox</span> (Outlook or Gmail) and the <span class="ui">Sender name on emails</span>.</p>
-
-        <h3 id="sharepoint-integration">SharePoint<a class="anchor-link" href="#sharepoint-integration" aria-label="Link to this section">#</a></h3>
-        <p>Optional — "File the sales documents CrewBook produces onto your SharePoint site, and keep your nightly backup there." Enter your <span class="ui">SharePoint site name</span> (part of the site's name is enough; this is the field that makes the connection work) and turn on <span class="ui">Use SharePoint</span>. You may also need to connect your Microsoft account in Settings afterwards. <span class="step-detail">Filing documents and backups is all it does now. Looking a contract up when you book a job no longer goes near SharePoint — that reads <a href="#calendar-add-job">your own contract register</a>, so it works whether you use SharePoint or not.</span></p>
 
         <h3 id="integrations-fix">If something's not right<a class="anchor-link" href="#integrations-fix" aria-label="Link to this section">#</a></h3>
         <div class="ts-list">
@@ -1369,25 +1365,26 @@
 
       <section id="backup" aria-labelledby="backup-h">
         <h2 id="backup-h">Backups and restore<a class="anchor-link" href="#backup" aria-label="Link to this section">#</a></h2>
-        <p>Backups write a complete snapshot of every data table to <em>your own</em> Google Drive — under "CrewBook Backups / your company / date /", one file per table plus a manifest listing exactly what was taken. CrewBook can only see the backup files it creates, not the rest of your Drive, and your Twilio auth token is deliberately never written to a backup file (re-enter that one field after a restore).</p>
+        <p>Your records, photos and documents are backed up to <em>your own</em> Google Drive, never ours. Each backup goes into a "CrewBook Backups" folder, under your company's name (with a short code after it, so it can never be mixed up with another company's) and then the date. CrewBook can only see the backup files it creates, and nothing else in your Drive. Your Twilio auth token is deliberately never written to a backup, so that one field has to be entered again after a restore, and <a href="#accidents">accident reports</a> are left out because of the health details in them.</p>
         <ol class="step-list">
-          <li>One-off: under <span class="path">Admin → Integrations → Backups</span>, set <span class="ui">Where backups are written</span> to <span class="ui">My Google Drive</span> and click <span class="ui">Connect Google Drive</span>.</li>
-          <li>On the Backup page, click <span class="ui">Back Up Now</span> and wait for "Backup complete — N records across N tables saved to your Google Drive".</li>
-          <li>To restore, expand a snapshot and run the safe two-step flow: <span class="ui">Check what would be restored</span> first (a dry run reporting "N missing" or "✓ All present" per table, changing nothing), then <span class="ui">Restore N records</span>. <span class="step-detail">Restores only ever add back missing records — existing records are never overwritten.</span></li>
+          <li>Once only: under <span class="path">Admin → Integrations → Backups</span>, set <span class="ui">Where backups are written</span> to <span class="ui">My Google Drive</span> and click <span class="ui">Connect Google Drive</span>.</li>
+          <li>On the Backups page, press <span class="ui">Back up now</span> for the first one. <span class="step-detail">A backup holds everybody's pay, so it can only be run by the company's Owner, or by an administrator with Wage rates switched on.</span></li>
+          <li>To restore, press a backup in the list and check what is missing first (this changes nothing), then press <span class="ui">Restore</span>. <span class="step-detail">Only missing records are added back, linked up again as they were. Records already in CrewBook are never overwritten, and pressing Restore twice never adds anything twice. Logins are not restored: invite those people again.</span></li>
         </ol>
-        <div class="callout"><strong>Make it a routine</strong>A backup to your own Drive needs your own Google sign-in, so it can't run itself — the page shows when the last one ran, and a stale date is your cue. If any table can't be read, the backup deliberately writes nothing rather than leave a folder that looks complete but isn't.</div>
+        <div class="callout"><strong>After the first one it looks after itself</strong>When an administrator who has connected the Google account opens CrewBook, and the last good backup is more than a day old, a new one is made quietly in the background. It can't run overnight with nobody signed in, because the Drive is yours and CrewBook only has the use of it whilst you are there. If the last good backup is more than a few days old, Today says so and CrewBook emails your administrators (the email can be switched off under <span class="path">Admin → Integrations</span>).</div>
+        <p>The photos, videos, receipts, training cards, personal documents and attachments your records point at are copied as well, each one once, into a "Files" folder beside the dated folders. A big first copy is done in parts, and the Backups page says how far it has got. Every backup is checked in your Drive straight after it is written, and the list marks the newest one that passed.</p>
         <div class="ts-list">
           <details class="ts-item" id="ts-bk-not-set-up">
-            <summary>"Backups aren't set up yet"</summary>
-            <div class="ts-body"><p class="ts-cause">No backup destination has been chosen, or the Google account isn't connected.</p><p><span class="path">Admin → Integrations → Backups</span>: pick <span class="ui">My Google Drive</span> and click <span class="ui">Connect Google Drive</span>. If the sign-in popup won't open, allow pop-ups for CrewBook.</p></div>
+            <summary>"Backups aren't set up yet."</summary>
+            <div class="ts-body"><p class="ts-cause">Nobody has chosen where the backups go, or the Google account isn't connected.</p><p><span class="path">Admin → Integrations → Backups</span>: pick <span class="ui">My Google Drive</span> and click <span class="ui">Connect Google Drive</span>. If the sign-in window won't open, allow pop-ups for CrewBook.</p></div>
           </details>
           <details class="ts-item" id="ts-bk-refused">
-            <summary>"Backup stopped before writing anything: some of your data could not be read."</summary>
-            <div class="ts-body"><p class="ts-cause">One or more tables failed to download, so no partial backup was written — deliberately.</p><p>Try again; if it persists, email Peter. Nothing misleading was saved to Drive.</p></div>
+            <summary>"Your backup did not finish, because some of your data could not be read just now."</summary>
+            <div class="ts-body"><p class="ts-cause">One or more tables could not be read, so the backup has been marked as unfinished rather than passed off as complete.</p><p>Nothing in CrewBook has changed, and an earlier backup made the same day is still there in full. Try again in a few minutes; if it keeps happening, email Peter.</p></div>
           </details>
           <details class="ts-item" id="ts-bk-list-empty">
-            <summary>"No backups found yet" even after backing up</summary>
-            <div class="ts-body"><p class="ts-cause">The on-page snapshot list shows operator-managed snapshots; your own manual backup went to your Google Drive.</p><p>Check Drive under "CrewBook Backups / your company /" — the files are there. For a restore from the on-page list, ask the operator.</p></div>
+            <summary>The list doesn't show a backup a colleague made</summary>
+            <div class="ts-body"><p class="ts-cause">The list shows the backups in the Google account you connected yourself.</p><p>A backup your colleague made went into their Drive, under "CrewBook Backups", and shows on the Backups page when they are signed in.</p></div>
           </details>
         </div>
       </section>
@@ -1559,7 +1556,7 @@
           <li><a href="#ts-qci-double-bill">"⚠ N ticked days are already invoiced on #…"</a></li>
           <li><a href="#ts-qci-split-balance">A client's balance looks split across two accounts</a></li>
         </ul>
-        <h3>Integrations: WhatsApp, email, SharePoint</h3>
+        <h3>Integrations: WhatsApp and email</h3>
         <ul>
           <li><a href="#ts-int-no-creds">"No Twilio credentials are configured…" on a test send</a></li>
           <li><a href="#ts-int-template-missing">"WhatsApp is connected but the message template SID is missing."</a></li>
@@ -1568,9 +1565,9 @@
         </ul>
         <h3>Backups and restore</h3>
         <ul>
-          <li><a href="#ts-bk-not-set-up">"Backups aren't set up yet"</a></li>
-          <li><a href="#ts-bk-refused">"Backup stopped before writing anything: some of your data could not be read."</a></li>
-          <li><a href="#ts-bk-list-empty">"No backups found yet" even after backing up</a></li>
+          <li><a href="#ts-bk-not-set-up">"Backups aren't set up yet."</a></li>
+          <li><a href="#ts-bk-refused">"Your backup did not finish, because some of your data could not be read just now."</a></li>
+          <li><a href="#ts-bk-list-empty">The list doesn't show a backup a colleague made</a></li>
         </ul>
         <h3>Message delivery</h3>
         <ul>
@@ -1619,7 +1616,7 @@
           </details>
           <details class="ts-item" id="faq-data-out">
             <summary>Can I get my data out?</summary>
-            <div class="ts-body"><p>Yes. Wages, holidays, petty cash, costings and invoices all export to spreadsheets; the QCI area exports Sage-ready CSVs; and nightly Google Drive backups (switched on in the setup wizard or Settings) export the whole database — restorable from the <a href="#backup">Backup page</a>.</p></div>
+            <div class="ts-body"><p>Yes. Wages, holidays, petty cash, costings and invoices all export to spreadsheets; the QCI area exports Sage-ready CSVs; and <a href="#backup">backups to your own Google Drive</a> copy your records, photos and documents, and can be restored from the Backups page.</p></div>
           </details>
           <details class="ts-item" id="faq-crewqci-guide">
             <summary>Where's the detail on leads, quotes, invoicing and credit control?</summary>
