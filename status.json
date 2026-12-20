@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-20T03:36:55Z",
+ "attempted_at": "2026-12-20T20:20:44Z",
  "banners": [],
- "checked_at": "2026-12-20T03:36:55Z",
+ "checked_at": "2026-12-20T20:20:44Z",
  "counts": {
-  "major": 2,
+  "major": 1,
   "minor": 4,
-  "ok": 70,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-20T03:47:10Z",
    "level": "major",
    "started": "2026-12-20T01:03:17Z",
    "svc": "chatgpt",
@@ -504,24 +504,16 @@
    "source": "official"
   },
   "chatgpt": {
-   "items": [
-    {
-     "detail": "We’ve implemented a mitigation, and error rates and latency have improved across the affected APIs. We’re continuing to monitor to confirm that the improvement holds.",
-     "started": "2026-12-20T01:03:17Z",
-     "title": "Elevated errors and latency across several APIs",
-     "url": "https://status.openai.com"
-    }
-   ],
-   "level": "major",
+   "items": [],
+   "level": "ok",
    "name": "ChatGPT (OpenAI)",
    "notes": [],
-   "since": "2026-12-20T01:03:17Z",
    "source": "official"
   },
   "claude": {
    "items": [
     {
-     "detail": "We are continuing to investigate an issue with Sign in with Apple on the Claude iOS app. Some sign-in attempts are still failing, and trying again often works. We will provide an update as soon as possible.",
+     "detail": "Some attempts to sign in with Apple in the Claude iOS app are still failing, and trying again often works. We are continuing to investigate. We will post an update when this changes.",
      "started": "2026-12-19T17:55:43Z",
      "title": "Some users unable to sign in with Apple on the Claude iOS app",
      "url": "https://stspg.io/l42xrw8rf59h"
@@ -539,7 +531,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -971,7 +963,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1194,9 +1186,9 @@
    "n90": 1
   },
   "box": {
-   "m30": 1472,
+   "m30": 1414,
    "m90": 1472,
-   "n30": 4,
+   "n30": 3,
    "n90": 4
   },
   "canva": {
@@ -1206,21 +1198,21 @@
    "n90": 2
   },
   "chatgpt": {
-   "m30": 7913,
-   "m90": 9380,
+   "m30": 7923,
+   "m90": 9390,
    "n30": 19,
    "n90": 21
   },
   "claude": {
-   "m30": 10800,
-   "m90": 14375,
+   "m30": 11804,
+   "m90": 15379,
    "n30": 8,
    "n90": 10
   },
   "cloudflare": {
-   "m30": 1691,
+   "m30": 1661,
    "m90": 1691,
-   "n30": 5,
+   "n30": 4,
    "n90": 5
   },
   "companies-house": {
@@ -1242,9 +1234,9 @@
    "n90": 3
   },
   "dropbox": {
-   "m30": 398,
+   "m30": 350,
    "m90": 571,
-   "n30": 5,
+   "n30": 4,
    "n90": 6
   },
   "epic": {
@@ -1266,9 +1258,9 @@
    "n90": 1
   },
   "godaddy": {
-   "m30": 412,
+   "m30": 390,
    "m90": 429,
-   "n30": 3,
+   "n30": 2,
    "n90": 4
   },
   "govnotify": {
@@ -1284,7 +1276,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 40991,
+   "m30": 39987,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1308,9 +1300,9 @@
    "n90": 3
   },
   "monzo": {
-   "m30": 20,
+   "m30": 0,
    "m90": 20,
-   "n30": 1,
+   "n30": 0,
    "n90": 1
   },
   "netlify": {
@@ -1350,9 +1342,9 @@
    "n90": 2
   },
   "sage": {
-   "m30": 38824,
-   "m90": 43999,
-   "n30": 2,
+   "m30": 39177,
+   "m90": 45003,
+   "n30": 1,
    "n90": 2
   },
   "shopify": {
@@ -1368,8 +1360,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 14564,
-   "m90": 14564,
+   "m30": 15568,
+   "m90": 15568,
    "n30": 1,
    "n90": 1
   },
@@ -1380,8 +1372,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 4319,
-   "m90": 4652,
+   "m30": 5323,
+   "m90": 5656,
    "n30": 5,
    "n90": 6
   },
@@ -1411,12 +1403,12 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 43769,
+   "m90": 44773,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 9121,
+   "m30": 8118,
    "m90": 20267,
    "n30": 3,
    "n90": 3
