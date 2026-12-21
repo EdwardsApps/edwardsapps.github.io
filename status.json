@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-21T01:56:21Z",
+ "attempted_at": "2026-12-21T16:37:23Z",
  "banners": [],
- "checked_at": "2026-12-21T01:56:21Z",
+ "checked_at": "2026-12-21T16:37:23Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 4,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-21T02:06:54Z",
    "level": "minor",
    "started": "2026-12-21T01:15:20Z",
    "svc": "canva",
@@ -497,18 +497,10 @@
    "source": "official"
   },
   "canva": {
-   "items": [
-    {
-     "detail": "Some users may have trouble saving designs. We're working urgently on a fix.",
-     "started": "2026-12-21T01:15:20Z",
-     "title": "Some users may have issues using Canva",
-     "url": "https://stspg.io/snzx7l3p7h0w"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Canva",
    "notes": [],
-   "since": "2026-12-21T01:15:20Z",
    "source": "official"
   },
   "chatgpt": {
@@ -521,7 +513,7 @@
   "claude": {
    "items": [
     {
-     "detail": "Some attempts to sign in with Apple in the Claude iOS app are still failing, and trying again often works. We are continuing to investigate. We will post an update when this changes.",
+     "detail": "Sign in with Apple on the Claude iOS app has returned to normal. We are continuing to monitor.",
      "started": "2026-12-19T17:55:43Z",
      "title": "Some users unable to sign in with Apple on the Claude iOS app",
      "url": "https://stspg.io/l42xrw8rf59h"
@@ -539,7 +531,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -823,12 +815,6 @@
   "sage": {
    "items": [
     {
-     "detail": "We are investigating an issue preventing Sage 500 customers in the USA from setting up test environments or upgrading their services. We appreciate your patience and we will let you know as this issue is resolved.",
-     "started": "2026-12-19T17:09:22Z",
-     "title": "Sage 500 - Partial Outage",
-     "url": "https://stspg.io/30g52chcczfm"
-    },
-    {
      "detail": "We have identified that a subset of customers globally are experiencing issues when using Business Intelligence Reporting. We are currently investigating.",
      "started": "2026-12-18T16:41:26Z",
      "title": "Sage Construction Management - Partial Outage",
@@ -888,12 +874,6 @@
      "detail": "We’re making progress with our third-party partner on an issue affecting Square Credit Card. Card purchases continue to process as normal. Sellers can now make payments against the Square Credit Card balance from an external bank account…",
      "started": "2026-12-10T22:50:31Z",
      "title": "Square Credit Card Disruption",
-     "url": "https://www.issquareup.com"
-    },
-    {
-     "detail": "Monday Dec 21 from 10:00 UTC to 10:30 UTC, Square for Franchises Dashboard will be unavailable due to a scheduled security update. Thank you for your patience during this time. Taking orders, processing payments, and Square KDS will be…",
-     "started": "2026-12-17T22:07:11Z",
-     "title": "Security Update to Square for Franchises Dashboard",
      "url": "https://www.issquareup.com"
     },
     {
@@ -971,7 +951,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1200,8 +1180,8 @@
    "n90": 4
   },
   "canva": {
-   "m30": 74,
-   "m90": 74,
+   "m30": 84,
+   "m90": 84,
    "n30": 3,
    "n90": 3
   },
@@ -1212,8 +1192,8 @@
    "n90": 21
   },
   "claude": {
-   "m30": 12139,
-   "m90": 15714,
+   "m30": 13020,
+   "m90": 16595,
    "n30": 8,
    "n90": 10
   },
@@ -1284,7 +1264,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 39651,
+   "m30": 38770,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1350,8 +1330,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 39512,
-   "m90": 45338,
+   "m30": 40394,
+   "m90": 46220,
    "n30": 1,
    "n90": 2
   },
@@ -1368,8 +1348,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 15903,
-   "m90": 15903,
+   "m30": 16784,
+   "m90": 16784,
    "n30": 1,
    "n90": 1
   },
@@ -1380,8 +1360,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 5658,
-   "m90": 5991,
+   "m30": 6540,
+   "m90": 6873,
    "n30": 5,
    "n90": 6
   },
@@ -1411,12 +1391,12 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 45108,
+   "m90": 45989,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 7782,
+   "m30": 6901,
    "m90": 20267,
    "n30": 3,
    "n90": 3
