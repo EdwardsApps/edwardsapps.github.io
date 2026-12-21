@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-21T01:14:40Z",
+ "attempted_at": "2026-12-21T01:56:21Z",
  "banners": [],
- "checked_at": "2026-12-21T01:14:40Z",
+ "checked_at": "2026-12-21T01:56:21Z",
  "counts": {
   "major": 1,
-  "minor": 4,
-  "ok": 71,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-21T01:15:20Z",
+   "svc": "canva",
+   "title": "Some users may have issues using Canva"
+  },
   {
    "ended": "2026-12-20T23:30:08Z",
    "level": "major",
@@ -421,13 +428,6 @@
    "started": "2026-12-08T19:23:43Z",
    "svc": "squarespace",
    "title": "Connectivity Issues"
-  },
-  {
-   "ended": "2026-12-08T19:08:10Z",
-   "level": "minor",
-   "started": "2026-12-08T18:00:12Z",
-   "svc": "dropbox",
-   "title": "Dropbox is not working as expected for some users"
   }
  ],
  "services": {
@@ -497,10 +497,18 @@
    "source": "official"
   },
   "canva": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Some users may have trouble saving designs. We're working urgently on a fix.",
+     "started": "2026-12-21T01:15:20Z",
+     "title": "Some users may have issues using Canva",
+     "url": "https://stspg.io/snzx7l3p7h0w"
+    }
+   ],
+   "level": "minor",
    "name": "Canva",
    "notes": [],
+   "since": "2026-12-21T01:15:20Z",
    "source": "official"
   },
   "chatgpt": {
@@ -1192,10 +1200,10 @@
    "n90": 4
   },
   "canva": {
-   "m30": 33,
-   "m90": 33,
-   "n30": 2,
-   "n90": 2
+   "m30": 74,
+   "m90": 74,
+   "n30": 3,
+   "n90": 3
   },
   "chatgpt": {
    "m30": 7923,
@@ -1204,8 +1212,8 @@
    "n90": 21
   },
   "claude": {
-   "m30": 12097,
-   "m90": 15672,
+   "m30": 12139,
+   "m90": 15714,
    "n30": 8,
    "n90": 10
   },
@@ -1276,7 +1284,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 39693,
+   "m30": 39651,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1342,8 +1350,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 39471,
-   "m90": 45297,
+   "m30": 39512,
+   "m90": 45338,
    "n30": 1,
    "n90": 2
   },
@@ -1360,8 +1368,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 15862,
-   "m90": 15862,
+   "m30": 15903,
+   "m90": 15903,
    "n30": 1,
    "n90": 1
   },
@@ -1372,8 +1380,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 5617,
-   "m90": 5950,
+   "m30": 5658,
+   "m90": 5991,
    "n30": 5,
    "n90": 6
   },
@@ -1403,12 +1411,12 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 45067,
+   "m90": 45108,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 7824,
+   "m30": 7782,
    "m90": 20267,
    "n30": 3,
    "n90": 3
