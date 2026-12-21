@@ -1086,7 +1086,7 @@
    "title": "Service Degradation Affecting Zoom Contact Center Chat Messages"
   },
   {
-   "ended": "",
+   "ended": "2026-12-21T16:47:43Z",
    "level": "minor",
    "started": "2026-12-19T17:55:43Z",
    "svc": "claude",

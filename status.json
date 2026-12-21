@@ -1,7 +1,7 @@
 {
- "attempted_at": "2026-12-21T16:37:23Z",
+ "attempted_at": "2026-12-22T11:46:56Z",
  "banners": [],
- "checked_at": "2026-12-21T16:37:23Z",
+ "checked_at": "2026-12-22T11:36:39Z",
  "counts": {
   "major": 1,
   "minor": 4,
@@ -31,7 +31,7 @@
    "title": "Elevated errors and latency across several APIs"
   },
   {
-   "ended": "",
+   "ended": "2026-12-21T16:47:43Z",
    "level": "minor",
    "started": "2026-12-19T17:55:43Z",
    "svc": "claude",
@@ -450,7 +450,8 @@
    "level": "ok",
    "name": "Asana",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "aws": {
    "items": [],
@@ -487,7 +488,8 @@
    "level": "ok",
    "name": "Box",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "calendly": {
    "items": [],
@@ -501,7 +503,8 @@
    "level": "ok",
    "name": "Canva",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "chatgpt": {
    "items": [],
@@ -511,27 +514,19 @@
    "source": "official"
   },
   "claude": {
-   "items": [
-    {
-     "detail": "Sign in with Apple on the Claude iOS app has returned to normal. We are continuing to monitor.",
-     "started": "2026-12-19T17:55:43Z",
-     "title": "Some users unable to sign in with Apple on the Claude iOS app",
-     "url": "https://stspg.io/l42xrw8rf59h"
-    }
-   ],
-   "level": "minor",
-   "link": "Apple",
+   "items": [],
+   "level": "ok",
    "name": "Claude (Anthropic)",
    "notes": [],
-   "since": "2026-12-19T17:55:43Z",
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "cloudflare": {
    "items": [],
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -554,7 +549,8 @@
    "level": "ok",
    "name": "Discord",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "dropbox": {
    "items": [],
@@ -575,7 +571,8 @@
    "level": "ok",
    "name": "Epic Games and Fortnite",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "facebook": {
    "items": [],
@@ -589,21 +586,24 @@
    "level": "ok",
    "name": "Figma",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "freeagent": {
    "items": [],
    "level": "ok",
    "name": "FreeAgent",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "github": {
    "items": [],
    "level": "ok",
    "name": "GitHub",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "gocardless": {
    "items": [],
@@ -617,7 +617,8 @@
    "level": "ok",
    "name": "GoDaddy",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "google-cloud": {
    "items": [],
@@ -638,14 +639,16 @@
    "level": "ok",
    "name": "GOV.UK Notify",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "govpay": {
    "items": [],
    "level": "ok",
    "name": "GOV.UK Pay",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "hmrc": {
    "items": [],
@@ -705,7 +708,8 @@
    "level": "ok",
    "name": "HubSpot",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "instagram": {
    "items": [],
@@ -719,7 +723,8 @@
    "level": "ok",
    "name": "LinkedIn",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "messenger": {
    "items": [],
@@ -740,14 +745,16 @@
    "level": "ok",
    "name": "monday.com",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "monzo": {
    "items": [],
    "level": "ok",
    "name": "Monzo",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "netflix": {
    "items": [],
@@ -761,7 +768,8 @@
    "level": "ok",
    "name": "Netlify",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "notion": {
    "items": [],
@@ -775,14 +783,16 @@
    "level": "ok",
    "name": "GOV.UK One Login",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "onepassword": {
    "items": [],
    "level": "ok",
    "name": "1Password",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "paypal": {
    "items": [],
@@ -803,23 +813,19 @@
    "level": "ok",
    "name": "QuickBooks",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "reddit": {
    "items": [],
    "level": "ok",
    "name": "Reddit",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "sage": {
    "items": [
-    {
-     "detail": "We have identified that a subset of customers globally are experiencing issues when using Business Intelligence Reporting. We are currently investigating.",
-     "started": "2026-12-18T16:41:26Z",
-     "title": "Sage Construction Management - Partial Outage",
-     "url": "https://stspg.io/mv31y9kncjll"
-    },
     {
      "detail": "We continue to investigate the issue related to customers in South Africa that use ABSA Bank. We have identified that customers in Spain using Spanish banks will experience issues again synchronizing transactions, onboarding and…",
      "started": "2026-12-15T11:31:22Z",
@@ -838,14 +844,16 @@
    "name": "Sage",
    "notes": [],
    "since": "2026-11-23T15:23:22Z",
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "shopify": {
    "items": [],
    "level": "ok",
    "name": "Shopify",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "slack": {
    "items": [],
@@ -866,7 +874,8 @@
    "level": "ok",
    "name": "Spotify",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "square": {
    "items": [
@@ -894,7 +903,8 @@
    "level": "ok",
    "name": "Squarespace",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "stripe": {
    "items": [],
@@ -930,7 +940,8 @@
    "level": "ok",
    "name": "Tide",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "tiktok": {
    "items": [],
@@ -944,30 +955,34 @@
    "level": "ok",
    "name": "Trello",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "twilio": {
    "items": [],
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "twitch": {
    "items": [],
    "level": "ok",
    "name": "Twitch",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "vercel": {
    "items": [],
    "level": "ok",
    "name": "Vercel",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "whatsapp": {
    "items": [],
@@ -979,7 +994,7 @@
   "wise": {
    "items": [
     {
-     "detail": "Transfers to Malaysian ringgit (MYR) over MYR 10,000 are temporarily paused. We’ll update this page as soon as transfers are back to normal.",
+     "detail": "Transfers to Malaysian ringgit (MYR) over MYR 10,000 continue to be temporarily paused, in line with the industry-wide temporary limit introduced by Malaysia’s payments network operator PayNet. We’ll update this page as soon as transfers…",
      "started": "2026-12-18T18:50:45Z",
      "title": "Temporary suspension of some MYR transfers",
      "url": "https://stspg.io/6k0tlljp9s3m"
@@ -995,14 +1010,16 @@
    "name": "Wise",
    "notes": [],
    "since": "2026-11-19T18:07:27Z",
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "wix": {
    "items": [],
    "level": "ok",
    "name": "Wix",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "x": {
    "items": [],
@@ -1012,8 +1029,15 @@
    "source": "probe"
   },
   "xbox": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "",
+     "started": "",
+     "title": "Affected: Account & profile",
+     "url": "https://support.xbox.com/en-GB/xbox-live-status"
+    }
+   ],
+   "level": "minor",
    "name": "Xbox",
    "notes": [],
    "source": "official"
@@ -1023,7 +1047,8 @@
    "level": "ok",
    "name": "Xero",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   },
   "youtube": {
    "items": [],
@@ -1037,7 +1062,8 @@
    "level": "ok",
    "name": "Zoom",
    "notes": [],
-   "source": "official"
+   "source": "official",
+   "stale": true
   }
  },
  "state": {
@@ -1045,41 +1071,77 @@
    "fails": 0
   },
   "apple": {},
-  "asana": {},
+  "asana": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "aws": {},
   "azure": {},
   "base44": {},
   "bbc-iplayer": {
    "fails": 0
   },
-  "box": {},
+  "box": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "calendly": {},
-  "canva": {},
+  "canva": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "chatgpt": {},
-  "claude": {},
+  "claude": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "cloudflare": {},
   "companies-house": {
    "fails": 0
   },
   "creditsafe": {},
-  "discord": {},
+  "discord": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "dropbox": {},
   "ebay": {
    "fails": 0
   },
-  "epic": {},
+  "epic": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "facebook": {
    "fails": 0
   },
-  "figma": {},
-  "freeagent": {},
-  "github": {},
+  "figma": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
+  "freeagent": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
+  "github": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "gocardless": {},
-  "godaddy": {},
+  "godaddy": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "google-cloud": {},
   "google-workspace": {},
-  "govnotify": {},
-  "govpay": {},
+  "govnotify": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
+  "govpay": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "hmrc": {},
   "hmrc-cis": {},
   "hmrc-ct": {},
@@ -1087,37 +1149,76 @@
   "hmrc-paye": {},
   "hmrc-sa": {},
   "hmrc-vat": {},
-  "hubspot": {},
+  "hubspot": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "instagram": {
    "fails": 0
   },
-  "linkedin": {},
+  "linkedin": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "messenger": {
    "fails": 0
   },
   "microsoft365": {},
-  "monday": {},
-  "monzo": {},
+  "monday": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
+  "monzo": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "netflix": {
    "fails": 0
   },
-  "netlify": {},
+  "netlify": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "notion": {},
-  "onelogin": {},
-  "onepassword": {},
+  "onelogin": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
+  "onepassword": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "paypal": {},
   "playstation": {},
-  "quickbooks": {},
-  "reddit": {},
-  "sage": {},
-  "shopify": {},
+  "quickbooks": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
+  "reddit": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
+  "sage": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
+  "shopify": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "slack": {},
   "snapchat": {
    "fails": 0
   },
-  "spotify": {},
+  "spotify": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "square": {},
-  "squarespace": {},
+  "squarespace": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "stripe": {
    "fails": 0
   },
@@ -1125,28 +1226,55 @@
   "telegram": {
    "fails": 0
   },
-  "tide": {},
+  "tide": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "tiktok": {
    "fails": 0
   },
-  "trello": {},
-  "twilio": {},
-  "twitch": {},
-  "vercel": {},
+  "trello": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
+  "twilio": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
+  "twitch": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
+  "vercel": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "whatsapp": {
    "fails": 0
   },
-  "wise": {},
-  "wix": {},
+  "wise": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
+  "wix": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "x": {
    "fails": 0
   },
   "xbox": {},
-  "xero": {},
+  "xero": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
   "youtube": {
    "fails": 0
   },
-  "zoom": {}
+  "zoom": {
+   "errors": 1,
+   "last_error": "HTTPError: HTTP Error 405: Not Allowed"
+  }
  },
  "stats": {
   "apple": {
@@ -1192,8 +1320,8 @@
    "n90": 21
   },
   "claude": {
-   "m30": 13020,
-   "m90": 16595,
+   "m30": 13031,
+   "m90": 16606,
    "n30": 8,
    "n90": 10
   },
@@ -1264,7 +1392,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 38770,
+   "m30": 37621,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1330,8 +1458,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 40394,
-   "m90": 46220,
+   "m30": 41543,
+   "m90": 47369,
    "n30": 1,
    "n90": 2
   },
@@ -1348,8 +1476,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 16784,
-   "m90": 16784,
+   "m30": 17934,
+   "m90": 17934,
    "n30": 1,
    "n90": 1
   },
@@ -1360,8 +1488,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 6540,
-   "m90": 6873,
+   "m30": 7689,
+   "m90": 8022,
    "n30": 5,
    "n90": 6
   },
@@ -1391,12 +1519,12 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 45989,
+   "m90": 47139,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 6901,
+   "m30": 5751,
    "m90": 20267,
    "n30": 3,
    "n90": 3
@@ -1409,6 +1537,6 @@
   }
  },
  "tracking_since": "2026-11-17T20:55:16Z",
- "trouble": false,
+ "trouble": true,
  "version": 1
 }
