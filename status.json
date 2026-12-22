@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-22T16:26:45Z",
+ "attempted_at": "2026-12-22T16:37:22Z",
  "banners": [],
- "checked_at": "2026-12-22T16:26:45Z",
+ "checked_at": "2026-12-22T16:37:22Z",
  "counts": {
-  "major": 1,
+  "major": 2,
   "minor": 5,
-  "ok": 70,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-22T16:30:56Z",
+   "svc": "github",
+   "title": "Missing Code Scanning/Quality runs on some PRs"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-09T00:37:00Z",
    "svc": "apple",
    "title": "App Store, Apple Music, Apple TV and iTunes Store: outage"
-  },
-  {
-   "ended": "2026-12-09T06:14:58Z",
-   "level": "minor",
-   "started": "2026-12-09T00:37:00Z",
-   "svc": "apple",
-   "title": "App Store, Apple Music, Apple TV, Podcasts and 1 more: outage"
   }
  ],
  "services": {
@@ -590,10 +590,18 @@
    "source": "official"
   },
   "github": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "The degradation has been mitigated. We are monitoring to ensure stability.",
+     "started": "2026-12-22T16:30:56Z",
+     "title": "Missing Code Scanning/Quality runs on some PRs",
+     "url": "https://stspg.io/zcn5640kpqlf"
+    }
+   ],
+   "level": "major",
    "name": "GitHub",
    "notes": [],
+   "since": "2026-12-22T16:30:56Z",
    "source": "official"
   },
   "gocardless": {
@@ -1235,10 +1243,10 @@
    "n90": 3
   },
   "github": {
-   "m30": 1313,
-   "m90": 1474,
-   "n30": 18,
-   "n90": 21
+   "m30": 1319,
+   "m90": 1480,
+   "n30": 19,
+   "n90": 22
   },
   "gocardless": {
    "m30": 196,
@@ -1265,7 +1273,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 37341,
+   "m30": 37330,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1301,8 +1309,8 @@
    "n90": 2
   },
   "notion": {
-   "m30": 1865,
-   "m90": 2209,
+   "m30": 1875,
+   "m90": 2219,
    "n30": 4,
    "n90": 5
   },
@@ -1331,8 +1339,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 41823,
-   "m90": 47649,
+   "m30": 41834,
+   "m90": 47660,
    "n30": 1,
    "n90": 2
   },
@@ -1349,8 +1357,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 18214,
-   "m90": 18214,
+   "m30": 18224,
+   "m90": 18224,
    "n30": 1,
    "n90": 1
   },
@@ -1361,8 +1369,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 7969,
-   "m90": 8302,
+   "m30": 7979,
+   "m90": 8312,
    "n30": 5,
    "n90": 6
   },
@@ -1392,18 +1400,18 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 47419,
+   "m90": 47429,
    "n30": 1,
    "n90": 1
   },
   "xbox": {
-   "m30": 269,
-   "m90": 269,
+   "m30": 279,
+   "m90": 279,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 5472,
+   "m30": 5461,
    "m90": 20267,
    "n30": 3,
    "n90": 3
