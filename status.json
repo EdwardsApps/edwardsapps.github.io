@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-22T22:19:00Z",
+ "attempted_at": "2026-12-23T00:23:05Z",
  "banners": [],
- "checked_at": "2026-12-22T22:19:00Z",
+ "checked_at": "2026-12-23T00:23:05Z",
  "counts": {
   "major": 1,
-  "minor": 4,
-  "ok": 71,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-22T22:25:47Z",
+   "svc": "dropbox",
+   "title": "We are currently experiencing issues with OneDrive connections"
+  },
   {
    "ended": "2026-12-22T16:47:40Z",
    "level": "major",
@@ -421,13 +428,6 @@
    "started": "2026-12-09T01:17:10Z",
    "svc": "claude",
    "title": "Some users unable to make purchases in the Claude iOS app"
-  },
-  {
-   "ended": "2026-12-09T02:09:01Z",
-   "level": "minor",
-   "started": "2026-12-09T00:37:00Z",
-   "svc": "apple",
-   "title": "App Store, Apple Music, Apple TV and iTunes Store: outage"
   }
  ],
  "services": {
@@ -548,10 +548,18 @@
    "source": "official"
   },
   "dropbox": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "",
+     "started": "",
+     "title": "Affected: API",
+     "url": "https://status.dropbox.com"
+    }
+   ],
+   "level": "minor",
    "name": "Dropbox",
    "notes": [],
+   "since": "2026-12-22T22:25:47Z",
    "source": "official"
   },
   "ebay": {
@@ -1167,9 +1175,9 @@
    "n90": 4
   },
   "canva": {
-   "m30": 84,
+   "m30": 67,
    "m90": 84,
-   "n30": 3,
+   "n30": 2,
    "n90": 3
   },
   "chatgpt": {
@@ -1209,10 +1217,10 @@
    "n90": 3
   },
   "dropbox": {
-   "m30": 350,
-   "m90": 571,
-   "n30": 4,
-   "n90": 6
+   "m30": 467,
+   "m90": 688,
+   "n30": 5,
+   "n90": 7
   },
   "epic": {
    "m30": 1091,
@@ -1251,7 +1259,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 36989,
+   "m30": 36864,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1287,8 +1295,8 @@
    "n90": 2
   },
   "notion": {
-   "m30": 2217,
-   "m90": 2561,
+   "m30": 2341,
+   "m90": 2685,
    "n30": 4,
    "n90": 5
   },
@@ -1317,8 +1325,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 42175,
-   "m90": 48001,
+   "m30": 42299,
+   "m90": 48125,
    "n30": 1,
    "n90": 2
   },
@@ -1335,8 +1343,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 18566,
-   "m90": 18566,
+   "m30": 18690,
+   "m90": 18690,
    "n30": 1,
    "n90": 1
   },
@@ -1347,8 +1355,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 8321,
-   "m90": 8654,
+   "m30": 8445,
+   "m90": 8778,
    "n30": 5,
    "n90": 6
   },
@@ -1378,7 +1386,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 47771,
+   "m90": 47895,
    "n30": 1,
    "n90": 1
   },
@@ -1389,7 +1397,7 @@
    "n90": 1
   },
   "xero": {
-   "m30": 5119,
+   "m30": 4995,
    "m90": 20267,
    "n30": 3,
    "n90": 3
