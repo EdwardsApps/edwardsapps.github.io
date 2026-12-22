@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-22T14:43:19Z",
+ "attempted_at": "2026-12-22T16:26:45Z",
  "banners": [],
- "checked_at": "2026-12-22T14:43:19Z",
+ "checked_at": "2026-12-22T16:26:45Z",
  "counts": {
   "major": 1,
-  "minor": 4,
-  "ok": 71,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-22T14:45:28Z",
+   "svc": "notion",
+   "title": "Confluence imports into Notion not working"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -421,13 +428,6 @@
    "started": "2026-12-09T00:37:00Z",
    "svc": "apple",
    "title": "App Store, Apple Music, Apple TV, Podcasts and 1 more: outage"
-  },
-  {
-   "ended": "2026-12-08T22:33:23Z",
-   "level": "minor",
-   "started": "2026-12-08T22:21:22Z",
-   "svc": "slack",
-   "title": "Hybrid Post-Quantum Encryption Updates"
   }
  ],
  "services": {
@@ -755,10 +755,18 @@
    "source": "official"
   },
   "notion": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We’re investigating an issue where Confluence imports into Notion may fail or not complete. Our team is working to identify the cause and restore imports as soon as possible.",
+     "started": "2026-12-22T14:45:28Z",
+     "title": "Confluence imports into Notion not working",
+     "url": "https://www.notion-status.com"
+    }
+   ],
+   "level": "minor",
    "name": "Notion",
    "notes": [],
+   "since": "2026-12-22T14:45:28Z",
    "source": "official"
   },
   "onelogin": {
@@ -1257,7 +1265,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 37444,
+   "m30": 37341,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1293,10 +1301,10 @@
    "n90": 2
   },
   "notion": {
-   "m30": 1764,
-   "m90": 2108,
-   "n30": 3,
-   "n90": 4
+   "m30": 1865,
+   "m90": 2209,
+   "n30": 4,
+   "n90": 5
   },
   "onelogin": {
    "m30": 229,
@@ -1323,8 +1331,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 41719,
-   "m90": 47545,
+   "m30": 41823,
+   "m90": 47649,
    "n30": 1,
    "n90": 2
   },
@@ -1341,8 +1349,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 18110,
-   "m90": 18110,
+   "m30": 18214,
+   "m90": 18214,
    "n30": 1,
    "n90": 1
   },
@@ -1353,8 +1361,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 7865,
-   "m90": 8198,
+   "m30": 7969,
+   "m90": 8302,
    "n30": 5,
    "n90": 6
   },
@@ -1384,18 +1392,18 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 47315,
+   "m90": 47419,
    "n30": 1,
    "n90": 1
   },
   "xbox": {
-   "m30": 165,
-   "m90": 165,
+   "m30": 269,
+   "m90": 269,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 5575,
+   "m30": 5472,
    "m90": 20267,
    "n30": 3,
    "n90": 3

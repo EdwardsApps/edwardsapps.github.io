@@ -1119,6 +1119,13 @@
    "started": "2026-12-22T11:57:31Z",
    "svc": "xbox",
    "title": "Affected: Account & profile"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-22T14:45:28Z",
+   "svc": "notion",
+   "title": "Confluence imports into Notion not working"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
