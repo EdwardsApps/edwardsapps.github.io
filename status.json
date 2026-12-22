@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-22T16:57:55Z",
+ "attempted_at": "2026-12-22T22:19:00Z",
  "banners": [],
- "checked_at": "2026-12-22T16:57:55Z",
+ "checked_at": "2026-12-22T22:19:00Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 4,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
@@ -24,7 +24,7 @@
    "title": "Confluence imports into Notion not working"
   },
   {
-   "ended": "",
+   "ended": "2026-12-22T17:08:16Z",
    "level": "minor",
    "started": "2026-12-22T11:57:31Z",
    "svc": "xbox",
@@ -864,12 +864,6 @@
   "square": {
    "items": [
     {
-     "detail": "We’re making progress with our third-party partner on an issue affecting Square Credit Card. Card purchases continue to process as normal. Sellers can now make payments against the Square Credit Card balance from an external bank account…",
-     "started": "2026-12-10T22:50:31Z",
-     "title": "Square Credit Card Disruption",
-     "url": "https://www.issquareup.com"
-    },
-    {
      "detail": "We're continuing to work on an issue where some Square Loyalty and Gift Card passes in Apple Wallet may show outdated points or gift card balances. Points and gift card balances remain accurate in Square and will be applied correctly at…",
      "started": "2026-12-10T00:52:31Z",
      "title": "Multiple Services Disruption",
@@ -944,7 +938,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "1 smaller notice on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1005,18 +999,10 @@
    "source": "probe"
   },
   "xbox": {
-   "items": [
-    {
-     "detail": "",
-     "started": "",
-     "title": "Affected: Account & profile",
-     "url": "https://support.xbox.com/en-GB/xbox-live-status"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Xbox",
    "notes": [],
-   "since": "2026-12-22T11:57:31Z",
    "source": "official"
   },
   "xero": {
@@ -1265,7 +1251,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 37310,
+   "m30": 36989,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1301,8 +1287,8 @@
    "n90": 2
   },
   "notion": {
-   "m30": 1896,
-   "m90": 2240,
+   "m30": 2217,
+   "m90": 2561,
    "n30": 4,
    "n90": 5
   },
@@ -1331,8 +1317,8 @@
    "n90": 2
   },
   "sage": {
-   "m30": 41854,
-   "m90": 47680,
+   "m30": 42175,
+   "m90": 48001,
    "n30": 1,
    "n90": 2
   },
@@ -1349,8 +1335,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 18245,
-   "m90": 18245,
+   "m30": 18566,
+   "m90": 18566,
    "n30": 1,
    "n90": 1
   },
@@ -1361,8 +1347,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 8000,
-   "m90": 8333,
+   "m30": 8321,
+   "m90": 8654,
    "n30": 5,
    "n90": 6
   },
@@ -1392,18 +1378,18 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 47450,
+   "m90": 47771,
    "n30": 1,
    "n90": 1
   },
   "xbox": {
-   "m30": 300,
-   "m90": 300,
+   "m30": 310,
+   "m90": 310,
    "n30": 1,
    "n90": 1
   },
   "xero": {
-   "m30": 5440,
+   "m30": 5119,
    "m90": 20267,
    "n30": 3,
    "n90": 3
