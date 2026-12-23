@@ -1121,7 +1121,7 @@
    "title": "Affected: Account & profile"
   },
   {
-   "ended": "",
+   "ended": "2026-12-23T15:52:56Z",
    "level": "minor",
    "started": "2026-12-22T14:45:28Z",
    "svc": "notion",

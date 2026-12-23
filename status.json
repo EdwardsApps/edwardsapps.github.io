@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-23T15:42:21Z",
+ "attempted_at": "2026-12-24T17:31:01Z",
  "banners": [],
- "checked_at": "2026-12-23T15:42:21Z",
+ "checked_at": "2026-12-24T17:31:01Z",
  "counts": {
   "major": 0,
-  "minor": 5,
-  "ok": 71,
+  "minor": 4,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
@@ -24,7 +24,7 @@
    "title": "Missing Code Scanning/Quality runs on some PRs"
   },
   {
-   "ended": "",
+   "ended": "2026-12-23T15:52:56Z",
    "level": "minor",
    "started": "2026-12-22T14:45:28Z",
    "svc": "notion",
@@ -360,60 +360,11 @@
    "title": "Disruption with some GitHub services"
   },
   {
-   "ended": "2026-12-10T12:32:32Z",
-   "level": "minor",
-   "started": "2026-12-10T11:41:58Z",
-   "svc": "monday",
-   "title": "Platform Issues"
-  },
-  {
-   "ended": "2026-12-10T15:27:02Z",
-   "level": "minor",
-   "started": "2026-12-10T10:40:41Z",
-   "svc": "zoom",
-   "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client"
-  },
-  {
-   "ended": "2026-12-10T10:49:53Z",
-   "level": "minor",
-   "started": "2026-12-10T09:32:04Z",
-   "svc": "chatgpt",
-   "title": "Elevated errors with ChatGPT web conversations, Dots chatrooms and ChatGPT Work"
-  },
-  {
-   "ended": "2026-12-10T06:33:22Z",
-   "level": "minor",
-   "started": "2026-12-10T06:23:06Z",
-   "svc": "companies-house",
-   "title": "Our checks can't reach it, so it may be down"
-  },
-  {
    "ended": "",
    "level": "minor",
    "started": "2026-12-10T00:52:31Z",
    "svc": "square",
    "title": "Multiple Services Disruption"
-  },
-  {
-   "ended": "2026-12-10T07:55:16Z",
-   "level": "minor",
-   "started": "2026-12-09T21:31:14Z",
-   "svc": "zoom",
-   "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers"
-  },
-  {
-   "ended": "2026-12-10T14:25:35Z",
-   "level": "minor",
-   "started": "2026-12-09T20:25:10Z",
-   "svc": "epic",
-   "title": "Sanction appeal portal can return \"Please enter a valid Reference ID\" for a valid reference id"
-  },
-  {
-   "ended": "2026-12-09T19:26:28Z",
-   "level": "minor",
-   "started": "2026-12-09T18:34:39Z",
-   "svc": "zoom",
-   "title": "Service Degradation Affecting A Subset of Users with ZoomMate"
   },
   {
    "ended": "2026-12-10T20:34:54Z",
@@ -423,11 +374,25 @@
    "title": "Affected: Marketing Tools, Website and Sales Tools"
   },
   {
-   "ended": "2026-12-09T23:12:40Z",
+   "ended": "",
+   "level": "major",
+   "started": "2026-11-23T15:23:22Z",
+   "svc": "sage",
+   "title": "Banking Service - Partial Outage"
+  },
+  {
+   "ended": "",
    "level": "minor",
-   "started": "2026-12-07T21:45:51Z",
-   "svc": "microsoft365",
-   "title": "Microsoft Copilot: Service degradation"
+   "started": "2026-11-19T18:07:27Z",
+   "svc": "wise",
+   "title": "Delayed transfers to COP"
+  },
+  {
+   "ended": "2026-12-18T14:48:03Z",
+   "level": "minor",
+   "started": "2026-11-18T14:43:08Z",
+   "svc": "hmrc-cis",
+   "title": "CIS subcontractor verification delays"
   }
  ],
  "services": {
@@ -755,18 +720,10 @@
    "source": "official"
   },
   "notion": {
-   "items": [
-    {
-     "detail": "We’re investigating an issue where Confluence imports into Notion may fail or not complete. Our team is working to identify the cause and restore imports as soon as possible.",
-     "started": "2026-12-22T14:45:28Z",
-     "title": "Confluence imports into Notion not working",
-     "url": "https://www.notion-status.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Notion",
    "notes": [],
-   "since": "2026-12-22T14:45:28Z",
    "source": "official"
   },
   "onelogin": {
@@ -814,16 +771,16 @@
   "sage": {
    "items": [
     {
+     "detail": "We will continue to monitor the issue for the ABSA customers in South Africa for the incoming days. The issue is resolved for Spanish customers and they are no longer experiencing issues connecting with their banks and receiving…",
+     "started": "2026-12-15T11:31:22Z",
+     "title": "Banking Service - Partial Outage",
+     "url": "https://stspg.io/xjc5qwyy3dv2"
+    },
+    {
      "detail": "We are continue to investigate this issue. If you are expriencing it as a temporary workaround, please follow the steps described in the following knowledge article. We apologise for any inconvenience this might cause.",
      "started": "2026-12-02T14:50:11Z",
      "title": "Sage 50 Accounts - Partial Outage",
      "url": "https://stspg.io/s347qk0n3587"
-    },
-    {
-     "detail": "Both issues, related to ABSA customers in South Africa and Spanish Customers having issues downloading transactions for Spanish banks are now resolved and the transaction synchronization process is now in progress. Customers should expect…",
-     "started": "2026-12-15T11:31:22Z",
-     "title": "Banking Service - Partial Outage",
-     "url": "https://stspg.io/xjc5qwyy3dv2"
     }
    ],
    "level": "minor",
@@ -863,6 +820,12 @@
   "square": {
    "items": [
     {
+     "detail": "Calls to and from Square account managers and sales representatives remain disrupted. We’re continuing to work with our third-party partner to restore phone service. Square Customer Support remains available to assist you. Please visit…",
+     "started": "2026-12-23T20:02:36Z",
+     "title": "Account Manager and Sales Calls Disruption",
+     "url": "https://www.issquareup.com"
+    },
+    {
      "detail": "We're continuing to work on an issue where some Square Loyalty and Gift Card passes in Apple Wallet may show outdated points or gift card balances. Points and gift card balances remain accurate in Square and will be applied correctly at…",
      "started": "2026-12-10T00:52:31Z",
      "title": "Multiple Services Disruption",
@@ -900,7 +863,9 @@
    ],
    "level": "minor",
    "name": "SumUp",
-   "notes": [],
+   "notes": [
+    "1 smaller notice on their status page that should not affect most people."
+   ],
    "since": "2026-12-17T10:10:23Z",
    "source": "official"
   },
@@ -1172,19 +1137,19 @@
    "n90": 3
   },
   "chatgpt": {
-   "m30": 7923,
+   "m30": 7868,
    "m90": 9390,
-   "n30": 19,
+   "n30": 18,
    "n90": 21
   },
   "claude": {
-   "m30": 12943,
+   "m30": 11903,
    "m90": 16606,
    "n30": 7,
    "n90": 10
   },
   "cloudflare": {
-   "m30": 1661,
+   "m30": 1300,
    "m90": 1691,
    "n30": 4,
    "n90": 5
@@ -1196,7 +1161,7 @@
    "n90": 2
   },
   "creditsafe": {
-   "m30": 9794,
+   "m30": 9619,
    "m90": 9794,
    "n30": 3,
    "n90": 3
@@ -1220,9 +1185,9 @@
    "n90": 3
   },
   "github": {
-   "m30": 1329,
+   "m30": 1297,
    "m90": 1490,
-   "n30": 19,
+   "n30": 18,
    "n90": 22
   },
   "gocardless": {
@@ -1250,7 +1215,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 35945,
+   "m30": 34397,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1280,14 +1245,14 @@
    "n90": 1
   },
   "netlify": {
-   "m30": 43,
+   "m30": 29,
    "m90": 43,
-   "n30": 2,
+   "n30": 1,
    "n90": 2
   },
   "notion": {
-   "m30": 3260,
-   "m90": 3604,
+   "m30": 3271,
+   "m90": 3615,
    "n30": 4,
    "n90": 5
   },
@@ -1317,14 +1282,14 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 49044,
+   "m90": 50593,
    "n30": 1,
    "n90": 2
   },
   "shopify": {
-   "m30": 78,
+   "m30": 0,
    "m90": 78,
-   "n30": 2,
+   "n30": 0,
    "n90": 2
   },
   "slack": {
@@ -1334,8 +1299,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 19609,
-   "m90": 19609,
+   "m30": 21158,
+   "m90": 21158,
    "n30": 1,
    "n90": 1
   },
@@ -1346,8 +1311,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 9319,
-   "m90": 9697,
+   "m30": 10868,
+   "m90": 11246,
    "n30": 4,
    "n90": 6
   },
@@ -1358,9 +1323,9 @@
    "n90": 1
   },
   "trello": {
-   "m30": 284,
+   "m30": 0,
    "m90": 284,
-   "n30": 1,
+   "n30": 0,
    "n90": 1
   },
   "vercel": {
@@ -1377,7 +1342,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 48814,
+   "m90": 50363,
    "n30": 1,
    "n90": 1
   },
@@ -1388,7 +1353,7 @@
    "n90": 1
   },
   "xero": {
-   "m30": 4076,
+   "m30": 2527,
    "m90": 20267,
    "n30": 3,
    "n90": 3
