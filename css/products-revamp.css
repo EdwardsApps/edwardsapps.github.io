@@ -304,3 +304,6 @@
   .product-page .sister-app { flex-direction: column; align-items: flex-start; gap: 1.1rem; padding: 1.5rem; }
   .product-page .sister-app-icon { width: 72px; height: 72px; border-radius: 17px; }
 }
+
+/* A full-width picture straight after a pair keeps the pair's own gap. */
+.product-page .qci-shots + .shot-link { margin-top: 1.5rem; }
