@@ -1031,7 +1031,7 @@
   },
   {
    "ended": "",
-   "level": "minor",
+   "level": "major",
    "started": "2026-12-17T10:10:23Z",
    "svc": "sumup",
    "title": "Push notifications in SumUp Business Account are affected"

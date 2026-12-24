@@ -1,7 +1,7 @@
 {
- "attempted_at": "2026-12-24T17:31:01Z",
+ "attempted_at": "2026-12-25T12:50:54Z",
  "banners": [],
- "checked_at": "2026-12-24T17:31:01Z",
+ "checked_at": "2026-12-25T12:50:54Z",
  "counts": {
   "major": 0,
   "minor": 4,
@@ -116,7 +116,7 @@
   },
   {
    "ended": "",
-   "level": "minor",
+   "level": "major",
    "started": "2026-12-17T10:10:23Z",
    "svc": "sumup",
    "title": "Push notifications in SumUp Business Account are affected"
@@ -325,53 +325,11 @@
    "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work"
   },
   {
-   "ended": "2026-12-11T01:21:52Z",
-   "level": "minor",
-   "started": "2026-12-11T00:49:32Z",
-   "svc": "claude",
-   "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode"
-  },
-  {
-   "ended": "2026-12-11T10:14:42Z",
-   "level": "minor",
-   "started": "2026-12-10T19:33:28Z",
-   "svc": "whatsapp",
-   "title": "WhatsApp Business Platform: resolved"
-  },
-  {
-   "ended": "2026-12-11T04:26:20Z",
-   "level": "major",
-   "started": "2026-12-10T18:02:43Z",
-   "svc": "notion",
-   "title": "File downloads unavailable in Notion MCP"
-  },
-  {
-   "ended": "2026-12-10T19:02:37Z",
-   "level": "minor",
-   "started": "2026-12-10T18:01:50Z",
-   "svc": "github",
-   "title": "Incident with Copilot"
-  },
-  {
-   "ended": "2026-12-10T17:40:31Z",
-   "level": "major",
-   "started": "2026-12-10T17:16:56Z",
-   "svc": "github",
-   "title": "Disruption with some GitHub services"
-  },
-  {
    "ended": "",
    "level": "minor",
    "started": "2026-12-10T00:52:31Z",
    "svc": "square",
    "title": "Multiple Services Disruption"
-  },
-  {
-   "ended": "2026-12-10T20:34:54Z",
-   "level": "minor",
-   "started": "2026-12-07T21:56:04Z",
-   "svc": "hubspot",
-   "title": "Affected: Marketing Tools, Website and Sales Tools"
   },
   {
    "ended": "",
@@ -863,9 +821,7 @@
    ],
    "level": "minor",
    "name": "SumUp",
-   "notes": [
-    "1 smaller notice on their status page that should not affect most people."
-   ],
+   "notes": [],
    "since": "2026-12-17T10:10:23Z",
    "source": "official"
   },
@@ -880,7 +836,9 @@
    "items": [],
    "level": "ok",
    "name": "Tide",
-   "notes": [],
+   "notes": [
+    "1 smaller notice on their status page that should not affect most people."
+   ],
    "source": "official"
   },
   "tiktok": {
@@ -1137,21 +1095,21 @@
    "n90": 3
   },
   "chatgpt": {
-   "m30": 7868,
+   "m30": 7805,
    "m90": 9390,
    "n30": 18,
    "n90": 21
   },
   "claude": {
-   "m30": 11903,
+   "m30": 10743,
    "m90": 16606,
    "n30": 7,
    "n90": 10
   },
   "cloudflare": {
-   "m30": 1300,
+   "m30": 408,
    "m90": 1691,
-   "n30": 4,
+   "n30": 3,
    "n90": 5
   },
   "companies-house": {
@@ -1161,7 +1119,7 @@
    "n90": 2
   },
   "creditsafe": {
-   "m30": 9619,
+   "m30": 8459,
    "m90": 9794,
    "n30": 3,
    "n90": 3
@@ -1185,9 +1143,9 @@
    "n90": 3
   },
   "github": {
-   "m30": 1297,
+   "m30": 1223,
    "m90": 1490,
-   "n30": 18,
+   "n30": 17,
    "n90": 22
   },
   "gocardless": {
@@ -1215,7 +1173,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 34397,
+   "m30": 33237,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1282,7 +1240,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 50593,
+   "m90": 51753,
    "n30": 1,
    "n90": 2
   },
@@ -1299,8 +1257,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 21158,
-   "m90": 21158,
+   "m30": 22318,
+   "m90": 22318,
    "n30": 1,
    "n90": 1
   },
@@ -1311,8 +1269,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 10868,
-   "m90": 11246,
+   "m30": 12028,
+   "m90": 12406,
    "n30": 4,
    "n90": 6
   },
@@ -1342,7 +1300,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 50363,
+   "m90": 51523,
    "n30": 1,
    "n90": 1
   },
@@ -1353,15 +1311,15 @@
    "n90": 1
   },
   "xero": {
-   "m30": 2527,
+   "m30": 1441,
    "m90": 20267,
-   "n30": 3,
+   "n30": 2,
    "n90": 3
   },
   "zoom": {
-   "m30": 9221,
+   "m30": 9159,
    "m90": 9804,
-   "n30": 14,
+   "n30": 13,
    "n90": 15
   }
  },
