@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-25T12:50:54Z",
+ "attempted_at": "2026-12-26T03:59:29Z",
  "banners": [],
- "checked_at": "2026-12-25T12:50:54Z",
+ "checked_at": "2026-12-26T03:59:29Z",
  "counts": {
   "major": 0,
-  "minor": 4,
-  "ok": 72,
+  "minor": 5,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-25T12:50:59Z",
+   "svc": "creditsafe",
+   "title": "Spain Company Reports Donwtime"
+  },
   {
    "ended": "2026-12-23T00:33:15Z",
    "level": "minor",
@@ -311,20 +318,6 @@
    "title": "Business account screen page can't be opened"
   },
   {
-   "ended": "2026-12-12T01:06:07Z",
-   "level": "minor",
-   "started": "2026-12-12T00:01:00Z",
-   "svc": "zoom",
-   "title": "Service Degradation Affecting Zoom Clinical Notes in United States"
-  },
-  {
-   "ended": "2026-12-11T13:08:40Z",
-   "level": "minor",
-   "started": "2026-12-11T12:19:44Z",
-   "svc": "chatgpt",
-   "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work"
-  },
-  {
    "ended": "",
    "level": "minor",
    "started": "2026-12-10T00:52:31Z",
@@ -457,10 +450,18 @@
    "source": "probe"
   },
   "creditsafe": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We want to apologise for the technical difficulties you may be experiencing today when using the Creditsafe webservice for accessing Spain Company Reports. Our dedicated IT team have identified a cause at supplier end which we already…",
+     "started": "2026-12-25T12:50:59Z",
+     "title": "Spain Company Reports Donwtime",
+     "url": "https://status.creditsafe.com/issues/6b2e66b3a693b750be85bf04"
+    }
+   ],
+   "level": "minor",
    "name": "Creditsafe",
    "notes": [],
+   "since": "2026-12-25T12:50:59Z",
    "source": "official"
   },
   "discord": {
@@ -653,7 +654,9 @@
    "items": [],
    "level": "ok",
    "name": "monday.com",
-   "notes": [],
+   "notes": [
+    "Planned maintenance under way: Scheduled Maintenance on the IL and AU Servers"
+   ],
    "source": "official"
   },
   "monzo": {
@@ -860,7 +863,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "4 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1095,13 +1098,13 @@
    "n90": 3
   },
   "chatgpt": {
-   "m30": 7805,
+   "m30": 6910,
    "m90": 9390,
-   "n30": 18,
+   "n30": 17,
    "n90": 21
   },
   "claude": {
-   "m30": 10743,
+   "m30": 9835,
    "m90": 16606,
    "n30": 7,
    "n90": 10
@@ -1119,10 +1122,10 @@
    "n90": 2
   },
   "creditsafe": {
-   "m30": 8459,
-   "m90": 9794,
-   "n30": 3,
-   "n90": 3
+   "m30": 8458,
+   "m90": 10702,
+   "n30": 4,
+   "n90": 4
   },
   "discord": {
    "m30": 377,
@@ -1143,9 +1146,9 @@
    "n90": 3
   },
   "github": {
-   "m30": 1223,
+   "m30": 1062,
    "m90": 1490,
-   "n30": 17,
+   "n30": 15,
    "n90": 22
   },
   "gocardless": {
@@ -1173,7 +1176,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 33237,
+   "m30": 32328,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1240,7 +1243,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 51753,
+   "m90": 52662,
    "n30": 1,
    "n90": 2
   },
@@ -1257,8 +1260,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 22318,
-   "m90": 22318,
+   "m30": 23226,
+   "m90": 23226,
    "n30": 1,
    "n90": 1
   },
@@ -1269,9 +1272,9 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 12028,
-   "m90": 12406,
-   "n30": 4,
+   "m30": 12844,
+   "m90": 13315,
+   "n30": 3,
    "n90": 6
   },
   "tide": {
@@ -1300,7 +1303,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 51523,
+   "m90": 52432,
    "n30": 1,
    "n90": 1
   },

@@ -1140,6 +1140,13 @@
    "started": "2026-12-22T22:25:47Z",
    "svc": "dropbox",
    "title": "We are currently experiencing issues with OneDrive connections"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-25T12:50:59Z",
+   "svc": "creditsafe",
+   "title": "Spain Company Reports Donwtime"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
