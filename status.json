@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-26T19:38:33Z",
+ "attempted_at": "2026-12-26T22:23:30Z",
  "banners": [],
- "checked_at": "2026-12-26T19:38:33Z",
+ "checked_at": "2026-12-26T22:23:30Z",
  "counts": {
   "major": 0,
-  "minor": 5,
-  "ok": 71,
+  "minor": 6,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-26T19:40:49Z",
+   "svc": "godaddy",
+   "title": "Terminal API error"
+  },
   {
    "ended": "2026-12-26T06:23:24Z",
    "level": "minor",
@@ -438,7 +445,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -528,10 +535,18 @@
    "source": "official"
   },
   "godaddy": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We are currently investigating an issue where transaction processing is degraded.",
+     "started": "2026-12-26T19:40:49Z",
+     "title": "Terminal API error",
+     "url": "https://stspg.io/z79z1c6bpm3r"
+    }
+   ],
+   "level": "minor",
    "name": "GoDaddy",
    "notes": [],
+   "since": "2026-12-26T19:40:49Z",
    "source": "official"
   },
   "google-cloud": {
@@ -655,7 +670,7 @@
    "level": "ok",
    "name": "monday.com",
    "notes": [
-    "Planned maintenance under way: Scheduled Maintenance on the IL Server"
+    "Planned maintenance under way: Scheduled Maintenance on the EU and US Servers"
    ],
    "source": "official"
   },
@@ -863,7 +878,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "6 smaller notices on their status page that should not affect most people."
+    "5 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1104,7 +1119,7 @@
    "n90": 21
   },
   "claude": {
-   "m30": 8896,
+   "m30": 8731,
    "m90": 16606,
    "n30": 7,
    "n90": 10
@@ -1123,7 +1138,7 @@
   },
   "creditsafe": {
    "m30": 8458,
-   "m90": 11641,
+   "m90": 11806,
    "n30": 4,
    "n90": 4
   },
@@ -1158,10 +1173,10 @@
    "n90": 1
   },
   "godaddy": {
-   "m30": 526,
-   "m90": 565,
-   "n30": 3,
-   "n90": 5
+   "m30": 688,
+   "m90": 727,
+   "n30": 4,
+   "n90": 6
   },
   "govnotify": {
    "m30": 664,
@@ -1176,7 +1191,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 31389,
+   "m30": 31224,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1243,7 +1258,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 53601,
+   "m90": 53766,
    "n30": 1,
    "n90": 2
   },
@@ -1260,8 +1275,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 24166,
-   "m90": 24166,
+   "m30": 24330,
+   "m90": 24330,
    "n30": 1,
    "n90": 1
   },
@@ -1272,8 +1287,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 13783,
-   "m90": 14254,
+   "m30": 13948,
+   "m90": 14419,
    "n30": 3,
    "n90": 6
   },
@@ -1303,7 +1318,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 53371,
+   "m90": 53536,
    "n30": 1,
    "n90": 1
   },

@@ -1154,6 +1154,13 @@
    "started": "2026-12-26T04:06:32Z",
    "svc": "godaddy",
    "title": "Wordpress Hosting Storage Degraded"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-26T19:40:49Z",
+   "svc": "godaddy",
+   "title": "Terminal API error"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
