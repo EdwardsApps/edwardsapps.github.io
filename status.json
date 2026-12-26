@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-26T06:13:14Z",
+ "attempted_at": "2026-12-26T19:38:33Z",
  "banners": [],
- "checked_at": "2026-12-26T06:13:14Z",
+ "checked_at": "2026-12-26T19:38:33Z",
  "counts": {
   "major": 0,
-  "minor": 6,
-  "ok": 70,
+  "minor": 5,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-26T06:23:24Z",
    "level": "minor",
    "started": "2026-12-26T04:06:32Z",
    "svc": "godaddy",
@@ -318,13 +318,6 @@
    "title": "[Medium] Issues with Box for Office"
   },
   {
-   "ended": "2026-12-12T14:54:41Z",
-   "level": "major",
-   "started": "2026-12-12T11:47:29Z",
-   "svc": "sumup",
-   "title": "Business account screen page can't be opened"
-  },
-  {
    "ended": "",
    "level": "minor",
    "started": "2026-12-10T00:52:31Z",
@@ -535,18 +528,10 @@
    "source": "official"
   },
   "godaddy": {
-   "items": [
-    {
-     "detail": "We are currently investigating an issue impacting Wordpress Hosting Storage in the North America Region.",
-     "started": "2026-12-26T04:06:32Z",
-     "title": "Wordpress Hosting Storage Degraded",
-     "url": "https://stspg.io/jjy97zyf66t5"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "GoDaddy",
    "notes": [],
-   "since": "2026-12-26T04:06:32Z",
    "source": "official"
   },
   "google-cloud": {
@@ -669,7 +654,9 @@
    "items": [],
    "level": "ok",
    "name": "monday.com",
-   "notes": [],
+   "notes": [
+    "Planned maintenance under way: Scheduled Maintenance on the IL Server"
+   ],
    "source": "official"
   },
   "monzo": {
@@ -876,7 +863,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "4 smaller notices on their status page that should not affect most people."
+    "6 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1111,21 +1098,21 @@
    "n90": 3
   },
   "chatgpt": {
-   "m30": 6776,
+   "m30": 6293,
    "m90": 9390,
-   "n30": 17,
+   "n30": 16,
    "n90": 21
   },
   "claude": {
-   "m30": 9701,
+   "m30": 8896,
    "m90": 16606,
    "n30": 7,
    "n90": 10
   },
   "cloudflare": {
-   "m30": 408,
+   "m30": 270,
    "m90": 1691,
-   "n30": 3,
+   "n30": 2,
    "n90": 5
   },
   "companies-house": {
@@ -1135,8 +1122,8 @@
    "n90": 2
   },
   "creditsafe": {
-   "m30": 8459,
-   "m90": 10836,
+   "m30": 8458,
+   "m90": 11641,
    "n30": 4,
    "n90": 4
   },
@@ -1171,8 +1158,8 @@
    "n90": 1
   },
   "godaddy": {
-   "m30": 516,
-   "m90": 555,
+   "m30": 526,
+   "m90": 565,
    "n30": 3,
    "n90": 5
   },
@@ -1183,13 +1170,13 @@
    "n90": 2
   },
   "govpay": {
-   "m30": 334,
+   "m30": 0,
    "m90": 334,
-   "n30": 1,
+   "n30": 0,
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 32194,
+   "m30": 31389,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1207,9 +1194,9 @@
    "n90": 3
   },
   "monday": {
-   "m30": 249,
+   "m30": 209,
    "m90": 249,
-   "n30": 3,
+   "n30": 2,
    "n90": 3
   },
   "monzo": {
@@ -1256,7 +1243,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 52795,
+   "m90": 53601,
    "n30": 1,
    "n90": 2
   },
@@ -1273,8 +1260,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 23360,
-   "m90": 23360,
+   "m30": 24166,
+   "m90": 24166,
    "n30": 1,
    "n90": 1
   },
@@ -1285,8 +1272,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 12977,
-   "m90": 13448,
+   "m30": 13783,
+   "m90": 14254,
    "n30": 3,
    "n90": 6
   },
@@ -1316,7 +1303,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 52565,
+   "m90": 53371,
    "n30": 1,
    "n90": 1
   },
