@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-26T03:59:29Z",
+ "attempted_at": "2026-12-26T06:13:14Z",
  "banners": [],
- "checked_at": "2026-12-26T03:59:29Z",
+ "checked_at": "2026-12-26T06:13:14Z",
  "counts": {
   "major": 0,
-  "minor": 5,
-  "ok": 71,
+  "minor": 6,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-26T04:06:32Z",
+   "svc": "godaddy",
+   "title": "Wordpress Hosting Storage Degraded"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -528,10 +535,18 @@
    "source": "official"
   },
   "godaddy": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We are currently investigating an issue impacting Wordpress Hosting Storage in the North America Region.",
+     "started": "2026-12-26T04:06:32Z",
+     "title": "Wordpress Hosting Storage Degraded",
+     "url": "https://stspg.io/jjy97zyf66t5"
+    }
+   ],
+   "level": "minor",
    "name": "GoDaddy",
    "notes": [],
+   "since": "2026-12-26T04:06:32Z",
    "source": "official"
   },
   "google-cloud": {
@@ -654,9 +669,7 @@
    "items": [],
    "level": "ok",
    "name": "monday.com",
-   "notes": [
-    "Planned maintenance under way: Scheduled Maintenance on the IL and AU Servers"
-   ],
+   "notes": [],
    "source": "official"
   },
   "monzo": {
@@ -1098,13 +1111,13 @@
    "n90": 3
   },
   "chatgpt": {
-   "m30": 6910,
+   "m30": 6776,
    "m90": 9390,
    "n30": 17,
    "n90": 21
   },
   "claude": {
-   "m30": 9835,
+   "m30": 9701,
    "m90": 16606,
    "n30": 7,
    "n90": 10
@@ -1122,8 +1135,8 @@
    "n90": 2
   },
   "creditsafe": {
-   "m30": 8458,
-   "m90": 10702,
+   "m30": 8459,
+   "m90": 10836,
    "n30": 4,
    "n90": 4
   },
@@ -1158,10 +1171,10 @@
    "n90": 1
   },
   "godaddy": {
-   "m30": 390,
-   "m90": 429,
-   "n30": 2,
-   "n90": 4
+   "m30": 516,
+   "m90": 555,
+   "n30": 3,
+   "n90": 5
   },
   "govnotify": {
    "m30": 664,
@@ -1176,7 +1189,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 32328,
+   "m30": 32194,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1243,7 +1256,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 52662,
+   "m90": 52795,
    "n30": 1,
    "n90": 2
   },
@@ -1260,8 +1273,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 23226,
-   "m90": 23226,
+   "m30": 23360,
+   "m90": 23360,
    "n30": 1,
    "n90": 1
   },
@@ -1272,8 +1285,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 12844,
-   "m90": 13315,
+   "m30": 12977,
+   "m90": 13448,
    "n30": 3,
    "n90": 6
   },
@@ -1303,7 +1316,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 52432,
+   "m90": 52565,
    "n30": 1,
    "n90": 1
   },

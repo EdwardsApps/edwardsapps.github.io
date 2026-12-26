@@ -1147,6 +1147,13 @@
    "started": "2026-12-25T12:50:59Z",
    "svc": "creditsafe",
    "title": "Spain Company Reports Donwtime"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-26T04:06:32Z",
+   "svc": "godaddy",
+   "title": "Wordpress Hosting Storage Degraded"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
