@@ -33,6 +33,7 @@
     ['The studio', 'About Peter', 'The people and work behind the software', '/about.html', '↗', 'story timeline founder operator contractor charity pub'],
     ['The studio', 'Start a conversation', 'Tell Peter what is getting in the way', '/enquiry.html', '↗', 'contact email help demo enquiry request support'],
     ['Read & learn', 'Articles & build notes', 'Practical ideas from the studio workbench', '/articles.html', '≡', 'blog news resources writing'],
+    ['Read & learn', 'Edwards Surfacing case study', 'How a surfacing firm came to work from The Book', '/edwards-surfacing-case-study.html', '≡', 'case study the book surfacing contractor spreadsheet results time saved build story crewbook'],
     ['Read & learn', 'The ONS construction survey', 'What it asks for and how to work out the figures', '/ons-construction-survey.html', '≡', 'ons office for national statistics monthly business survey 228 construction allied trades value of work return form crewbook'],
     ['Read & learn', 'Building Keystone SG', 'The security app and the work that became Studiobooks', '/building-keystone-sg.html', '{}', 'keystone security encryption build case study studiobooks patrol site memory plan b'],
     ['Read & learn', 'Admin MFA on Base44', 'The architecture, code and lessons from building it', '/base44-mfa.html', '{}', 'security authentication two factor otp totp password mfa code admin'],

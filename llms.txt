@@ -24,6 +24,7 @@ Current prices, free trials and where each app can be downloaded are on each app
 
 - [User guides](https://edwardsapps.co.uk/guides.html): step-by-step guides for SecuriBeacon, CrewBook, CrewQCI, Studiobooks, OurSpace and Almoner, to read online or download as PDFs.
 - [Articles](https://edwardsapps.co.uk/articles.html)
+- [Case study: how Edwards Surfacing came to work from The Book](https://edwardsapps.co.uk/edwards-surfacing-case-study.html): The Book is Edwards Surfacing's own private system, built by EdwardsApps. CrewBook is the separate version for other contractors.
 - [The ONS construction survey: how to work out the figures](https://edwardsapps.co.uk/ons-construction-survey.html)
 - [Service status](https://edwardsapps.co.uk/status.html): live status of the services people in the UK rely on.
 
