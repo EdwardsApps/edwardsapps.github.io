@@ -7,6 +7,7 @@ The EdwardsApps marketing site — static HTML/CSS/JS served by GitHub Pages fro
 - `js/main.js` handles menus, screenshot enlargement, homepage app previews/filters and pointer spotlights. `js/resources-revamp.js` adds mobile contents controls and reading progress.
 - Analytics and the consent controls live in `js/consent.js`; Google Analytics loads only after a visitor accepts analytics.
 - Pages: `index.html`, `securibeacon.html`, `crewbook.html`, `crewqci.html`, `studiobooks.html`, `ourspace.html`, `solospace.html`, `almoner.html`, `services.html`, `about.html`, `enquiry.html`, `privacy.html`, `securibeacon-privacy.html`, `solospace-privacy.html`, `cookies.html`, plus `404.html`.
+- `llms.txt` is a plain list of the apps and main pages for AI assistants. It carries no prices on purpose. Add or remove a line when an app or main page is added or removed.
 - Custom domain: edwardsapps.co.uk (CNAME added once DNS is live at IONOS).
 - User guides: `guides.html` and one `<app>-guide.html` per app (`securibeacon`, `crewbook`, `crewqci`, `studiobooks`, `ourspace`, `almoner`), with their own `css/guide.css` and `js/guide.js`. The downloadable PDFs in `downloads/` are printed from those pages — after editing a guide, regenerate its PDF with `npm i --no-save playwright && node scripts/build_guide_pdfs.mjs <app>-guide.html` (no page name rebuilds them all) and commit the result. A new guide also needs a line in that script's `GUIDES` list, a card on `guides.html` and an entry in `sitemap.xml`.
 

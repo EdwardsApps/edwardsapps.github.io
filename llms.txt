@@ -1,0 +1,37 @@
+# EdwardsApps
+
+> EdwardsApps is an independent UK studio run by Peter Edwards, part of KAE Ltd. It designs websites, builds custom software and makes its own apps for contractors, security companies, charities, app studios and households.
+
+## Apps
+
+- [SecuriBeacon](https://edwardsapps.co.uk/securibeacon.html): connected security operations, linking officers, control room staff and clients from shift assignment to approved reports.
+- [CrewBook](https://edwardsapps.co.uk/crewbook.html): job management for surfacing and groundworks contractors, covering scheduling, costing, invoicing, CIS, ONS construction survey figures and automatic debt chasing.
+- [CrewQCI](https://edwardsapps.co.uk/crewqci.html): sales pipeline and credit control for construction firms, covering leads, quotes, contracts, invoicing, applications for payment and retentions.
+- [Studiobooks](https://edwardsapps.co.uk/studiobooks.html): proposals, contracts, billing and a client portal for app studios.
+- [OurSpace](https://edwardsapps.co.uk/ourspace.html): shared household organiser for couples and families.
+- [SoloSpace](https://edwardsapps.co.uk/solospace.html): the home organiser for people who live on their own.
+- [Almoner](https://edwardsapps.co.uk/almoner.html): collection-pot, fundraising and governance software for small UK charities.
+
+Current prices, free trials and where each app can be downloaded are on each app's own page.
+
+## Services
+
+- [Website design and guide prices](https://edwardsapps.co.uk/web-design.html): standalone websites and websites that connect to an app.
+- [Custom builds](https://edwardsapps.co.uk/services.html): custom software for trades, contractors and charities, including internal tools, job trackers and integrations with Sage, Xero and WhatsApp.
+- [Request a proposal](https://edwardsapps.co.uk/enquiry.html)
+
+## Guides and articles
+
+- [User guides](https://edwardsapps.co.uk/guides.html): step-by-step guides for SecuriBeacon, CrewBook, CrewQCI, Studiobooks, OurSpace and Almoner, to read online or download as PDFs.
+- [Articles](https://edwardsapps.co.uk/articles.html)
+- [The ONS construction survey: how to work out the figures](https://edwardsapps.co.uk/ons-construction-survey.html)
+- [Service status](https://edwardsapps.co.uk/status.html): live status of the services people in the UK rely on.
+
+## Company
+
+- EdwardsApps is a trading name of KAE Limited, a company registered in England and Wales, company number 05612373.
+- Trading address: 1 Millfield, Greenway Business Park, Winslow Road, Great Horwood, Buckinghamshire, MK17 0NP.
+- Email: peter@edwardsapps.co.uk. Telephone: 01296 714445.
+- [About](https://edwardsapps.co.uk/about.html)
+- [Privacy notice](https://edwardsapps.co.uk/privacy.html)
+- [Terms of service](https://edwardsapps.co.uk/terms.html)
