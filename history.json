@@ -1030,7 +1030,7 @@
    "title": "Disruption with some GitHub services due to Docker outage"
   },
   {
-   "ended": "",
+   "ended": "2026-12-27T08:37:25Z",
    "level": "major",
    "started": "2026-12-17T10:10:23Z",
    "svc": "sumup",

@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-27T08:27:12Z",
+ "attempted_at": "2026-12-27T11:12:51Z",
  "banners": [],
- "checked_at": "2026-12-27T08:27:12Z",
+ "checked_at": "2026-12-27T11:12:51Z",
  "counts": {
   "major": 0,
-  "minor": 5,
-  "ok": 71,
+  "minor": 4,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
@@ -136,7 +136,7 @@
    "title": "Elevated errors with ChatGPT conversations"
   },
   {
-   "ended": "",
+   "ended": "2026-12-27T08:37:25Z",
    "level": "major",
    "started": "2026-12-17T10:10:23Z",
    "svc": "sumup",
@@ -661,7 +661,9 @@
    "items": [],
    "level": "ok",
    "name": "monday.com",
-   "notes": [],
+   "notes": [
+    "Planned maintenance under way: Scheduled Maintenance on the AU Server"
+   ],
    "source": "official"
   },
   "monzo": {
@@ -819,18 +821,10 @@
    "source": "probe"
   },
   "sumup": {
-   "items": [
-    {
-     "detail": "Push notifications for SumUp Business Account are recovering but some notifications are still not being delivered as expected. If you are affected by this issue and need immediate assistance, please contact our Support team.",
-     "started": "2026-12-17T10:10:23Z",
-     "title": "Push notifications in SumUp Business Account are affected",
-     "url": "https://status.sumup.com"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "SumUp",
    "notes": [],
-   "since": "2026-12-17T10:10:23Z",
    "source": "official"
   },
   "telegram": {
@@ -868,7 +862,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "5 smaller notices on their status page that should not affect most people."
+    "4 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1109,7 +1103,7 @@
    "n90": 21
   },
   "claude": {
-   "m30": 8127,
+   "m30": 7961,
    "m90": 16606,
    "n30": 7,
    "n90": 10
@@ -1127,8 +1121,8 @@
    "n90": 2
   },
   "creditsafe": {
-   "m30": 8459,
-   "m90": 12410,
+   "m30": 8458,
+   "m90": 12575,
    "n30": 4,
    "n90": 4
   },
@@ -1169,7 +1163,7 @@
    "n90": 6
   },
   "govnotify": {
-   "m30": 664,
+   "m30": 624,
    "m90": 664,
    "n30": 2,
    "n90": 2
@@ -1181,7 +1175,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 30620,
+   "m30": 30455,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1248,7 +1242,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 54369,
+   "m90": 54535,
    "n30": 1,
    "n90": 2
   },
@@ -1265,8 +1259,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 24934,
-   "m90": 24934,
+   "m30": 25100,
+   "m90": 25100,
    "n30": 1,
    "n90": 1
   },
@@ -1277,8 +1271,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 14551,
-   "m90": 15022,
+   "m30": 14562,
+   "m90": 15033,
    "n30": 3,
    "n90": 6
   },
@@ -1308,7 +1302,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 54139,
+   "m90": 54305,
    "n30": 1,
    "n90": 1
   },
