@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-27T13:06:13Z",
+ "attempted_at": "2026-12-28T20:12:54Z",
  "banners": [],
- "checked_at": "2026-12-27T13:06:13Z",
+ "checked_at": "2026-12-28T20:12:54Z",
  "counts": {
-  "major": 0,
-  "minor": 5,
-  "ok": 71,
+  "major": 1,
+  "minor": 3,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-27T13:16:33Z",
    "level": "minor",
    "started": "2026-12-27T11:21:30Z",
    "svc": "claude",
@@ -234,41 +234,6 @@
    "title": "Affected: Tax Calculation Service"
   },
   {
-   "ended": "2026-12-14T20:06:52Z",
-   "level": "minor",
-   "started": "2026-12-14T15:40:19Z",
-   "svc": "godaddy",
-   "title": "Support Services Degraded"
-  },
-  {
-   "ended": "2026-12-14T17:43:59Z",
-   "level": "minor",
-   "started": "2026-12-14T15:00:01Z",
-   "svc": "microsoft365",
-   "title": "Microsoft 365 for business: Service degradation"
-  },
-  {
-   "ended": "2026-12-14T17:33:44Z",
-   "level": "minor",
-   "started": "2026-12-14T14:33:56Z",
-   "svc": "azure",
-   "title": "Active- Azure DNS"
-  },
-  {
-   "ended": "2026-12-14T14:19:01Z",
-   "level": "minor",
-   "started": "2026-12-14T13:48:23Z",
-   "svc": "discord",
-   "title": "Affected: Tax Calculation Service"
-  },
-  {
-   "ended": "2026-12-14T11:04:47Z",
-   "level": "minor",
-   "started": "2026-12-14T10:44:27Z",
-   "svc": "discord",
-   "title": "Affected: Tax Calculation Service"
-  },
-  {
    "ended": "2026-12-15T01:55:08Z",
    "level": "minor",
    "started": "2026-12-14T10:14:51Z",
@@ -283,53 +248,11 @@
    "title": "Search errors for some users"
   },
   {
-   "ended": "2026-12-14T07:29:50Z",
-   "level": "minor",
-   "started": "2026-12-14T06:36:57Z",
-   "svc": "base44",
-   "title": "WhatsApp messaging disruption"
-  },
-  {
-   "ended": "2026-12-14T07:50:16Z",
-   "level": "minor",
-   "started": "2026-12-14T06:10:18Z",
-   "svc": "zoom",
-   "title": "Partial Outage Affecting WhatsApp Integration"
-  },
-  {
    "ended": "2026-12-15T07:22:23Z",
    "level": "minor",
    "started": "2026-12-14T05:27:10Z",
    "svc": "whatsapp",
    "title": "WhatsApp Business Platform: high disruptions"
-  },
-  {
-   "ended": "2026-12-14T17:33:44Z",
-   "level": "minor",
-   "started": "2026-12-13T21:43:07Z",
-   "svc": "chatgpt",
-   "title": "Elevated error rates in ChatGPT, Codex"
-  },
-  {
-   "ended": "2026-12-13T21:06:16Z",
-   "level": "minor",
-   "started": "2026-12-13T19:13:26Z",
-   "svc": "github",
-   "title": "Incident with Webhooks"
-  },
-  {
-   "ended": "2026-12-14T04:35:55Z",
-   "level": "minor",
-   "started": "2026-12-13T18:57:30Z",
-   "svc": "azure",
-   "title": "Azure Storage experiencing issues across multiple regions"
-  },
-  {
-   "ended": "2026-12-14T04:56:26Z",
-   "level": "minor",
-   "started": "2026-12-13T17:49:29Z",
-   "svc": "box",
-   "title": "[Medium] Issues with Box for Office"
   },
   {
    "ended": "",
@@ -387,7 +310,7 @@
    "level": "ok",
    "name": "Amazon Web Services",
    "notes": [
-    "Problems reported in other regions (UAE and Bahrain), which are unlikely to affect UK users."
+    "Problems reported in other regions (Frankfurt, UAE and Bahrain), which are unlikely to affect UK users."
    ],
    "source": "official"
   },
@@ -441,18 +364,10 @@
    "source": "official"
   },
   "claude": {
-   "items": [
-    {
-     "detail": "Claude Code on the web and Claude Cowork sessions are working normally again, and we are continuing to monitor with our upstream cloud provider. A small share of sessions that were active between 10:54 and 11:30 UTC on December 27 may…",
-     "started": "2026-12-27T11:21:30Z",
-     "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
-     "url": "https://stspg.io/228ghwd6fym2"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Claude (Anthropic)",
    "notes": [],
-   "since": "2026-12-27T11:21:30Z",
    "source": "official"
   },
   "cloudflare": {
@@ -752,10 +667,16 @@
   "sage": {
    "items": [
     {
-     "detail": "We will continue to monitor the issue for the ABSA customers in South Africa for the incoming days. The issue is resolved for Spanish customers and they are no longer experiencing issues connecting with their banks and receiving…",
-     "started": "2026-12-15T11:31:22Z",
+     "detail": "We have identified the cause of the issue and are working on a fix. We apologise for any inconvenience this might cause.",
+     "started": "2026-12-28T12:17:56Z",
+     "title": "Sage Global KnowledgeBase - Major Outage",
+     "url": "https://stspg.io/q8hlh3tbgkwx"
+    },
+    {
+     "detail": "Hemos identificado que un subconjunto de clientes en España está experimentando problemas al intentar volver a autenticarse con sus bancos. Los clientes se quedan bloqueados en el paso de validación de sus credenciales con el banco…",
+     "started": "2026-12-28T10:44:26Z",
      "title": "Banking Service - Partial Outage",
-     "url": "https://stspg.io/xjc5qwyy3dv2"
+     "url": "https://stspg.io/ptyd3dkv6711"
     },
     {
      "detail": "We are continue to investigate this issue. If you are expriencing it as a temporary workaround, please follow the steps described in the following knowledge article. We apologise for any inconvenience this might cause.",
@@ -764,7 +685,7 @@
      "url": "https://stspg.io/s347qk0n3587"
     }
    ],
-   "level": "minor",
+   "level": "major",
    "name": "Sage",
    "notes": [],
    "since": "2026-11-23T15:23:22Z",
@@ -1116,15 +1037,15 @@
    "n90": 21
   },
   "claude": {
-   "m30": 7952,
-   "m90": 16710,
+   "m30": 6096,
+   "m90": 16721,
    "n30": 8,
    "n90": 11
   },
   "cloudflare": {
-   "m30": 270,
+   "m30": 146,
    "m90": 1691,
-   "n30": 2,
+   "n30": 1,
    "n90": 5
   },
   "companies-house": {
@@ -1134,9 +1055,9 @@
    "n90": 2
   },
   "creditsafe": {
-   "m30": 8459,
-   "m90": 12689,
-   "n30": 4,
+   "m30": 10303,
+   "m90": 14555,
+   "n30": 3,
    "n90": 4
   },
   "discord": {
@@ -1176,9 +1097,9 @@
    "n90": 6
   },
   "govnotify": {
-   "m30": 510,
+   "m30": 304,
    "m90": 664,
-   "n30": 2,
+   "n30": 1,
    "n90": 2
   },
   "govpay": {
@@ -1188,7 +1109,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 30341,
+   "m30": 28475,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1230,9 +1151,9 @@
    "n90": 5
   },
   "onelogin": {
-   "m30": 165,
+   "m30": 0,
    "m90": 229,
-   "n30": 1,
+   "n30": 0,
    "n90": 1
   },
   "onepassword": {
@@ -1255,7 +1176,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 54648,
+   "m90": 56515,
    "n30": 1,
    "n90": 2
   },
@@ -1272,8 +1193,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 25213,
-   "m90": 25213,
+   "m30": 27080,
+   "m90": 27080,
    "n30": 1,
    "n90": 1
   },
@@ -1315,7 +1236,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 54418,
+   "m90": 56285,
    "n30": 1,
    "n90": 1
   },
