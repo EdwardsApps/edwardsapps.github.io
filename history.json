@@ -1161,6 +1161,13 @@
    "started": "2026-12-26T19:40:49Z",
    "svc": "godaddy",
    "title": "Terminal API error"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-27T11:21:30Z",
+   "svc": "claude",
+   "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

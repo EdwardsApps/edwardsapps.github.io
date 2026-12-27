@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-27T11:12:51Z",
+ "attempted_at": "2026-12-27T13:06:13Z",
  "banners": [],
- "checked_at": "2026-12-27T11:12:51Z",
+ "checked_at": "2026-12-27T13:06:13Z",
  "counts": {
   "major": 0,
-  "minor": 4,
-  "ok": 72,
+  "minor": 5,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-27T11:21:30Z",
+   "svc": "claude",
+   "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive"
+  },
   {
    "ended": "2026-12-26T22:38:05Z",
    "level": "minor",
@@ -434,10 +441,18 @@
    "source": "official"
   },
   "claude": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Claude Code on the web and Claude Cowork sessions are working normally again, and we are continuing to monitor with our upstream cloud provider. A small share of sessions that were active between 10:54 and 11:30 UTC on December 27 may…",
+     "started": "2026-12-27T11:21:30Z",
+     "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+     "url": "https://stspg.io/228ghwd6fym2"
+    }
+   ],
+   "level": "minor",
    "name": "Claude (Anthropic)",
    "notes": [],
+   "since": "2026-12-27T11:21:30Z",
    "source": "official"
   },
   "cloudflare": {
@@ -661,9 +676,7 @@
    "items": [],
    "level": "ok",
    "name": "monday.com",
-   "notes": [
-    "Planned maintenance under way: Scheduled Maintenance on the AU Server"
-   ],
+   "notes": [],
    "source": "official"
   },
   "monzo": {
@@ -1103,10 +1116,10 @@
    "n90": 21
   },
   "claude": {
-   "m30": 7961,
-   "m90": 16606,
-   "n30": 7,
-   "n90": 10
+   "m30": 7952,
+   "m90": 16710,
+   "n30": 8,
+   "n90": 11
   },
   "cloudflare": {
    "m30": 270,
@@ -1121,8 +1134,8 @@
    "n90": 2
   },
   "creditsafe": {
-   "m30": 8458,
-   "m90": 12575,
+   "m30": 8459,
+   "m90": 12689,
    "n30": 4,
    "n90": 4
   },
@@ -1163,7 +1176,7 @@
    "n90": 6
   },
   "govnotify": {
-   "m30": 624,
+   "m30": 510,
    "m90": 664,
    "n30": 2,
    "n90": 2
@@ -1175,7 +1188,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 30455,
+   "m30": 30341,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1217,7 +1230,7 @@
    "n90": 5
   },
   "onelogin": {
-   "m30": 229,
+   "m30": 165,
    "m90": 229,
    "n30": 1,
    "n90": 1
@@ -1242,7 +1255,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 54535,
+   "m90": 54648,
    "n30": 1,
    "n90": 2
   },
@@ -1259,8 +1272,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 25100,
-   "m90": 25100,
+   "m30": 25213,
+   "m90": 25213,
    "n30": 1,
    "n90": 1
   },
@@ -1302,7 +1315,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 54305,
+   "m90": 54418,
    "n30": 1,
    "n90": 1
   },
