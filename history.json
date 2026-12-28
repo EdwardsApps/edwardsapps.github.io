@@ -1168,6 +1168,13 @@
    "started": "2026-12-27T11:21:30Z",
    "svc": "claude",
    "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-28T20:15:38Z",
+   "svc": "zoom",
+   "title": "Service Degradation Affecting Zoom Android clients downloaded through Intune."
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

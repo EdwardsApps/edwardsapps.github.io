@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-28T20:12:54Z",
+ "attempted_at": "2026-12-28T23:40:28Z",
  "banners": [],
- "checked_at": "2026-12-28T20:12:54Z",
+ "checked_at": "2026-12-28T23:40:28Z",
  "counts": {
-  "major": 1,
-  "minor": 3,
-  "ok": 72,
+  "major": 0,
+  "minor": 5,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-28T20:15:38Z",
+   "svc": "zoom",
+   "title": "Service Degradation Affecting Zoom Android clients downloaded through Intune."
+  },
   {
    "ended": "2026-12-27T13:16:33Z",
    "level": "minor",
@@ -225,13 +232,6 @@
    "started": "2026-12-14T23:26:17Z",
    "svc": "chatgpt",
    "title": "Delays opening and sharing files in ChatGPT"
-  },
-  {
-   "ended": "2026-12-14T21:08:44Z",
-   "level": "minor",
-   "started": "2026-12-14T15:41:04Z",
-   "svc": "discord",
-   "title": "Affected: Tax Calculation Service"
   },
   {
    "ended": "2026-12-15T01:55:08Z",
@@ -667,10 +667,10 @@
   "sage": {
    "items": [
     {
-     "detail": "We have identified the cause of the issue and are working on a fix. We apologise for any inconvenience this might cause.",
-     "started": "2026-12-28T12:17:56Z",
-     "title": "Sage Global KnowledgeBase - Major Outage",
-     "url": "https://stspg.io/q8hlh3tbgkwx"
+     "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
+     "started": "2026-12-28T22:29:11Z",
+     "title": "Sage.com Websites - Partial Outage",
+     "url": "https://stspg.io/16mt3s67zt4z"
     },
     {
      "detail": "Hemos identificado que un subconjunto de clientes en España está experimentando problemas al intentar volver a autenticarse con sus bancos. Los clientes se quedan bloqueados en el paso de validación de sus credenciales con el banco…",
@@ -685,7 +685,7 @@
      "url": "https://stspg.io/s347qk0n3587"
     }
    ],
-   "level": "major",
+   "level": "minor",
    "name": "Sage",
    "notes": [],
    "since": "2026-11-23T15:23:22Z",
@@ -796,7 +796,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "4 smaller notices on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -878,10 +878,18 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "The service degradation with Zoom Android client 7.2.5 downloaded through Intune has been successfully resolved. Our team will continue to monitor the situation closely and keep you informed of any further developments.",
+     "started": "2026-12-28T20:15:38Z",
+     "title": "Service Degradation Affecting Zoom Android clients downloaded through Intune.",
+     "url": "https://stspg.io/b8fpb3z71xrv"
+    }
+   ],
+   "level": "minor",
    "name": "Zoom",
    "notes": [],
+   "since": "2026-12-28T20:15:38Z",
    "source": "official"
   }
  },
@@ -1037,7 +1045,7 @@
    "n90": 21
   },
   "claude": {
-   "m30": 6096,
+   "m30": 5889,
    "m90": 16721,
    "n30": 8,
    "n90": 11
@@ -1055,8 +1063,8 @@
    "n90": 2
   },
   "creditsafe": {
-   "m30": 10303,
-   "m90": 14555,
+   "m30": 10511,
+   "m90": 14763,
    "n30": 3,
    "n90": 4
   },
@@ -1109,7 +1117,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 28475,
+   "m30": 28267,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1176,7 +1184,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 56515,
+   "m90": 56723,
    "n30": 1,
    "n90": 2
   },
@@ -1193,8 +1201,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 27080,
-   "m90": 27080,
+   "m30": 27287,
+   "m90": 27287,
    "n30": 1,
    "n90": 1
   },
@@ -1236,7 +1244,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 56285,
+   "m90": 56493,
    "n30": 1,
    "n90": 1
   },
@@ -1253,10 +1261,10 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 9159,
-   "m90": 9804,
-   "n30": 13,
-   "n90": 15
+   "m30": 9363,
+   "m90": 10008,
+   "n30": 14,
+   "n90": 16
   }
  },
  "tracking_since": "2026-11-17T20:55:16Z",
