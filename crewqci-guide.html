@@ -67,7 +67,7 @@
         <img class="app-icon" src="img/product-crewqci.png" alt="" width="72" height="72">
         <p class="kicker">CrewQCI · User guide</p>
         <h1>How to use CrewQCI.</h1>
-        <p class="lede">Every page of the app, step by step — from your first sign-in to invoices, applications for payment, retentions and the credit control that shows you who to chase. Each chapter ends with fixes for the things that trip people up.</p>
+        <p class="lede">Every page of the app, step by step — from your first sign-in to invoices, applications for payment, retentions and the credit control that chases what you are owed. Each chapter ends with fixes for the things that trip people up.</p>
         <p class="guide-meta"><span>Updated <strong>December 2026</strong></span><span>Applies to <strong>CrewQCI on the web and installed</strong></span><span>Also available in print — download below</span></p>
         <div class="cta-row">
           <a class="button button-primary" href="downloads/crewqci-user-guide.pdf">Download as PDF</a>
@@ -155,7 +155,7 @@
       <article class="guide-article">
       <section id="what-is-crewqci" aria-labelledby="what-is-crewqci-h">
         <h2 id="what-is-crewqci-h">What CrewQCI is<a class="anchor-link" href="#what-is-crewqci" aria-label="Link to this section">#</a></h2>
-        <p>CrewQCI runs the commercial side of a construction or trade business from first enquiry to cleared payment. One chain of records carries the whole story: a <strong>lead</strong> (an enquiry) becomes a <strong>quote</strong> (a price), a won quote becomes a <strong>contract</strong> (the job), and against the contract you raise <strong>invoices, credit notes, proformas and applications for payment</strong> as branded PDFs. From there, <strong>credit control</strong> shows you who to chase, with the reminders, chasers, statements and retention requests ready to send, on a ladder you set.</p>
+        <p>CrewQCI runs the commercial side of a construction or trade business from first enquiry to cleared payment. One chain of records carries the whole story: a <strong>lead</strong> (an enquiry) becomes a <strong>quote</strong> (a price), a won quote becomes a <strong>contract</strong> (the job), and against the contract you raise <strong>invoices, credit notes, proformas and applications for payment</strong> as branded PDFs. From there, <strong>credit control</strong> shows you who to chase, with the reminders, chasers, statements and retention requests ready to send by hand or, once you switch them on, by themselves, on a ladder you set.</p>
         <p>Because it's one chain, nothing is retyped: details entered on the lead flow to the quote, the contract and every document, and a correction made once is pushed everywhere. Everyone in your company works from the same registers at the same time — two people can be in it at once without overwriting each other.</p>
         <figure class="guide-shot">
           <a class="shot-link" href="img/shots/crewqci-overview.webp"><img class="feature-shot" src="img/shots/crewqci-overview.webp" width="1400" height="470" loading="lazy" alt="CrewQCI's overview: tiles for leads, quotes, contracts, invoicing, proformas and applications, retentions, clients and credit control"></a>
@@ -431,6 +431,9 @@
           <li>Click <span class="ui">Save</span>. The <span class="ui">Chase-ups</span> column (switch it on under <span class="ui">Columns</span>) shows the count per quote.</li>
         </ol>
 
+        <h3 id="quotes-auto">Following up quotes by email<a class="anchor-link" href="#quotes-auto" aria-label="Link to this section">#</a></h3>
+        <p>The <span class="ui">Chasing</span> tab on the Quotes page lists the quotes due a follow-up email, for you to read and send. To have them go by themselves each morning after 7am, tick <span class="ui">Send chasers automatically</span> on the <span class="ui">Settings</span> tab there. It starts with the follow-ups that fall due from that day. Any due before then stay on the tab for you to send by hand.</p>
+
         <h3 id="quotes-win">Turning a won quote into a contract<a class="anchor-link" href="#quotes-win" aria-label="Link to this section">#</a></h3>
         <ol class="step-list">
           <li>Open the quote and click <span class="ui">Create contract</span> (bottom left of the dialog).</li>
@@ -540,11 +543,12 @@
         </ol>
         <p>Brand-new companies (not past clients) are added with <span class="ui">New prospect</span> — they carry a gold <span class="ui">New</span> badge and always show on the list. <span class="ui">Remove</span> takes a prospect off the list without deleting anything — it stays on file and can come back.</p>
 
-        <h3 id="prospecting-email">The top prospects email<a class="anchor-link" href="#prospecting-email" aria-label="Link to this section">#</a></h3>
-        <p>CrewQCI can put its "Top prospects this week" list in an email: follow-ups promised for the week (overdue ones flagged red) plus the best-value clients nobody has rung. <strong>It does not go out by itself yet</strong>, even with <span class="ui">Send Monday email</span> turned on. An administrator sends themselves a copy from <span class="path">Settings → Prospecting</span>:</p>
+        <h3 id="prospecting-email">The Monday-morning email<a class="anchor-link" href="#prospecting-email" aria-label="Link to this section">#</a></h3>
+        <p>CrewQCI can email you a "Top prospects this week" list every Monday from 7am: follow-ups promised for the week (overdue ones flagged red) plus the best-value clients nobody has rung. It is off until you switch it on, under <span class="path">Settings → Prospecting</span>:</p>
         <ol class="step-list">
           <li>Set the <span class="ui">Prospecting period (months)</span> — not worked for in this long means due a call — plus <span class="ui">Ignore below (£ historic work)</span> and <span class="ui">Top prospects in the email</span>.</li>
-          <li>Click <span class="ui">Save changes</span>, then <span class="ui">Test</span> to send the list to yourself.</li>
+          <li>Turn on <span class="ui">Send Monday email</span> and fill in <span class="ui">Email goes to</span> or <span class="ui">Copied to</span>. With no address in either, no email is sent.</li>
+          <li>Click <span class="ui">Test</span> to send yourself a sample, then <span class="ui">Save changes</span>.</li>
         </ol>
         <div class="callout"><strong>Tip</strong>The email and the page use the same engine, so the list always matches what you find when you open Prospecting.</div>
 
@@ -552,7 +556,7 @@
         <div class="ts-list">
           <details class="ts-item" id="ts-prospecting-no-email">
             <summary>No Monday email arrives</summary>
-            <div class="ts-body"><p class="ts-cause">CrewQCI does not send it by itself yet, whatever the <span class="ui">Send Monday email</span> switch says.</p><p>Open the Prospecting page for the same list, or press <span class="ui">Test</span> in <span class="path">Settings → Prospecting</span> to email it to yourself.</p></div>
+            <div class="ts-body"><p class="ts-cause">Either <span class="ui">Send Monday email</span> is off, or there is no address in <span class="ui">Email goes to</span> or <span class="ui">Copied to</span>. There may also have been nobody to ring that week.</p><p>In <span class="path">Settings → Prospecting</span>, switch the email on, fill in an address and click <span class="ui">Save changes</span>. Use <span class="ui">Test</span> to check it reaches you.</p></div>
           </details>
           <details class="ts-item" id="ts-prospecting-forbidden">
             <summary>The Test button reports "Forbidden"</summary>
@@ -845,8 +849,9 @@
         <ol class="step-list">
           <li>Click the eye icon on a row (<span class="ui">Read the email before it goes</span>) — the preview shows the To address, subject and the exact email.</li>
           <li>Click <span class="ui">Send now</span> — or, for a batch, tick clients and click <span class="ui">Send N chasers</span>. <span class="step-detail">The toast reports the outcome per client: "5 sent, 1 skipped, 1 failed".</span> A batch of more than one client also emails the <span class="ui">Daily run summary to</span> address a report of what went out, with “— sent by hand” on the end of the subject. <span class="step-detail">Sending one client's chaser on its own doesn't raise a summary.</span></li>
+          <li>Or switch automatic sending on and let the morning run do it. See <a href="#daily-run">sending by itself</a>.</li>
         </ol>
-        <p>The <span class="ui">Dry run</span> button works out what sending today's whole list would do — "would send N chasers covering £X, hold back N, and send N statements" — without sending a thing. The <span class="ui">History</span> button shows the audit trail: every email Sent (green), Test (blue), Failed (red) or Skipped (grey), so "why didn't this client get chased?" is always answerable.</p>
+        <p>The <span class="ui">Dry run</span> button tells you what is due to go by itself today: how many chasers, covering how much, how many are held back and how many are left for you to send by hand. Nothing is sent. The <span class="ui">History</span> button shows the audit trail: every email Sent (green), Test (blue), Failed (red) or Skipped (grey), so "why didn't this client get chased?" is always answerable.</p>
 
         <h3 id="chasing-resend">Resending one that bounced<a class="anchor-link" href="#chasing-resend" aria-label="Link to this section">#</a></h3>
         <p>When a chaser bounces or lands with the wrong person, you don't have to wait for the next stage. Open <span class="ui">History</span> and click the paper-plane icon at the end of any chaser or statement row (<span class="ui">Resend this email — pick or type the address</span>). It appears on reminders and statements that actually went out; skipped rows have nothing to resend.</p>
@@ -903,15 +908,16 @@
 
       <section id="chase-settings" aria-labelledby="chase-settings-h">
         <h2 id="chase-settings-h">Setting credit control up safely<a class="anchor-link" href="#chase-settings" aria-label="Link to this section">#</a></h2>
-        <p>Letting software email your customers about money is a big step, so the safeguards came first. Nothing goes to a client until somebody presses Send, and you can prove the whole setup to yourself before a single client hears from it. The recommended order:</p>
+        <p>Letting software email your customers about money is a big step, so the safeguards came first. Nothing goes to a client until you press Send or switch automatic sending on, and you can prove the whole setup to yourself before a single client hears from it. The recommended order:</p>
         <ol class="step-list">
           <li>Under <span class="path">Settings → Who it comes from</span>, fill in the <span class="ui">Reply-to address</span> — nothing sends without one — and the <span class="ui">From name</span>. <span class="step-detail">Left blank, the From name falls back to your company name from the document settings; if both are blank, nothing sends.</span></li>
           <li>Put your own address in <span class="ui">Test address</span>. From now on <em>every</em> chaser and statement is redirected to you and logged as a Test — nothing can reach a client while it's set.</li>
-          <li>On the Chasing tab, press <span class="ui">Dry run</span> to see exactly what sending today's list would do.</li>
+          <li>On the Chasing tab, press <span class="ui">Dry run</span> to see what would go by itself today.</li>
           <li>Set the <span class="ui">Chase start date</span> to your switchover day. Invoices due before it stay off the chasing list, so your entire back book isn't sent final notices. <span class="step-detail">That older debt stays visible on the page and on statements, to be dealt with by hand.</span></li>
           <li>Read a few emails with the eye icon and send one or two to yourself.</li>
           <li>Fill in accounts emails for any clients flagged in the "no email address" warning.</li>
           <li>Clear the <span class="ui">Test address</span> and save. That's go-live: from now on, pressing Send reaches the client.</li>
+          <li>If you want chasers to go by themselves, tick <span class="ui">Send chasers automatically</span> and save. <span class="step-detail">You can do this before clearing the test address, to see for a few mornings what would have gone.</span></li>
         </ol>
         <div class="callout"><strong>Sent once, guaranteed</strong>Every email is written to a log, and that log is what stops a stage firing twice. Emails sent in test mode don't count as "chased" — once live, those invoices still get their real chaser. And an invoice arriving already 90 days overdue gets <em>one</em> final notice, not the whole ladder in reverse.</div>
 
@@ -920,19 +926,22 @@
         <p>The <span class="ui">Chase ladder</span> itself is fully editable: each stage has a name, its timing in days relative to the due date (negative = before it falls due), a tone (Friendly / Firm / Final), subject, opening and closing paragraphs, an on/off switch, and an optional attached statement. A stage timed before the due date carries the reminder "7 days before due · not sent on On Receipt invoices", because that rung never applies to them however you word it. Placeholders like <span class="ui">{client}</span>, <span class="ui">{total}</span>, <span class="ui">{count}</span> and <span class="ui">{oldestDays}</span> fill in automatically — with grammar helpers so the wording reads right for one invoice or several.</p>
         <p>The <span class="ui">Who it comes from</span> card carries the sign-off (name, title, phone), an internal copy address, the <span class="ui">Daily run summary to</span> address, and small print for the foot of every email.</p>
 
-        <h3 id="daily-run">Nothing is sent by itself yet<a class="anchor-link" href="#daily-run" aria-label="Link to this section">#</a></h3>
-        <p>The Settings tab has switches for sending chasers, statements, retention requests and thank-yous automatically. CrewQCI does not run anything on a timer yet, so turning them on does not send anything. Open Credit Control, look through the list and press Send.</p>
-        <p>In CrewBook, the same goes for invoice chasers, statements, retention requests and thank-yous.</p>
+        <h3 id="daily-run">Sending by itself each morning<a class="anchor-link" href="#daily-run" aria-label="Link to this section">#</a></h3>
+        <p>Everything here is off until you switch it on. Chasers, statements, retention requests and thank-yous each have their own switch on the Settings tab, and you can turn on any of them without the others. They go out each morning from 7am UK time, under your company name.</p>
+        <p><strong>It starts from the day you switch it on.</strong> Only reminders that fall due from that day go by themselves. Anything already due stays on the list for you to send by hand, so your old debt isn't all emailed at once. The same goes when you clear the test address. Clients who have promised to pay, are in dispute or are on hold are left alone.</p>
+        <p>Statements go on the <span class="ui">Day of the month</span> you choose, starting with the next one. Thank-yous go the morning after an invoice is marked paid. With <span class="ui">Weekdays only</span> ticked, chasers and retention requests wait until Monday.</p>
+        <p>The <span class="ui">Daily run summary to</span> address is told what went out, what was held back and why, and anything that failed. A quiet working day still gets its summary, so silence means something is wrong. You can still send anything by hand.</p>
+        <div class="callout"><strong>In CrewBook</strong>It works the same way, except that statements, retention requests and thank-yous need <span class="ui">Send chasers automatically</span> on as well as their own switch.</div>
 
         <h3 id="chase-settings-fix">If something's not right<a class="anchor-link" href="#chase-settings-fix" aria-label="Link to this section">#</a></h3>
         <div class="ts-list">
           <details class="ts-item" id="ts-cc-off-banner">
-            <summary>"Automatic chasing is switched off — nothing goes out on its own."</summary>
-            <div class="ts-body"><p class="ts-cause">The switch <span class="ui">Send chasers automatically</span> is off. That's not a fault.</p><p>Everything on the page is sent by hand, and works with the switch off. Turning it on does not send anything by itself yet.</p></div>
+            <summary>"Nothing goes until you press Send."</summary>
+            <div class="ts-body"><p class="ts-cause">Automatic sending is off. That's how every company starts, and it isn't a fault.</p><p>Everything on the page can still be sent by hand. To have it go by itself, use the switches on the Settings tab, ideally after following the steps above. CrewBook words this notice "Automatic chasing is switched off."</p></div>
           </details>
           <details class="ts-item" id="ts-cc-no-summary">
             <summary>No daily summary email arrives</summary>
-            <div class="ts-body"><p class="ts-cause">There is no daily run yet, so there is no daily summary. A summary is emailed only after you send chasers to more than one client at once.</p><p>If you sent a batch and no summary came, check <span class="ui">Daily run summary to</span> under <span class="path">Settings → Who it comes from</span>. Blank means no summary.</p></div>
+            <div class="ts-body"><p class="ts-cause">With automatic sending on, a summary goes out every working morning, including the quiet ones. With it off, there is a summary only after you send chasers to more than one client at once.</p><p>Check that <span class="ui">Daily run summary to</span> has an address under <span class="path">Settings → Who it comes from</span>, and that the <span class="ui">From name</span> and <span class="ui">Reply-to address</span> on the same card are filled in. Without those, nothing is sent.</p></div>
           </details>
           <details class="ts-item" id="ts-cc-never-chase-missed">
             <summary>A client on the "Never chase" list still got chased</summary>
@@ -947,7 +956,7 @@
 
       <section id="statements" aria-labelledby="statements-h">
         <h2 id="statements-h">Statements of account<a class="anchor-link" href="#statements" aria-label="Link to this section">#</a></h2>
-        <p>A statement lists a client's every open item with a running balance, the aged summary and any unallocated credit notes, on a PDF matching your invoice layout. The <span class="ui">Statements</span> tab lists them, ready to send.</p>
+        <p>A statement lists a client's every open item with a running balance, the aged summary and any unallocated credit notes, on a PDF matching your invoice layout. The <span class="ui">Statements</span> tab lists them, ready to send, or they can go by themselves once a month.</p>
         <figure class="guide-shot">
           <a class="shot-link" href="img/shots/crewqci-statements-list.webp"><img class="feature-shot" src="img/shots/crewqci-statements-list.webp" width="1400" height="404" loading="lazy" alt="CrewQCI's statements list: a button to send four statements, and four client accounts with their open items, overdue amount, balance due and when they were last sent"></a>
           <figcaption>The Statements tab — who gets one, what they owe, and when they were last sent.</figcaption>
@@ -955,19 +964,20 @@
         <ol class="step-list">
           <li>Click the eye icon (<span class="ui">Preview the statement</span>) — the dialog has two tabs, <span class="ui">Statement PDF</span> and <span class="ui">Covering email</span> — then <span class="ui">Print</span>, <span class="ui">Download PDF</span> or <span class="ui">Email statement</span>.</li>
           <li>For month-end in bulk: tick the clients and click <span class="ui">Send N statements</span> — the button shows the combined balance in brackets as a sanity check before 200 emails leave the building.</li>
+          <li>To have them go by themselves, turn on <span class="ui">Send statements automatically</span> under the Settings tab and pick the <span class="ui">Day of the month</span> (1 to 28). They start with the next one.</li>
         </ol>
-        <div class="callout"><strong>Good to know</strong>Statements do not go out by themselves yet, so put a reminder in your calendar for month-end. A client whose unallocated credit covers their balance is skipped with "Account in credit — nothing owing": sending would ask them to pay a negative number.</div>
+        <div class="callout"><strong>Good to know</strong>A client whose unallocated credit covers their balance is skipped with "Account in credit — nothing owing": sending would ask them to pay a negative number.</div>
       </section>
 
       <section id="retention-chasing" aria-labelledby="retention-chasing-h">
         <h2 id="retention-chasing-h">Retention release requests<a class="anchor-link" href="#retention-chasing" aria-label="Link to this section">#</a></h2>
         <p>Retention that has passed its release date gets its own tab — deliberately <em>not</em> part of the chase ladder. The client has done nothing wrong, so the email is a level, polite request. The tab lists who is due one, at most once per client every 30 days (configurable), until the register records the money returned. Amounts exclude VAT, and part returns are already netted off.</p>
-        <p>Each client gets one request listing <strong>one line per contract</strong>. Retention is released per contract, so a contract only appears once the release date of its <em>last</em> invoice has passed. Each line carries what a quantity surveyor needs to release the money — your contract number, the site and the client's purchase order — with the invoices the retention was deducted from underneath. Search by client, account code, contract, site or invoice number. Preview with the eye icon and <span class="ui">Send request</span>, or tick clients and <span class="ui">Send N requests</span> — a manual send deliberately overrides the spacing rule when you need to ask again sooner.</p>
+        <p>Each client gets one request listing <strong>one line per contract</strong>. Retention is released per contract, so a contract only appears once the release date of its <em>last</em> invoice has passed. Each line carries what a quantity surveyor needs to release the money — your contract number, the site and the client's purchase order — with the invoices the retention was deducted from underneath. Search by client, account code, contract, site or invoice number. Preview with the eye icon and <span class="ui">Send request</span>, or tick clients and <span class="ui">Send N requests</span> — a manual send deliberately overrides the spacing rule when you need to ask again sooner. To have requests go by themselves, turn on <span class="ui">Request release automatically</span> under the Settings tab. It covers contracts whose release date falls from the day you switch it on.</p>
       </section>
 
       <section id="thank-yous" aria-labelledby="thank-yous-h">
         <h2 id="thank-yous-h">Thank-yous and review requests<a class="anchor-link" href="#thank-yous" aria-label="Link to this section">#</a></h2>
-        <p>The one credit-control email that's good news: a short thank-you when a client settles up — listed for you from invoices marked Paid within the look-back window, and sent, when you press Send, to the main contact (the person who had the work done) rather than the purchase ledger. Where the throttle allows, it also asks for a Google, Yell or Facebook review while the job is still fresh — a client can be thanked every time they pay, but is asked for a review at most once every 180 days (configurable), so repeat customers are never pestered.</p>
+        <p>The one credit-control email that's good news: a short thank-you when a client settles up — listed for you from invoices marked Paid within the look-back window, and sent, by hand or by itself the next morning if you switch it on, to the main contact (the person who had the work done) rather than the purchase ledger. Where the throttle allows, it also asks for a Google, Yell or Facebook review while the job is still fresh — a client can be thanked every time they pay, but is asked for a review at most once every 180 days (configurable), so repeat customers are never pestered.</p>
         <p>On the <span class="ui">Thank yous</span> tab, a green star in the Review column means this email will ask for a review; a grey crossed star means "asked recently — the thank-you goes without". Several invoices settled in one payment produce one thank-you listing them all, and nothing is ever thanked for twice.</p>
         <div class="callout"><strong>The amount shown is what you received, not what you invoiced.</strong> Retention withheld and any discount taken are deducted, so the figure in the email matches what actually reached the bank. An invoice where nothing was received is left out of the thank-you altogether.</div>
         <p>Only real payment evidence puts an invoice in the queue: the date it was marked Paid, or failing that the date of the last payment recorded against it. An invoice marked Paid with neither is never thanked for — so editing an old settled invoice, syncing its contract details or adding a note won't drag it back into the list.</p>
@@ -1252,7 +1262,7 @@
           <li><strong>The dropdown lists</strong> — Sectors, Lead Sources, Payment Terms, Quote Statuses and Sales People. Type a value and press Enter to add; click the × on a tag to remove. These drive the dropdowns across the whole pipeline.</li>
           <li><strong>Sector nominal codes</strong> — one Sage sales nominal per sector, used when invoices export. A blank sector falls back to the client's default nominal, then 4000.</li>
           <li><strong>Document settings</strong> — the two cards that print on everything: <span class="ui">Company details (documents)</span> (name, address, VAT/UTR/company registration numbers, registered office, phone, email) and <span class="ui">Bank &amp; document text</span> (bank details, disputes footer, draft notifications email, logo URL, proforma footer lines). Fill these in before issuing documents — blank fields are simply left off.</li>
-          <li><strong>Prospecting</strong> — the reconnection-call options and the top prospects email, covered in <a href="#prospecting">Prospecting</a>.</li>
+          <li><strong>Prospecting</strong> — the reconnection-call options and the Monday email, covered in <a href="#prospecting">Prospecting</a>.</li>
           <li><strong>Clients</strong> — the card at the top links straight to the client register.</li>
           <li><strong>Lifetime lead-source attribution — backfill</strong> — a one-off migration, shown to Super Admins only. See below.</li>
         </ul>
@@ -1406,7 +1416,7 @@
         </ul>
         <h3>Setting credit control up safely</h3>
         <ul>
-          <li><a href="#ts-cc-off-banner">"Automatic chasing is switched off — nothing goes out on its own."</a></li>
+          <li><a href="#ts-cc-off-banner">"Nothing goes until you press Send."</a></li>
           <li><a href="#ts-cc-no-summary">No daily summary email arrives</a></li>
           <li><a href="#ts-cc-never-chase-missed">A client on the "Never chase" list still got chased</a></li>
           <li><a href="#ts-cc-first-run">Red warning: "N clients would go straight to a final notice."</a></li>
@@ -1489,7 +1499,7 @@
           </details>
           <details class="ts-item faq-q" id="faq-will-it-email-clients">
             <summary>Will CrewQCI email my clients without me knowing?</summary>
-            <div class="ts-body"><p>No. Chasers, statements and documents are only emailed when somebody presses Send. While a test address is set, every chaser and statement is redirected to you, and the <a href="#chase-settings">set-up checklist</a> lets you prove the whole setup before a single client hears from it.</p></div>
+            <div class="ts-body"><p>No. Chasers and statements go when you press Send, or by themselves if you have switched automatic sending on, which is off to begin with. Documents are only ever emailed when you press Send. While a test address is set, every chaser and statement is redirected to you, and the <a href="#chase-settings">set-up checklist</a> lets you prove the whole setup before a single client hears from it.</p></div>
           </details>
           <details class="ts-item faq-q" id="faq-data-out">
             <summary>Can I get my data out?</summary>
