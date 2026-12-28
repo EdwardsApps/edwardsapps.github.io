@@ -555,7 +555,7 @@
         <p>A job worked at night is booked as a night job, so it is never taken for a day job and its crew are paid for it as a shift of its own. A night job is dated the day the night starts.</p>
         <ul>
           <li><strong>Booking one.</strong> In Day View press <span class="ui">Night work</span> at the top to bring up the Night Work panel, then <span class="ui">Add night job</span>. Or tick <span class="ui">Night work</span> when adding any job, or in <span class="ui">Job Edit → Job Setup</span> on a job already booked. Untick it to make the job a day job again.</li>
-          <li><strong>Where it shows.</strong> Night jobs sit in the dark Night Work panel beneath the day's jobs in Day View, carry a dark <span class="ui">Night work</span> band on the Calendar, and say NIGHT WORK in the WhatsApp to the crew and in the co-ordinator's morning email.</li>
+          <li><strong>Where it shows.</strong> Night jobs sit in the dark Night Work panel beneath the day's jobs in Day View, carry a dark <span class="ui">Night work</span> band on the Calendar, and say NIGHT WORK in the WhatsApp to the crew.</li>
           <li><strong>Who can work tonight.</strong> In the Night Work panel, select the people who have said they can work that night. They appear under <span class="ui">Free tonight</span>, to press or drag onto the night job. A sun beside a name means they are on a day job that day as well, which is allowed.</li>
           <li><strong>Pay.</strong> A day job and a night job on the same date are two shifts, both paid: they are never shared out as halves of one day. Two night jobs in one night share the night between them, as two day jobs share a day.</li>
           <li><strong>What a night is worth.</strong> In <span class="ui">Settings</span>, <span class="ui">Night shift</span> says how many shifts a night counts as on wages: 1 pays it the same as a day, 1.5 time and a half, 2 a double shift. Left blank it is 1. People start on that figure when they are put on a night job, and anyone's shift can still be changed by hand.</li>
@@ -1000,7 +1000,7 @@
           </details>
           <details class="ts-item" id="ts-mi-no-rate">
             <summary>No standard rate fills in for a company vehicle</summary>
-            <div class="ts-body"><p class="ts-cause">The worker's engine size is missing from their record, the vehicle is electric (no advisory rate), or the rates haven't been fetched.</p><p>Set the vehicle type and engine size on the worker record; an admin can pull the latest rates via <span class="path">Settings → Fetch Fuel Rates</span> (a failed fetch never wipes the existing rates).</p></div>
+            <div class="ts-body"><p class="ts-cause">The worker's engine size is missing from their record, the vehicle is electric (no advisory rate), or this quarter's rate is missing.</p><p>Set the vehicle type and engine size on the worker record. The rates are the same for every company and CrewBook looks after them, so if one is missing, email <a href="mailto:contact@edwardsapps.co.uk">contact@edwardsapps.co.uk</a>.</p></div>
           </details>
           <details class="ts-item" id="ts-mi-address">
             <summary>"Could not find one of the addresses"</summary>
@@ -1325,7 +1325,6 @@
             </ul>
           </li>
           <li><strong>Suppliers → Sage</strong> — exports supplier records in the Sage template, stamping what's been sent.</li>
-          <li><strong>Backup &amp; Restore</strong> and <strong>HMRC Fuel Rates</strong> — below.</li>
         </ul>
         <div class="callout"><strong>Tip</strong>Several dashboard widgets hide themselves until configured here: the Supplier Tonnage strip needs tonnage suppliers, and the paver widgets need paver plant types. An "missing" widget usually just means an empty list.</div>
       </section>
@@ -1345,7 +1344,7 @@
         </ol>
 
         <h3 id="email-integration">Email<a class="anchor-link" href="#email-integration" aria-label="Link to this section">#</a></h3>
-        <p>No setup needed — notifications, wage summaries and sales documents are emailed automatically under your company name. If you'd rather sends came from your own mailbox, set the <span class="ui">Preferred connected mailbox</span> (Outlook or Gmail) and the <span class="ui">Sender name on emails</span>.</p>
+        <p>No setup needed. Notifications, wage summaries and sales documents are emailed under your company name by CrewBook's own mail service. Set the name people see in <span class="ui">Sender name on emails</span>. Sending from your own Outlook or Gmail mailbox is not available yet.</p>
 
         <h3 id="integrations-fix">If something's not right<a class="anchor-link" href="#integrations-fix" aria-label="Link to this section">#</a></h3>
         <div class="ts-list">
