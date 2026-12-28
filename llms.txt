@@ -5,7 +5,7 @@
 ## Apps
 
 - [SecuriBeacon](https://edwardsapps.co.uk/securibeacon.html): connected security operations, linking officers, control room staff and clients from shift assignment to approved reports.
-- [CrewBook](https://edwardsapps.co.uk/crewbook.html): job management for surfacing and groundworks contractors, covering scheduling, costing, invoicing, CIS, ONS construction survey figures and debt chasing.
+- [CrewBook](https://edwardsapps.co.uk/crewbook.html): job management for surfacing and groundworks contractors, covering scheduling, costing, invoicing, CIS, ONS construction survey figures and debt chasing, sent by hand or, once switched on, automatically each morning.
 - [CrewQCI](https://edwardsapps.co.uk/crewqci.html): sales pipeline and credit control for construction firms, covering leads, quotes, contracts, invoicing, applications for payment and retentions.
 - [Studiobooks](https://edwardsapps.co.uk/studiobooks.html): proposals, contracts, billing and a client portal for app studios.
 - [OurSpace](https://edwardsapps.co.uk/ourspace.html): shared household organiser for couples and families.
