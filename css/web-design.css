@@ -32,3 +32,16 @@
 .wd-rates li + li {margin-top:.55rem}
 .wd-charity {background:#ede6f8;border-radius:.8rem;padding:clamp(1.25rem,3vw,2.5rem);margin:2rem 0;scroll-margin-top:6rem}
 .wd-charity p {max-width:75ch}
+.wd-art img {height:auto}
+.wd-examples img,.wd-feature img {height:auto}
+.wd-price {max-width:45ch;margin:1rem 0 0;line-height:1.5}
+.wd-rates-three {grid-template-columns:repeat(3,1fr)}
+.wd-feature {display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:start}
+.wd-feature img {width:100%;border-radius:.85rem}
+.wd-feature p:first-child {margin-top:0}
+.wd-feature ul {padding-inline-start:1.2rem;list-style:disc}
+.wd-feature li + li {margin-top:.55rem}
+.contact-options-three {grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.wd-rates-three,.contact-options-three{grid-template-columns:1fr}}
+@media(max-width:700px){.wd-feature{grid-template-columns:1fr}}
+.wd-contact + p {margin-top:1rem}

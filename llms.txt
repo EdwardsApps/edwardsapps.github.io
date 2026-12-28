@@ -17,6 +17,8 @@ Current prices, free trials and where each app can be downloaded are on each app
 ## Services
 
 - [Website design and guide prices](https://edwardsapps.co.uk/web-design.html): standalone websites and websites that connect to an app.
+- [Websites for trades and contractors](https://edwardsapps.co.uk/trade-websites.html): what a trade website needs, with the Edwards Surfacing site as an example and guide prices.
+- [Websites and apps for charities](https://edwardsapps.co.uk/charity-websites.html): discounted prices for registered charities, with the Impact Buckingham site as an example.
 - [Custom builds](https://edwardsapps.co.uk/services.html): custom software for trades, contractors and charities, including internal tools, job trackers and integrations with Sage, Xero and WhatsApp.
 - [Request a proposal](https://edwardsapps.co.uk/enquiry.html)
 
