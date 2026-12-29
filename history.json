@@ -1189,6 +1189,13 @@
    "started": "2026-12-29T13:02:03Z",
    "svc": "monday",
    "title": "Investigating issues with our automations"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-29T15:40:12Z",
+   "svc": "slack",
+   "title": "Some users seeing outdated information in Slack"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

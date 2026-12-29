@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-29T15:38:28Z",
+ "attempted_at": "2026-12-30T10:57:01Z",
  "banners": [],
- "checked_at": "2026-12-29T15:38:28Z",
+ "checked_at": "2026-12-30T10:57:01Z",
  "counts": {
   "major": 0,
-  "minor": 4,
-  "ok": 72,
+  "minor": 5,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-29T15:40:12Z",
+   "svc": "slack",
+   "title": "Some users seeing outdated information in Slack"
+  },
   {
    "ended": "2026-12-29T14:15:44Z",
    "level": "minor",
@@ -199,46 +206,11 @@
    "title": "Investigating issues with item updates"
   },
   {
-   "ended": "2026-12-16T07:36:09Z",
-   "level": "minor",
-   "started": "2026-12-16T07:05:29Z",
-   "svc": "paypal",
-   "title": "Impact to REST APIs, Online Checkout, PayPal"
-  },
-  {
-   "ended": "2026-12-16T01:07:25Z",
-   "level": "major",
-   "started": "2026-12-16T00:57:09Z",
-   "svc": "asana",
-   "title": "Affected: App"
-  },
-  {
-   "ended": "2026-12-16T00:26:26Z",
-   "level": "major",
-   "started": "2026-12-16T00:16:13Z",
-   "svc": "asana",
-   "title": "Affected: App"
-  },
-  {
    "ended": "2026-12-18T22:20:02Z",
    "level": "minor",
    "started": "2026-12-15T17:48:05Z",
    "svc": "zoom",
    "title": "A Subset of users experiencing Issues with Inbound Calls for Zoom Contact Center in US region"
-  },
-  {
-   "ended": "2026-12-15T19:39:58Z",
-   "level": "major",
-   "started": "2026-12-15T17:20:04Z",
-   "svc": "vercel",
-   "title": "Errors sending notifications"
-  },
-  {
-   "ended": "2026-12-16T07:05:30Z",
-   "level": "minor",
-   "started": "2026-12-14T23:26:17Z",
-   "svc": "chatgpt",
-   "title": "Delays opening and sharing files in ChatGPT"
   },
   {
    "ended": "",
@@ -296,7 +268,7 @@
    "level": "ok",
    "name": "Amazon Web Services",
    "notes": [
-    "Problems reported in other regions (Frankfurt, UAE and Bahrain), which are unlikely to affect UK users."
+    "Problems reported in other regions (UAE and Bahrain), which are unlikely to affect UK users."
    ],
    "source": "official"
   },
@@ -361,7 +333,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -375,7 +347,7 @@
   "creditsafe": {
    "items": [
     {
-     "detail": "We are continuing to investigate the issue affecting Spain Company Reports, which is currently impacting customers attempting to retrieve reports through our Website and Connect services. Our teams are actively working to resolve the…",
+     "detail": "We are continuing to investigate the issue affecting Spain Company Reports, which is currently impacting customers attempting to retrieve reports through our Website and Connect services. Our teams remain closely engaged with our service…",
      "started": "2026-12-25T12:50:59Z",
      "title": "Spain Company Reports Donwtime",
      "url": "https://status.creditsafe.com/issues/6b2e66b3a693b750be85bf04"
@@ -653,7 +625,7 @@
   "sage": {
    "items": [
     {
-     "detail": "Hemos identificado que un subconjunto de clientes en España está experimentando problemas al intentar volver a autenticarse con sus bancos. Los clientes se quedan bloqueados en el paso de validación de sus credenciales con el banco…",
+     "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
      "started": "2026-12-28T10:44:26Z",
      "title": "Banking Service - Partial Outage",
      "url": "https://stspg.io/ptyd3dkv6711"
@@ -679,10 +651,18 @@
    "source": "official"
   },
   "slack": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We're aware of an issue causing some users to see outdated information in Slack. Affected users may see an out-of-date sidebar or profile details for up to about 10 minutes. We're working to restore normal behavior.",
+     "started": "2026-12-29T15:40:12Z",
+     "title": "Some users seeing outdated information in Slack",
+     "url": "https://slack-status.com/2026-12/87c8bc26cc93e861"
+    }
+   ],
+   "level": "minor",
    "name": "Slack",
    "notes": [],
+   "since": "2026-12-29T15:40:12Z",
    "source": "official"
   },
   "snapchat": {
@@ -1015,7 +995,7 @@
    "n90": 21
   },
   "claude": {
-   "m30": 4931,
+   "m30": 3772,
    "m90": 16721,
    "n30": 8,
    "n90": 11
@@ -1033,8 +1013,8 @@
    "n90": 3
   },
   "creditsafe": {
-   "m30": 11469,
-   "m90": 15721,
+   "m30": 12628,
+   "m90": 16880,
    "n30": 3,
    "n90": 4
   },
@@ -1087,7 +1067,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 27309,
+   "m30": 26151,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1154,7 +1134,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 57681,
+   "m90": 58839,
    "n30": 1,
    "n90": 2
   },
@@ -1165,14 +1145,14 @@
    "n90": 2
   },
   "slack": {
-   "m30": 12,
-   "m90": 12,
-   "n30": 1,
-   "n90": 1
+   "m30": 1168,
+   "m90": 1168,
+   "n30": 2,
+   "n90": 2
   },
   "square": {
-   "m30": 28245,
-   "m90": 28245,
+   "m30": 29404,
+   "m90": 29404,
    "n30": 1,
    "n90": 1
   },
@@ -1214,7 +1194,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 57451,
+   "m90": 58609,
    "n30": 1,
    "n90": 1
   },
