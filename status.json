@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-29T14:05:09Z",
+ "attempted_at": "2026-12-29T15:38:28Z",
  "banners": [],
- "checked_at": "2026-12-29T14:05:09Z",
+ "checked_at": "2026-12-29T15:38:28Z",
  "counts": {
   "major": 0,
-  "minor": 5,
-  "ok": 71,
+  "minor": 4,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-29T14:15:44Z",
    "level": "minor",
    "started": "2026-12-29T13:02:03Z",
    "svc": "monday",
@@ -375,7 +375,7 @@
   "creditsafe": {
    "items": [
     {
-     "detail": "We want to apologise for the technical difficulties you may be experiencing today when using the Creditsafe webservice for accessing Spain Company Reports. Our dedicated IT team have identified a cause at supplier end which we already…",
+     "detail": "We are continuing to investigate the issue affecting Spain Company Reports, which is currently impacting customers attempting to retrieve reports through our Website and Connect services. Our teams are actively working to resolve the…",
      "started": "2026-12-25T12:50:59Z",
      "title": "Spain Company Reports Donwtime",
      "url": "https://status.creditsafe.com/issues/6b2e66b3a693b750be85bf04"
@@ -574,18 +574,10 @@
    "source": "official"
   },
   "monday": {
-   "items": [
-    {
-     "detail": "A fix has been implemented and we are monitoring results to ensure full stability with automations.",
-     "started": "2026-12-29T13:02:03Z",
-     "title": "Investigating issues with our automations",
-     "url": "https://stspg.io/f5b706rjgzt6"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "monday.com",
    "notes": [],
-   "since": "2026-12-29T13:02:03Z",
    "source": "official"
   },
   "monzo": {
@@ -1023,7 +1015,7 @@
    "n90": 21
   },
   "claude": {
-   "m30": 5024,
+   "m30": 4931,
    "m90": 16721,
    "n30": 8,
    "n90": 11
@@ -1041,8 +1033,8 @@
    "n90": 3
   },
   "creditsafe": {
-   "m30": 11376,
-   "m90": 15628,
+   "m30": 11469,
+   "m90": 15721,
    "n30": 3,
    "n90": 4
   },
@@ -1095,7 +1087,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 27402,
+   "m30": 27309,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1113,8 +1105,8 @@
    "n90": 3
   },
   "monday": {
-   "m30": 272,
-   "m90": 312,
+   "m30": 282,
+   "m90": 322,
    "n30": 3,
    "n90": 4
   },
@@ -1162,7 +1154,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 57587,
+   "m90": 57681,
    "n30": 1,
    "n90": 2
   },
@@ -1179,8 +1171,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 28152,
-   "m90": 28152,
+   "m30": 28245,
+   "m90": 28245,
    "n30": 1,
    "n90": 1
   },
@@ -1222,7 +1214,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 57357,
+   "m90": 57451,
    "n30": 1,
    "n90": 1
   },
