@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-29T07:51:20Z",
+ "attempted_at": "2026-12-29T13:03:01Z",
  "banners": [],
- "checked_at": "2026-12-29T07:51:20Z",
+ "checked_at": "2026-12-29T13:03:01Z",
  "counts": {
   "major": 0,
-  "minor": 5,
-  "ok": 71,
+  "minor": 4,
+  "ok": 72,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-29T08:01:35Z",
    "level": "minor",
    "started": "2026-12-29T07:51:20Z",
    "svc": "companies-house",
@@ -227,13 +227,6 @@
    "title": "Errors sending notifications"
   },
   {
-   "ended": "2026-12-15T07:53:10Z",
-   "level": "major",
-   "started": "2026-12-15T07:15:11Z",
-   "svc": "box",
-   "title": "[Critical] Issue with Zip Downloads"
-  },
-  {
    "ended": "2026-12-16T07:05:30Z",
    "level": "minor",
    "started": "2026-12-14T23:26:17Z",
@@ -366,18 +359,10 @@
    "source": "official"
   },
   "companies-house": {
-   "items": [
-    {
-     "detail": "This is our own test, not an official statement.",
-     "started": "",
-     "title": "Our checks can't reach it, so it may be down",
-     "url": ""
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Companies House",
    "notes": [],
-   "since": "2026-12-29T07:51:20Z",
    "source": "probe"
   },
   "creditsafe": {
@@ -585,7 +570,9 @@
    "items": [],
    "level": "ok",
    "name": "monday.com",
-   "notes": [],
+   "notes": [
+    "1 smaller notice on their status page that should not affect most people."
+   ],
    "source": "official"
   },
   "monzo": {
@@ -660,12 +647,6 @@
   },
   "sage": {
    "items": [
-    {
-     "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
-     "started": "2026-12-28T22:29:11Z",
-     "title": "Sage.com Websites - Partial Outage",
-     "url": "https://stspg.io/16mt3s67zt4z"
-    },
     {
      "detail": "Hemos identificado que un subconjunto de clientes en España está experimentando problemas al intentar volver a autenticarse con sus bancos. Los clientes se quedan bloqueados en el paso de validación de sus credenciales con el banco…",
      "started": "2026-12-28T10:44:26Z",
@@ -788,7 +769,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -896,7 +877,7 @@
   "claude": {},
   "cloudflare": {},
   "companies-house": {
-   "fails": 2
+   "fails": 0
   },
   "creditsafe": {},
   "discord": {},
@@ -1029,7 +1010,7 @@
    "n90": 21
   },
   "claude": {
-   "m30": 5398,
+   "m30": 5086,
    "m90": 16721,
    "n30": 8,
    "n90": 11
@@ -1041,14 +1022,14 @@
    "n90": 5
   },
   "companies-house": {
-   "m30": 20,
-   "m90": 20,
+   "m30": 30,
+   "m90": 30,
    "n30": 3,
    "n90": 3
   },
   "creditsafe": {
-   "m30": 11002,
-   "m90": 15254,
+   "m30": 11314,
+   "m90": 15566,
    "n30": 3,
    "n90": 4
   },
@@ -1101,7 +1082,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 27776,
+   "m30": 27465,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1168,7 +1149,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 57213,
+   "m90": 57525,
    "n30": 1,
    "n90": 2
   },
@@ -1185,8 +1166,8 @@
    "n90": 1
   },
   "square": {
-   "m30": 27778,
-   "m90": 27778,
+   "m30": 28090,
+   "m90": 28090,
    "n30": 1,
    "n90": 1
   },
@@ -1228,7 +1209,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 56983,
+   "m90": 57295,
    "n30": 1,
    "n90": 1
   },
