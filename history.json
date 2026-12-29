@@ -1182,6 +1182,13 @@
    "started": "2026-12-29T07:51:20Z",
    "svc": "companies-house",
    "title": "Our checks can't reach it, so it may be down"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-29T13:02:03Z",
+   "svc": "monday",
+   "title": "Investigating issues with our automations"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
