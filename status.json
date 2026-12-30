@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-30T12:09:39Z",
+ "attempted_at": "2026-12-30T14:13:55Z",
  "banners": [],
- "checked_at": "2026-12-30T12:09:39Z",
+ "checked_at": "2026-12-30T14:13:55Z",
  "counts": {
   "major": 1,
-  "minor": 6,
-  "ok": 69,
+  "minor": 7,
+  "ok": 68,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-30T12:13:09Z",
+   "svc": "github",
+   "title": "Delays in Actions runner group updates"
+  },
   {
    "ended": "",
    "level": "major",
@@ -347,7 +354,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -423,10 +430,18 @@
    "source": "official"
   },
   "github": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "Teams continue to investigate reports of delays in Actions runner group updates",
+     "started": "2026-12-30T12:13:09Z",
+     "title": "Delays in Actions runner group updates",
+     "url": "https://stspg.io/hzv1n1cjyqfg"
+    }
+   ],
+   "level": "minor",
    "name": "GitHub",
    "notes": [],
+   "since": "2026-12-30T12:13:09Z",
    "source": "official"
   },
   "gocardless": {
@@ -448,7 +463,9 @@
    "items": [],
    "level": "ok",
    "name": "GoDaddy",
-   "notes": [],
+   "notes": [
+    "1 smaller notice on their status page that should not affect most people."
+   ],
    "source": "official"
   },
   "google-cloud": {
@@ -784,7 +801,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "3 smaller notices on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1025,7 +1042,7 @@
    "n90": 21
   },
   "claude": {
-   "m30": 3699,
+   "m30": 3575,
    "m90": 16721,
    "n30": 8,
    "n90": 11
@@ -1043,8 +1060,8 @@
    "n90": 3
   },
   "creditsafe": {
-   "m30": 12700,
-   "m90": 16952,
+   "m30": 12713,
+   "m90": 17076,
    "n30": 3,
    "n90": 4
   },
@@ -1067,14 +1084,14 @@
    "n90": 3
   },
   "github": {
-   "m30": 1035,
-   "m90": 1490,
-   "n30": 14,
-   "n90": 22
+   "m30": 1155,
+   "m90": 1610,
+   "n30": 15,
+   "n90": 23
   },
   "gocardless": {
-   "m30": 265,
-   "m90": 265,
+   "m30": 390,
+   "m90": 390,
    "n30": 2,
    "n90": 2
   },
@@ -1097,7 +1114,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 26078,
+   "m30": 25954,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1164,7 +1181,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 58912,
+   "m90": 59036,
    "n30": 1,
    "n90": 2
   },
@@ -1175,14 +1192,14 @@
    "n90": 2
   },
   "slack": {
-   "m30": 1241,
-   "m90": 1241,
+   "m30": 1365,
+   "m90": 1365,
    "n30": 2,
    "n90": 2
   },
   "square": {
-   "m30": 29477,
-   "m90": 29477,
+   "m30": 29601,
+   "m90": 29601,
    "n30": 1,
    "n90": 1
   },
@@ -1193,8 +1210,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 14572,
-   "m90": 15043,
+   "m30": 14697,
+   "m90": 15168,
    "n30": 4,
    "n90": 7
   },
@@ -1224,7 +1241,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 58682,
+   "m90": 58806,
    "n30": 1,
    "n90": 1
   },
