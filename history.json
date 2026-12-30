@@ -1217,6 +1217,13 @@
    "started": "2026-12-30T12:13:09Z",
    "svc": "github",
    "title": "Delays in Actions runner group updates"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-30T20:05:27Z",
+   "svc": "github",
+   "title": "Run start delays for self-hosted and larger runners"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
