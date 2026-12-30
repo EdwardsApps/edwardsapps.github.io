@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-30T14:34:48Z",
+ "attempted_at": "2026-12-30T16:17:54Z",
  "banners": [],
- "checked_at": "2026-12-30T14:34:48Z",
+ "checked_at": "2026-12-30T16:17:54Z",
  "counts": {
   "major": 0,
-  "minor": 7,
-  "ok": 69,
+  "minor": 6,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
@@ -31,7 +31,7 @@
    "title": "Issues with SMS Two-Factor Authentication"
   },
   {
-   "ended": "",
+   "ended": "2026-12-30T14:45:02Z",
    "level": "minor",
    "started": "2026-12-29T15:40:12Z",
    "svc": "slack",
@@ -211,13 +211,6 @@
    "started": "2026-12-16T18:19:43Z",
    "svc": "box",
    "title": "[Critical] Issue with Microsoft Online Powerpoint"
-  },
-  {
-   "ended": "2026-12-16T15:17:40Z",
-   "level": "minor",
-   "started": "2026-12-16T15:02:31Z",
-   "svc": "asana",
-   "title": "Partial APP and API outage"
   },
   {
    "ended": "2026-12-16T17:30:53Z",
@@ -432,7 +425,7 @@
   "github": {
    "items": [
     {
-     "detail": "Teams continue to investigate reports of delays in Actions runner group updates",
+     "detail": "Backfill of runner group setting updates are complete.",
      "started": "2026-12-30T12:13:09Z",
      "title": "Delays in Actions runner group updates",
      "url": "https://stspg.io/hzv1n1cjyqfg"
@@ -664,12 +657,6 @@
   "sage": {
    "items": [
     {
-     "detail": "The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
-     "started": "2026-12-28T10:44:26Z",
-     "title": "Banking Service - Partial Outage",
-     "url": "https://stspg.io/ptyd3dkv6711"
-    },
-    {
      "detail": "We are continue to investigate this issue. If you are expriencing it as a temporary workaround, please follow the steps described in the following knowledge article. We apologise for any inconvenience this might cause.",
      "started": "2026-12-02T14:50:11Z",
      "title": "Sage 50 Accounts - Partial Outage",
@@ -690,18 +677,10 @@
    "source": "official"
   },
   "slack": {
-   "items": [
-    {
-     "detail": "We're aware of an issue causing some users to see outdated information in Slack. Affected users may see an out-of-date sidebar or profile details for up to about 10 minutes. We're working to restore normal behavior.",
-     "started": "2026-12-29T15:40:12Z",
-     "title": "Some users seeing outdated information in Slack",
-     "url": "https://slack-status.com/2026-12/87c8bc26cc93e861"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Slack",
    "notes": [],
-   "since": "2026-12-29T15:40:12Z",
    "source": "official"
   },
   "snapchat": {
@@ -793,7 +772,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "1 smaller notice on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -1034,7 +1013,7 @@
    "n90": 21
   },
   "claude": {
-   "m30": 3554,
+   "m30": 3451,
    "m90": 16721,
    "n30": 8,
    "n90": 11
@@ -1053,7 +1032,7 @@
   },
   "creditsafe": {
    "m30": 12713,
-   "m90": 17097,
+   "m90": 17200,
    "n30": 3,
    "n90": 4
   },
@@ -1076,14 +1055,14 @@
    "n90": 3
   },
   "github": {
-   "m30": 1176,
-   "m90": 1631,
+   "m30": 1279,
+   "m90": 1734,
    "n30": 15,
    "n90": 23
   },
   "gocardless": {
-   "m30": 411,
-   "m90": 411,
+   "m30": 514,
+   "m90": 514,
    "n30": 2,
    "n90": 2
   },
@@ -1106,7 +1085,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 25933,
+   "m30": 25830,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1173,7 +1152,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 59057,
+   "m90": 59160,
    "n30": 1,
    "n90": 2
   },
@@ -1184,14 +1163,14 @@
    "n90": 2
   },
   "slack": {
-   "m30": 1386,
-   "m90": 1386,
+   "m30": 1396,
+   "m90": 1396,
    "n30": 2,
    "n90": 2
   },
   "square": {
-   "m30": 29622,
-   "m90": 29622,
+   "m30": 29725,
+   "m90": 29725,
    "n30": 1,
    "n90": 1
   },
@@ -1233,7 +1212,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 58827,
+   "m90": 58930,
    "n30": 1,
    "n90": 1
   },
