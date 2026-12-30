@@ -1,11 +1,11 @@
 {
- "attempted_at": "2026-12-30T14:13:55Z",
+ "attempted_at": "2026-12-30T14:34:48Z",
  "banners": [],
- "checked_at": "2026-12-30T14:13:55Z",
+ "checked_at": "2026-12-30T14:34:48Z",
  "counts": {
-  "major": 1,
+  "major": 0,
   "minor": 7,
-  "ok": 68,
+  "ok": 69,
   "unknown": 0
  },
  "recent": [
@@ -17,7 +17,7 @@
    "title": "Delays in Actions runner group updates"
   },
   {
-   "ended": "",
+   "ended": "2026-12-30T14:24:19Z",
    "level": "major",
    "started": "2026-12-30T11:58:44Z",
    "svc": "sumup",
@@ -754,18 +754,10 @@
    "source": "probe"
   },
   "sumup": {
-   "items": [
-    {
-     "detail": "Since approximately 12:06 CET (11:06 UTC), we have been seeing an improvement in record submissions from Cassa Fiscale Online, and most are now going through. However, the AdE \"Fatture e Corrispettivi\" portal has not fully recovered yet…",
-     "started": "2026-12-30T11:58:44Z",
-     "title": "Cassa Fiscale Online – AdE portal outage",
-     "url": "https://status.sumup.com"
-    }
-   ],
-   "level": "major",
+   "items": [],
+   "level": "ok",
    "name": "SumUp",
    "notes": [],
-   "since": "2026-12-30T11:58:44Z",
    "source": "official"
   },
   "telegram": {
@@ -1042,7 +1034,7 @@
    "n90": 21
   },
   "claude": {
-   "m30": 3575,
+   "m30": 3554,
    "m90": 16721,
    "n30": 8,
    "n90": 11
@@ -1061,7 +1053,7 @@
   },
   "creditsafe": {
    "m30": 12713,
-   "m90": 17076,
+   "m90": 17097,
    "n30": 3,
    "n90": 4
   },
@@ -1084,14 +1076,14 @@
    "n90": 3
   },
   "github": {
-   "m30": 1155,
-   "m90": 1610,
+   "m30": 1176,
+   "m90": 1631,
    "n30": 15,
    "n90": 23
   },
   "gocardless": {
-   "m30": 390,
-   "m90": 390,
+   "m30": 411,
+   "m90": 411,
    "n30": 2,
    "n90": 2
   },
@@ -1114,7 +1106,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 25954,
+   "m30": 25933,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1181,7 +1173,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 59036,
+   "m90": 59057,
    "n30": 1,
    "n90": 2
   },
@@ -1192,14 +1184,14 @@
    "n90": 2
   },
   "slack": {
-   "m30": 1365,
-   "m90": 1365,
+   "m30": 1386,
+   "m90": 1386,
    "n30": 2,
    "n90": 2
   },
   "square": {
-   "m30": 29601,
-   "m90": 29601,
+   "m30": 29622,
+   "m90": 29622,
    "n30": 1,
    "n90": 1
   },
@@ -1210,8 +1202,8 @@
    "n90": 1
   },
   "sumup": {
-   "m30": 14697,
-   "m90": 15168,
+   "m30": 14707,
+   "m90": 15178,
    "n30": 4,
    "n90": 7
   },
@@ -1241,7 +1233,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 58806,
+   "m90": 58827,
    "n30": 1,
    "n90": 1
   },
