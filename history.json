@@ -1203,6 +1203,13 @@
    "started": "2026-12-30T10:59:43Z",
    "svc": "gocardless",
    "title": "Issues with SMS Two-Factor Authentication"
+  },
+  {
+   "ended": "",
+   "level": "major",
+   "started": "2026-12-30T11:58:44Z",
+   "svc": "sumup",
+   "title": "Cassa Fiscale Online – AdE portal outage"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
