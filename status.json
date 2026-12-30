@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-30T16:17:54Z",
+ "attempted_at": "2026-12-30T20:05:12Z",
  "banners": [],
- "checked_at": "2026-12-30T16:17:54Z",
+ "checked_at": "2026-12-30T20:05:12Z",
  "counts": {
   "major": 0,
-  "minor": 6,
-  "ok": 70,
+  "minor": 5,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-30T16:28:10Z",
    "level": "minor",
    "started": "2026-12-30T12:13:09Z",
    "svc": "github",
@@ -213,13 +213,6 @@
    "title": "[Critical] Issue with Microsoft Online Powerpoint"
   },
   {
-   "ended": "2026-12-16T17:30:53Z",
-   "level": "minor",
-   "started": "2026-12-16T14:51:31Z",
-   "svc": "monday",
-   "title": "Investigating issues with item updates"
-  },
-  {
    "ended": "2026-12-18T22:20:02Z",
    "level": "minor",
    "started": "2026-12-15T17:48:05Z",
@@ -347,7 +340,7 @@
    "level": "ok",
    "name": "Cloudflare",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "1 smaller notice on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -423,18 +416,10 @@
    "source": "official"
   },
   "github": {
-   "items": [
-    {
-     "detail": "Backfill of runner group setting updates are complete.",
-     "started": "2026-12-30T12:13:09Z",
-     "title": "Delays in Actions runner group updates",
-     "url": "https://stspg.io/hzv1n1cjyqfg"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "GitHub",
    "notes": [],
-   "since": "2026-12-30T12:13:09Z",
    "source": "official"
   },
   "gocardless": {
@@ -1013,7 +998,7 @@
    "n90": 21
   },
   "claude": {
-   "m30": 3451,
+   "m30": 3224,
    "m90": 16721,
    "n30": 8,
    "n90": 11
@@ -1032,7 +1017,7 @@
   },
   "creditsafe": {
    "m30": 12713,
-   "m90": 17200,
+   "m90": 17428,
    "n30": 3,
    "n90": 4
   },
@@ -1055,14 +1040,14 @@
    "n90": 3
   },
   "github": {
-   "m30": 1279,
-   "m90": 1734,
+   "m30": 1290,
+   "m90": 1745,
    "n30": 15,
    "n90": 23
   },
   "gocardless": {
-   "m30": 514,
-   "m90": 514,
+   "m30": 741,
+   "m90": 741,
    "n30": 2,
    "n90": 2
   },
@@ -1085,7 +1070,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 25830,
+   "m30": 25602,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1152,7 +1137,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 59160,
+   "m90": 59387,
    "n30": 1,
    "n90": 2
   },
@@ -1169,8 +1154,8 @@
    "n90": 2
   },
   "square": {
-   "m30": 29725,
-   "m90": 29725,
+   "m30": 29952,
+   "m90": 29952,
    "n30": 1,
    "n90": 1
   },
@@ -1212,7 +1197,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 58930,
+   "m90": 59157,
    "n30": 1,
    "n90": 1
   },
