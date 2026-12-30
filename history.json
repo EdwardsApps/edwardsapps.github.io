@@ -1196,6 +1196,13 @@
    "started": "2026-12-29T15:40:12Z",
    "svc": "slack",
    "title": "Some users seeing outdated information in Slack"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-30T10:59:43Z",
+   "svc": "gocardless",
+   "title": "Issues with SMS Two-Factor Authentication"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

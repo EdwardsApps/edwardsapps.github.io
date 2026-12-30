@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-30T10:57:01Z",
+ "attempted_at": "2026-12-30T11:59:09Z",
  "banners": [],
- "checked_at": "2026-12-30T10:57:01Z",
+ "checked_at": "2026-12-30T11:59:09Z",
  "counts": {
   "major": 0,
-  "minor": 5,
-  "ok": 71,
+  "minor": 6,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-30T10:59:43Z",
+   "svc": "gocardless",
+   "title": "Issues with SMS Two-Factor Authentication"
+  },
   {
    "ended": "",
    "level": "minor",
@@ -416,10 +423,18 @@
    "source": "official"
   },
   "gocardless": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "We have identified an issue preventing a small set of users from receiving SMS verification codes when logging in to the GoCardless dashboard, and our team is actively working on a fix. Workaround: If you are affected, please log in using…",
+     "started": "2026-12-30T10:59:43Z",
+     "title": "Issues with SMS Two-Factor Authentication",
+     "url": "https://www.gocardless-status.com"
+    }
+   ],
+   "level": "minor",
    "name": "GoCardless",
    "notes": [],
+   "since": "2026-12-30T10:59:43Z",
    "source": "official"
   },
   "godaddy": {
@@ -995,7 +1010,7 @@
    "n90": 21
   },
   "claude": {
-   "m30": 3772,
+   "m30": 3710,
    "m90": 16721,
    "n30": 8,
    "n90": 11
@@ -1013,8 +1028,8 @@
    "n90": 3
   },
   "creditsafe": {
-   "m30": 12628,
-   "m90": 16880,
+   "m30": 12690,
+   "m90": 16942,
    "n30": 3,
    "n90": 4
   },
@@ -1043,10 +1058,10 @@
    "n90": 22
   },
   "gocardless": {
-   "m30": 196,
-   "m90": 196,
-   "n30": 1,
-   "n90": 1
+   "m30": 255,
+   "m90": 255,
+   "n30": 2,
+   "n90": 2
   },
   "godaddy": {
    "m30": 703,
@@ -1067,7 +1082,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 26151,
+   "m30": 26088,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1134,7 +1149,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 58839,
+   "m90": 58901,
    "n30": 1,
    "n90": 2
   },
@@ -1145,14 +1160,14 @@
    "n90": 2
   },
   "slack": {
-   "m30": 1168,
-   "m90": 1168,
+   "m30": 1230,
+   "m90": 1230,
    "n30": 2,
    "n90": 2
   },
   "square": {
-   "m30": 29404,
-   "m90": 29404,
+   "m30": 29466,
+   "m90": 29466,
    "n30": 1,
    "n90": 1
   },
@@ -1194,7 +1209,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 58609,
+   "m90": 58671,
    "n30": 1,
    "n90": 1
   },
