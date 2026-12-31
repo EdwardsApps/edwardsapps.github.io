@@ -87,6 +87,10 @@ button, summary, a { -webkit-tap-highlight-color: transparent; }
 .footer-contact { order: 1; flex-basis: 100%; }
 .footer-legal { order: 2; flex-basis: 100%; font-size: .72rem; line-height: 1.6; color: #aebda8; opacity: .72; max-width: 100ch; }
 .footer-note { font-size: .72rem; color: #aebda8; }
+.site-footer .footer-social { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.1rem 0 0; }
+.site-footer .footer-social li { margin: 0; }
+.footer-social a { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid #ffffff2e; border-radius: 10px; }
+.footer-social a:hover { border-color: var(--lime); color: var(--lime); }
 .consent-banner { inset: auto 1rem 1rem auto; width: min(36rem, calc(100% - 2rem)); border: 1px solid #738765; border-radius: 16px; padding: 1.3rem; justify-content: flex-start; box-shadow: 0 12px 65px #0005; }
 .consent-banner p { font-size: .86rem; }
 .consent-actions { flex-wrap: wrap; }
