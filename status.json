@@ -1,14 +1,21 @@
 {
- "attempted_at": "2026-12-31T17:25:12Z",
+ "attempted_at": "2027-01-01T03:13:26Z",
  "banners": [],
- "checked_at": "2026-12-31T17:25:12Z",
+ "checked_at": "2027-01-01T03:13:26Z",
  "counts": {
-  "major": 0,
+  "major": 1,
   "minor": 5,
-  "ok": 71,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-31T17:31:41Z",
+   "svc": "claude",
+   "title": "Some purchases in the Claude iOS app failed or were delayed"
+  },
   {
    "ended": "2026-12-31T00:24:07Z",
    "level": "minor",
@@ -192,13 +199,6 @@
    "title": "Card management - technical issues"
   },
   {
-   "ended": "2026-12-17T18:30:35Z",
-   "level": "minor",
-   "started": "2026-12-17T17:08:10Z",
-   "svc": "chatgpt",
-   "title": "Elevated errors with ChatGPT conversations"
-  },
-  {
    "ended": "2026-12-27T08:37:25Z",
    "level": "major",
    "started": "2026-12-17T10:10:23Z",
@@ -322,10 +322,18 @@
    "source": "official"
   },
   "claude": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "A small share of purchases in the Claude iOS app are still delayed, and we are continuing to work on this. If you were charged and don't see your plan, please don't buy again: go to Settings > Billing > Restore purchases, and try again in…",
+     "started": "2026-12-31T17:31:41Z",
+     "title": "Some purchases in the Claude iOS app failed or were delayed",
+     "url": "https://stspg.io/zl2sv0ql20c3"
+    }
+   ],
+   "level": "minor",
    "name": "Claude (Anthropic)",
    "notes": [],
+   "since": "2026-12-31T17:31:41Z",
    "source": "official"
   },
   "cloudflare": {
@@ -633,13 +641,19 @@
   "sage": {
    "items": [
     {
+     "detail": "We have identified a fix for the issue and have a scheduled a maintenance between 23:00 EST and 23:30 EST on the 31st of December. Customers may be unable to access the product during this scheduled window. We apologise for any…",
+     "started": "2026-12-31T19:33:27Z",
+     "title": "Sage HCM (Criterion) - Partial Outage",
+     "url": "https://stspg.io/zxc5y18fk1ry"
+    },
+    {
      "detail": "We are continue to investigate this issue. If you are expriencing it as a temporary workaround, please follow the steps described in the following knowledge article. We apologise for any inconvenience this might cause.",
      "started": "2026-12-02T14:50:11Z",
      "title": "Sage 50 Accounts - Partial Outage",
      "url": "https://stspg.io/s347qk0n3587"
     }
    ],
-   "level": "minor",
+   "level": "major",
    "name": "Sage",
    "notes": [],
    "since": "2026-11-23T15:23:22Z",
@@ -983,21 +997,21 @@
    "n90": 3
   },
   "chatgpt": {
-   "m30": 6193,
+   "m30": 6056,
    "m90": 9390,
-   "n30": 14,
+   "n30": 12,
    "n90": 21
   },
   "claude": {
-   "m30": 3184,
-   "m90": 16721,
-   "n30": 7,
-   "n90": 11
+   "m30": 3765,
+   "m90": 17302,
+   "n30": 8,
+   "n90": 12
   },
   "cloudflare": {
-   "m30": 146,
+   "m30": 0,
    "m90": 1691,
-   "n30": 1,
+   "n30": 0,
    "n90": 5
   },
   "companies-house": {
@@ -1008,7 +1022,7 @@
   },
   "creditsafe": {
    "m30": 12713,
-   "m90": 18708,
+   "m90": 19296,
    "n30": 3,
    "n90": 4
   },
@@ -1031,15 +1045,15 @@
    "n90": 3
   },
   "github": {
-   "m30": 1500,
+   "m30": 1288,
    "m90": 2003,
-   "n30": 15,
+   "n30": 13,
    "n90": 24
   },
   "gocardless": {
-   "m30": 2021,
-   "m90": 2021,
-   "n30": 2,
+   "m30": 2413,
+   "m90": 2609,
+   "n30": 1,
    "n90": 2
   },
   "godaddy": {
@@ -1061,7 +1075,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 24322,
+   "m30": 23734,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1073,9 +1087,9 @@
    "n90": 1
   },
   "microsoft365": {
-   "m30": 3654,
+   "m30": 3129,
    "m90": 4599,
-   "n30": 3,
+   "n30": 2,
    "n90": 3
   },
   "monday": {
@@ -1128,7 +1142,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 60667,
+   "m90": 61256,
    "n30": 1,
    "n90": 2
   },
@@ -1145,8 +1159,8 @@
    "n90": 2
   },
   "square": {
-   "m30": 31232,
-   "m90": 31232,
+   "m30": 31820,
+   "m90": 31820,
    "n30": 1,
    "n90": 1
   },
@@ -1188,7 +1202,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 60437,
+   "m90": 61025,
    "n30": 1,
    "n90": 1
   },
@@ -1199,13 +1213,13 @@
    "n90": 1
   },
   "xero": {
-   "m30": 525,
+   "m30": 0,
    "m90": 20267,
-   "n30": 1,
+   "n30": 0,
    "n90": 3
   },
   "zoom": {
-   "m30": 9009,
+   "m30": 8420,
    "m90": 10019,
    "n30": 12,
    "n90": 16

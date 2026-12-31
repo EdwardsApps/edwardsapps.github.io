@@ -1224,6 +1224,13 @@
    "started": "2026-12-30T20:05:27Z",
    "svc": "github",
    "title": "Run start delays for self-hosted and larger runners"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2026-12-31T17:31:41Z",
+   "svc": "claude",
+   "title": "Some purchases in the Claude iOS app failed or were delayed"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
