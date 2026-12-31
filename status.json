@@ -1,16 +1,16 @@
 {
- "attempted_at": "2026-12-31T00:13:51Z",
+ "attempted_at": "2026-12-31T17:25:12Z",
  "banners": [],
- "checked_at": "2026-12-31T00:13:51Z",
+ "checked_at": "2026-12-31T17:25:12Z",
  "counts": {
   "major": 0,
-  "minor": 6,
-  "ok": 70,
+  "minor": 5,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2026-12-31T00:24:07Z",
    "level": "minor",
    "started": "2026-12-30T20:05:27Z",
    "svc": "github",
@@ -206,13 +206,6 @@
    "title": "Push notifications in SumUp Business Account are affected"
   },
   {
-   "ended": "2026-12-17T06:11:09Z",
-   "level": "major",
-   "started": "2026-12-16T18:19:43Z",
-   "svc": "box",
-   "title": "[Critical] Issue with Microsoft Online Powerpoint"
-  },
-  {
    "ended": "2026-12-18T22:20:02Z",
    "level": "minor",
    "started": "2026-12-15T17:48:05Z",
@@ -354,7 +347,7 @@
   "creditsafe": {
    "items": [
     {
-     "detail": "We are continuing to investigate the issue affecting Spain Company Reports, which is currently impacting customers attempting to retrieve reports through our Website and Connect services. Our teams remain closely engaged with our service…",
+     "detail": "We understand the continued disruption to Spain Company Reports may be affecting your business activities, and we sincerely appreciate your patience. We have received a positive update from our service provider, confirming that progress…",
      "started": "2026-12-25T12:50:59Z",
      "title": "Spain Company Reports Donwtime",
      "url": "https://status.creditsafe.com/issues/6b2e66b3a693b750be85bf04"
@@ -416,24 +409,16 @@
    "source": "official"
   },
   "github": {
-   "items": [
-    {
-     "detail": "Most users should now be fully recovered. The backlog has cleared on all but one partition. Some GitHub Actions jobs may still experience delayed start times while the remaining backlog clears.",
-     "started": "2026-12-30T20:05:27Z",
-     "title": "Run start delays for Actions runners",
-     "url": "https://stspg.io/8nth7qgx66br"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "GitHub",
    "notes": [],
-   "since": "2026-12-30T20:05:27Z",
    "source": "official"
   },
   "gocardless": {
    "items": [
     {
-     "detail": "We have identified an issue preventing a small set of users from receiving SMS verification codes when logging in to the GoCardless dashboard, and our team is actively working on a fix. Workaround: If you are affected, please log in using…",
+     "detail": "We have applied a temporary fix that resolved the issue preventing a small set of users from receiving SMS verification codes when logging in to the GoCardless dashboard. Our team is now working on a permanent fix to prevent the issue…",
      "started": "2026-12-30T10:59:43Z",
      "title": "Issues with SMS Two-Factor Authentication",
      "url": "https://www.gocardless-status.com"
@@ -763,7 +748,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "1 smaller notice on their status page that should not affect most people."
+    "2 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -998,9 +983,9 @@
    "n90": 3
   },
   "chatgpt": {
-   "m30": 6232,
+   "m30": 6193,
    "m90": 9390,
-   "n30": 15,
+   "n30": 14,
    "n90": 21
   },
   "claude": {
@@ -1023,7 +1008,7 @@
   },
   "creditsafe": {
    "m30": 12713,
-   "m90": 17676,
+   "m90": 18708,
    "n30": 3,
    "n90": 4
   },
@@ -1046,14 +1031,14 @@
    "n90": 3
   },
   "github": {
-   "m30": 1538,
-   "m90": 1993,
-   "n30": 16,
+   "m30": 1500,
+   "m90": 2003,
+   "n30": 15,
    "n90": 24
   },
   "gocardless": {
-   "m30": 990,
-   "m90": 990,
+   "m30": 2021,
+   "m90": 2021,
    "n30": 2,
    "n90": 2
   },
@@ -1076,7 +1061,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 25354,
+   "m30": 24322,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1088,7 +1073,7 @@
    "n90": 1
   },
   "microsoft365": {
-   "m30": 4599,
+   "m30": 3654,
    "m90": 4599,
    "n30": 3,
    "n90": 3
@@ -1143,7 +1128,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 59636,
+   "m90": 60667,
    "n30": 1,
    "n90": 2
   },
@@ -1160,8 +1145,8 @@
    "n90": 2
   },
   "square": {
-   "m30": 30201,
-   "m90": 30201,
+   "m30": 31232,
+   "m90": 31232,
    "n30": 1,
    "n90": 1
   },
@@ -1203,7 +1188,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 59406,
+   "m90": 60437,
    "n30": 1,
    "n90": 1
   },
@@ -1214,15 +1199,15 @@
    "n90": 1
   },
   "xero": {
-   "m30": 1441,
+   "m30": 525,
    "m90": 20267,
-   "n30": 2,
+   "n30": 1,
    "n90": 3
   },
   "zoom": {
-   "m30": 9374,
+   "m30": 9009,
    "m90": 10019,
-   "n30": 14,
+   "n30": 12,
    "n90": 16
   }
  },
