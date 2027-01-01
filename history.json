@@ -1233,7 +1233,7 @@
    "title": "Some purchases in the Claude iOS app failed or were delayed"
   },
   {
-   "ended": "",
+   "ended": "2027-01-01T08:00:46Z",
    "level": "minor",
    "started": "2027-01-01T04:39:26Z",
    "svc": "zoom",
