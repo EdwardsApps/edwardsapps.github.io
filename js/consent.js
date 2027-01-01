@@ -80,29 +80,32 @@
     if ((!granted && gaLoaded) || (!marketing && pixelLoaded)) window.location.reload();
   }
 
-  function showBanner(focusChoice) {
-    var existing = document.getElementById('ea-consent-banner');
-    if (existing) {
-      if (focusChoice) existing.querySelector('.consent-accept').focus();
+  // openSettings: the visitor asked for Cookie settings, so show the choices too.
+  function showBanner(openSettings) {
+    var banner = document.getElementById('ea-consent-banner');
+    if (banner) {
+      if (openSettings) showOptions(banner);
       return;
     }
 
-    var banner = document.createElement('div');
+    banner = document.createElement('div');
     banner.id = 'ea-consent-banner';
     banner.className = 'consent-banner';
     banner.setAttribute('role', 'dialog');
     banner.setAttribute('aria-modal', 'false');
-    banner.setAttribute('aria-labelledby', 'ea-consent-title');
+    banner.setAttribute('aria-label', 'Cookie choices');
     banner.innerHTML =
-      '<div><p id="ea-consent-title"><strong>Optional cookies</strong><br>' +
-      'Choose Google Analytics to help improve the site, and Meta Pixel to measure Facebook and Instagram advertising. ' +
-      'Both are optional. <a href="/cookies.html">Read the cookie notice</a>.</p>' +
-      '<p><label><input type="checkbox" id="ea-analytics-choice"> Analytics (Google)</label> ' +
-      '<label><input type="checkbox" id="ea-marketing-choice"> Marketing (Meta)</label></p></div>' +
+      '<p>Can we use optional Google and Meta cookies to measure visits and adverts?</p>' +
       '<div class="consent-actions">' +
-      '<button type="button" class="consent-btn consent-accept">Accept all</button>' +
-      '<button type="button" class="consent-btn consent-save">Save choices</button>' +
-      '<button type="button" class="consent-btn consent-decline">Reject all</button>' +
+      '<button type="button" class="consent-btn consent-accept">Accept</button>' +
+      '<button type="button" class="consent-btn consent-decline">Reject</button>' +
+      '<button type="button" class="consent-more" aria-expanded="false" aria-controls="ea-consent-options">More options</button>' +
+      '</div>' +
+      '<div class="consent-options" id="ea-consent-options" hidden>' +
+      '<label><input type="checkbox" id="ea-analytics-choice"> Google Analytics, to help us improve the site</label>' +
+      '<label><input type="checkbox" id="ea-marketing-choice"> Meta Pixel, to measure Facebook and Instagram adverts</label>' +
+      '<div class="consent-options-foot"><button type="button" class="consent-btn consent-save">Save choices</button>' +
+      '<a href="/cookies.html">Read the cookie notice</a></div>' +
       '</div>';
     document.body.appendChild(banner);
 
@@ -122,7 +125,21 @@
       banner.remove();
     });
 
-    if (focusChoice) banner.querySelector('.consent-accept').focus();
+    banner.querySelector('.consent-more').addEventListener('click', function () {
+      if (banner.querySelector('.consent-options').hidden) showOptions(banner);
+      else {
+        banner.querySelector('.consent-options').hidden = true;
+        banner.querySelector('.consent-more').setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    if (openSettings) showOptions(banner);
+  }
+
+  function showOptions(banner) {
+    banner.querySelector('.consent-options').hidden = false;
+    banner.querySelector('.consent-more').setAttribute('aria-expanded', 'true');
+    banner.querySelector('#ea-analytics-choice').focus();
   }
 
   window.EAConsent = { open: function () { showBanner(true); } };
