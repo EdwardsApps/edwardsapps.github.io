@@ -1231,6 +1231,13 @@
    "started": "2026-12-31T17:31:41Z",
    "svc": "claude",
    "title": "Some purchases in the Claude iOS app failed or were delayed"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2027-01-01T04:39:26Z",
+   "svc": "zoom",
+   "title": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"

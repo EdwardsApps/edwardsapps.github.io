@@ -1,14 +1,21 @@
 {
- "attempted_at": "2027-01-01T04:35:43Z",
+ "attempted_at": "2027-01-01T07:50:08Z",
  "banners": [],
- "checked_at": "2027-01-01T04:35:43Z",
+ "checked_at": "2027-01-01T07:50:08Z",
  "counts": {
   "major": 1,
-  "minor": 4,
-  "ok": 71,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2027-01-01T04:39:26Z",
+   "svc": "zoom",
+   "title": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India"
+  },
   {
    "ended": "2027-01-01T03:23:39Z",
    "level": "minor",
@@ -633,7 +640,7 @@
   "sage": {
    "items": [
     {
-     "detail": "We have identified a fix for the issue and have a scheduled a maintenance between 23:00 EST and 23:30 EST on the 31st of December. Customers may be unable to access the product during this scheduled window. We apologise for any…",
+     "detail": "The fix was applied successfully. The service is performing as expected. Avoiding a reoccurrence is our priority as we closely monitor the service.",
      "started": "2026-12-31T19:33:27Z",
      "title": "Sage HCM (Criterion) - Partial Outage",
      "url": "https://stspg.io/zxc5y18fk1ry"
@@ -754,7 +761,7 @@
    "level": "ok",
    "name": "Twilio",
    "notes": [
-    "2 smaller notices on their status page that should not affect most people."
+    "3 smaller notices on their status page that should not affect most people."
    ],
    "source": "official"
   },
@@ -836,10 +843,18 @@
    "source": "probe"
   },
   "zoom": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "The service degradation affecting Zoom Phone and Zoom Contact Center Inbound calls in India has been successfully resolved. Our team will continue to monitor the situation closely and keep you informed of any further developments.",
+     "started": "2027-01-01T04:39:26Z",
+     "title": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India",
+     "url": "https://stspg.io/2gy7bfrhxx48"
+    }
+   ],
+   "level": "minor",
    "name": "Zoom",
    "notes": [],
+   "since": "2027-01-01T04:39:26Z",
    "source": "official"
   }
  },
@@ -995,9 +1010,9 @@
    "n90": 21
   },
   "claude": {
-   "m30": 3736,
+   "m30": 3697,
    "m90": 17312,
-   "n30": 8,
+   "n30": 7,
    "n90": 12
   },
   "cloudflare": {
@@ -1014,7 +1029,7 @@
   },
   "creditsafe": {
    "m30": 12713,
-   "m90": 19378,
+   "m90": 19573,
    "n30": 3,
    "n90": 4
   },
@@ -1043,8 +1058,8 @@
    "n90": 24
   },
   "gocardless": {
-   "m30": 2496,
-   "m90": 2692,
+   "m30": 2690,
+   "m90": 2886,
    "n30": 1,
    "n90": 2
   },
@@ -1067,7 +1082,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 23652,
+   "m30": 23457,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1134,7 +1149,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 61338,
+   "m90": 61532,
    "n30": 1,
    "n90": 2
   },
@@ -1151,8 +1166,8 @@
    "n90": 2
   },
   "square": {
-   "m30": 31903,
-   "m90": 31903,
+   "m30": 32097,
+   "m90": 32097,
    "n30": 1,
    "n90": 1
   },
@@ -1194,7 +1209,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 61108,
+   "m90": 61302,
    "n30": 1,
    "n90": 1
   },
@@ -1211,10 +1226,10 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 8338,
-   "m90": 10019,
-   "n30": 12,
-   "n90": 16
+   "m30": 8334,
+   "m90": 10209,
+   "n30": 13,
+   "n90": 17
   }
  },
  "tracking_since": "2026-11-17T20:55:16Z",
