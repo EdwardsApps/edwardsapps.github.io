@@ -1,16 +1,16 @@
 {
- "attempted_at": "2027-01-01T03:13:26Z",
+ "attempted_at": "2027-01-01T04:35:43Z",
  "banners": [],
- "checked_at": "2027-01-01T03:13:26Z",
+ "checked_at": "2027-01-01T04:35:43Z",
  "counts": {
   "major": 1,
-  "minor": 5,
-  "ok": 70,
+  "minor": 4,
+  "ok": 71,
   "unknown": 0
  },
  "recent": [
   {
-   "ended": "",
+   "ended": "2027-01-01T03:23:39Z",
    "level": "minor",
    "started": "2026-12-31T17:31:41Z",
    "svc": "claude",
@@ -322,18 +322,10 @@
    "source": "official"
   },
   "claude": {
-   "items": [
-    {
-     "detail": "A small share of purchases in the Claude iOS app are still delayed, and we are continuing to work on this. If you were charged and don't see your plan, please don't buy again: go to Settings > Billing > Restore purchases, and try again in…",
-     "started": "2026-12-31T17:31:41Z",
-     "title": "Some purchases in the Claude iOS app failed or were delayed",
-     "url": "https://stspg.io/zl2sv0ql20c3"
-    }
-   ],
-   "level": "minor",
+   "items": [],
+   "level": "ok",
    "name": "Claude (Anthropic)",
    "notes": [],
-   "since": "2026-12-31T17:31:41Z",
    "source": "official"
   },
   "cloudflare": {
@@ -1003,8 +995,8 @@
    "n90": 21
   },
   "claude": {
-   "m30": 3765,
-   "m90": 17302,
+   "m30": 3736,
+   "m90": 17312,
    "n30": 8,
    "n90": 12
   },
@@ -1022,7 +1014,7 @@
   },
   "creditsafe": {
    "m30": 12713,
-   "m90": 19296,
+   "m90": 19378,
    "n30": 3,
    "n90": 4
   },
@@ -1051,8 +1043,8 @@
    "n90": 24
   },
   "gocardless": {
-   "m30": 2413,
-   "m90": 2609,
+   "m30": 2496,
+   "m90": 2692,
    "n30": 1,
    "n90": 2
   },
@@ -1075,7 +1067,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 23734,
+   "m30": 23652,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1142,7 +1134,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 61256,
+   "m90": 61338,
    "n30": 1,
    "n90": 2
   },
@@ -1159,8 +1151,8 @@
    "n90": 2
   },
   "square": {
-   "m30": 31820,
-   "m90": 31820,
+   "m30": 31903,
+   "m90": 31903,
    "n30": 1,
    "n90": 1
   },
@@ -1202,7 +1194,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 61025,
+   "m90": 61108,
    "n30": 1,
    "n90": 1
   },
@@ -1219,7 +1211,7 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 8420,
+   "m30": 8338,
    "m90": 10019,
    "n30": 12,
    "n90": 16
