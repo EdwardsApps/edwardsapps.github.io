@@ -87,6 +87,25 @@ try {
       document.querySelectorAll('img').forEach((img) => { img.loading = 'eager'; });
       await document.fonts.ready;
       await Promise.all(Array.from(document.images, (img) => img.decode().catch(() => {})));
+
+      // Chromium stores WebP and PNG pictures at full quality, which made each
+      // guide 5-10 MB. A JPEG goes in as it is, so swap each solid screenshot
+      // for one at print size. Pictures with see-through parts are left alone.
+      await Promise.all(Array.from(document.images, async (img) => {
+        if (img.naturalWidth < 300 || /\.svg/.test(img.currentSrc)) return;
+        const scale = Math.min(1, 1400 / img.naturalWidth);
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.round(img.naturalWidth * scale);
+        canvas.height = Math.round(img.naturalHeight * scale);
+        const ctx = canvas.getContext('2d');
+        ctx.imageSmoothingQuality = 'high';
+        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+        const { data } = ctx.getImageData(0, 0, canvas.width, canvas.height);
+        for (let i = 3; i < data.length; i += 4) if (data[i] !== 255) return;
+        img.removeAttribute('srcset');
+        img.src = canvas.toDataURL('image/jpeg', 0.85);
+        await img.decode();
+      }));
     });
 
     const out = path.join(ROOT, guide.pdf);

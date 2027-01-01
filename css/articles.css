@@ -39,7 +39,6 @@
 .code-dots { font-size:clamp(1rem,2vw,1.7rem); margin:1.7rem 0; letter-spacing:.12em; white-space:nowrap; }
 .article-feature-art p { font-size:1.5rem; line-height:1.4; }
 .article-feature-art .article-art-rule { padding-top:1rem; border-top:1px solid #415044; letter-spacing:0; }
-.article-home { border-top:1px solid #d4dbd2; }
 @media(max-width:60em) { .article-layout { grid-template-columns:1fr; gap:1rem; } .article-toc { position:static; border-bottom:1px solid #d4dbd2; padding-bottom:1rem; } .article-toc ol { columns:2; } .article-body { max-width:none; } }
 @media(max-width:40em) { .article-layout { padding-top:2rem; } .article-feature { grid-template-columns:1fr; gap:1.5rem; } .article-feature-art { min-height:230px; } .article-phone-layout { grid-template-columns:1fr; gap:0; } .article-phone { max-width:300px; margin-inline:auto!important; } .article-toc ol { columns:1; } .article-flow { padding:1rem; } .article-flow ol { gap:1rem; } .article-code pre { font-size:.75rem; padding:1rem; } }
 @media print { .site-header,.site-footer,.article-toc,.article-back { display:none; } .article-layout { display:block; } .hero { background:white!important; color:black!important; } .article-body { max-width:none; } .article-code pre { white-space:pre-wrap; } }

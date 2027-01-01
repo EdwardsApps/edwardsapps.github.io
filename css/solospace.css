@@ -38,12 +38,3 @@
 .product-solospace .product-tour-devices button { color: #5b6f6c; }
 .product-solospace .product-tour-devices button[aria-pressed=true] { color: #08383d; box-shadow: 0 1px 5px #08383d21; }
 .product-solospace .product-tour-panel.is-phone-preview .product-tour-image img { border-color: #0b2a2e; box-shadow: 0 10px 25px #06262a30; }
-
-/* Home page: SoloSpace in the app preview. */
-.app-stage[data-active-app=solospace] { --app-tint: #f4ead6; background: #0b3338; }
-/* Seven apps: on a phone the last one takes a full row again (SecuriBeacon's
-   sheet set six to an even grid). */
-@media (max-width: 700px) {
-  .home-page .app-switcher button:last-child { grid-column: 1 / -1; flex-direction: row; text-align: left; min-height: 76px; gap: .85rem; }
-  .home-page .app-switcher button:last-child small { display: block; }
-}
