@@ -1247,7 +1247,7 @@
    "title": "Our checks can't reach it, so it may be down"
   },
   {
-   "ended": "",
+   "ended": "2027-01-01T13:49:16Z",
    "level": "minor",
    "started": "2027-01-01T09:31:08Z",
    "svc": "notion",
