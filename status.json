@@ -1,14 +1,21 @@
 {
- "attempted_at": "2027-01-01T09:12:15Z",
+ "attempted_at": "2027-01-01T09:22:29Z",
  "banners": [],
- "checked_at": "2027-01-01T09:12:15Z",
+ "checked_at": "2027-01-01T09:22:29Z",
  "counts": {
   "major": 1,
-  "minor": 4,
-  "ok": 71,
+  "minor": 5,
+  "ok": 70,
   "unknown": 0
  },
  "recent": [
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2027-01-01T09:22:29Z",
+   "svc": "companies-house",
+   "title": "Our checks can't reach it, so it may be down"
+  },
   {
    "ended": "2027-01-01T08:00:46Z",
    "level": "minor",
@@ -338,10 +345,18 @@
    "source": "official"
   },
   "companies-house": {
-   "items": [],
-   "level": "ok",
+   "items": [
+    {
+     "detail": "This is our own test, not an official statement.",
+     "started": "",
+     "title": "Our checks can't reach it, so it may be down",
+     "url": ""
+    }
+   ],
+   "level": "minor",
    "name": "Companies House",
    "notes": [],
+   "since": "2027-01-01T09:22:29Z",
    "source": "probe"
   },
   "creditsafe": {
@@ -862,7 +877,7 @@
   "claude": {},
   "cloudflare": {},
   "companies-house": {
-   "fails": 1
+   "fails": 2
   },
   "creditsafe": {},
   "discord": {},
@@ -959,9 +974,9 @@
    "n90": 4
   },
   "asana": {
-   "m30": 43,
+   "m30": 35,
    "m90": 76,
-   "n30": 4,
+   "n30": 3,
    "n90": 4
   },
   "azure": {
@@ -1009,12 +1024,12 @@
   "companies-house": {
    "m30": 30,
    "m90": 30,
-   "n30": 3,
-   "n90": 3
+   "n30": 4,
+   "n90": 4
   },
   "creditsafe": {
    "m30": 12713,
-   "m90": 19655,
+   "m90": 19665,
    "n30": 3,
    "n90": 4
   },
@@ -1043,8 +1058,8 @@
    "n90": 24
   },
   "gocardless": {
-   "m30": 2772,
-   "m90": 2968,
+   "m30": 2782,
+   "m90": 2978,
    "n30": 1,
    "n90": 2
   },
@@ -1055,7 +1070,7 @@
    "n90": 6
   },
   "govnotify": {
-   "m30": 296,
+   "m30": 286,
    "m90": 664,
    "n30": 1,
    "n90": 2
@@ -1067,7 +1082,7 @@
    "n90": 1
   },
   "hmrc-cis": {
-   "m30": 23375,
+   "m30": 23365,
    "m90": 43204,
    "n30": 1,
    "n90": 1
@@ -1103,7 +1118,7 @@
    "n90": 2
   },
   "notion": {
-   "m30": 3220,
+   "m30": 3210,
    "m90": 3615,
    "n30": 4,
    "n90": 5
@@ -1134,7 +1149,7 @@
   },
   "sage": {
    "m30": 43200,
-   "m90": 61614,
+   "m90": 61625,
    "n30": 1,
    "n90": 2
   },
@@ -1151,8 +1166,8 @@
    "n90": 2
   },
   "square": {
-   "m30": 32179,
-   "m90": 32179,
+   "m30": 32189,
+   "m90": 32189,
    "n30": 1,
    "n90": 1
   },
@@ -1194,7 +1209,7 @@
   },
   "wise": {
    "m30": 43200,
-   "m90": 61384,
+   "m90": 61395,
    "n30": 1,
    "n90": 1
   },
@@ -1211,7 +1226,7 @@
    "n90": 3
   },
   "zoom": {
-   "m30": 8263,
+   "m30": 8252,
    "m90": 10220,
    "n30": 13,
    "n90": 17

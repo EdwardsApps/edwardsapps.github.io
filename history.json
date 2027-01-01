@@ -1238,6 +1238,13 @@
    "started": "2027-01-01T04:39:26Z",
    "svc": "zoom",
    "title": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India"
+  },
+  {
+   "ended": "",
+   "level": "minor",
+   "started": "2027-01-01T09:22:29Z",
+   "svc": "companies-house",
+   "title": "Our checks can't reach it, so it may be down"
   }
  ],
  "tracking_since": "2026-11-17T20:55:16Z"
